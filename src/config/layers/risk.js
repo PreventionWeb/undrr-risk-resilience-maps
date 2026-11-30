@@ -528,7 +528,7 @@ export const RISK_LAYERS = [
         label: "Earthquake",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
-        note: "Shows modelled losses from earthquakes at a selected annual exceedance probability, expressed as a share of GDP in the 2025 baseline.",
+        note: "Shows modelled losses from earthquakes at a 1-in-100 year event, expressed as a share of GDP in the 2025 baseline.",
         csvDownload: "yes",
         desc: "PML to GDP 2025 — earthquake.",
       },
@@ -537,7 +537,7 @@ export const RISK_LAYERS = [
         label: "Landslides",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
-        note: "Shows modelled losses from landslides at a selected annual exceedance probability, expressed as a share of GDP in the 2025 baseline.",
+        note: "Shows modelled losses from landslides at a 1-in-100 year event, expressed as a share of GDP in the 2025 baseline.",
         csvDownload: "yes",
         desc: "PML to GDP 2025 — landslides.",
       },
@@ -546,7 +546,7 @@ export const RISK_LAYERS = [
         label: "Tropical Cyclones",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
-        note: "Shows modelled losses from tropical cyclones at a selected annual exceedance probability, expressed as a share of GDP in the 2025 baseline.",
+        note: "Shows modelled losses from tropical cyclones at a 1-in-100 year event, expressed as a share of GDP in the 2025 baseline.",
         csvDownload: "yes",
         desc: "PML to GDP 2025 — tropical cyclones.",
       },
@@ -555,7 +555,7 @@ export const RISK_LAYERS = [
         label: "Floods",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
-        note: "Shows modelled losses from floods at a selected annual exceedance probability, expressed as a share of GDP in the 2025 baseline.",
+        note: "Shows modelled losses from floods  at a 1-in-100 year event, expressed as a share of GDP in the 2025 baseline.",
         csvDownload: "yes",
         desc: "PML to GDP 2025 — floods.",
       },
@@ -564,7 +564,7 @@ export const RISK_LAYERS = [
         label: "Tsunamis",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
-        note: "Shows modelled losses from tsunamis at a selected annual exceedance probability, expressed as a share of GDP in the 2025 baseline.",
+        note: "Shows modelled losses from tsunamis  at a 1-in-100 year event, expressed as a share of GDP in the 2025 baseline.",
         csvDownload: "yes",
         desc: "PML to GDP 2025 — tsunamis.",
       },
