@@ -10,7 +10,7 @@ export const GAR_LAYERS = [
     key: "water-scarcity-child-nutrition",
     label: "Water scarcity and child nutrition",
     explainerUrl: "https://data.unicef.org/resources/childrens-climate-risk-index-report/",
-    note: "Maps the geographic overlap between water scarcity and poor child nutrition, showing where children may face both pressures. ",
+    note: "Maps the geographic overlap between water scarcity and poor child nutrition, showing where children may face both pressures.",
     type: "cc",
     desc: "Explores where water scarcity overlaps with poor child nutrition outcomes, highlighting areas where water-related pressures may compound children’s vulnerability.",
     source: "UNDRR, GAR 2025",
@@ -26,7 +26,7 @@ export const GAR_LAYERS = [
     key: "fatalities-gem",
     label: "Human Fatalities Global seismic risk",
     explainerUrl: "https://www.globalquakemodel.org/product/openquake-engine",
-    note: "Maps estimated fatalities due to earthquakes worldwide, based on the Global Earthquake Model’s seismic risk assessment.  ",
+    note: "Maps estimated fatalities due to earthquakes worldwide, based on the Global Earthquake Model’s seismic risk assessment.",
     csvDownload: "no: Not region-level (rows are grid cells with no region code).",
     type: "vt",
     geometry: "polygon",
@@ -44,7 +44,7 @@ export const GAR_LAYERS = [
     key: "ecolosses-gem",
     label: "Economic Losses Global seismic risk",
     explainerUrl: "https://www.globalquakemodel.org/product/openquake-engine",
-    note: "Maps estimated direct economic losses from earthquakes worldwide, based on the Global Earthquake Model’s seismic risk assessment. ",
+    note: "Maps estimated direct economic losses from earthquakes worldwide, based on the Global Earthquake Model’s seismic risk assessment.",
     csvDownload: "no: Not region-level (rows are grid cells with no region code).",
     type: "vt",
     geometry: "polygon",
@@ -62,7 +62,7 @@ export const GAR_LAYERS = [
     key: "disasters-idp",
     label: "Disasters and IDP",
     explainerUrl: "https://www.internal-displacement.org/database/displacement-data/",
-    note: "Maps disaster occurrence alongside the distribution of internally displaced people, showing where disaster risk and displacement may overlap. ",
+    note: "Maps disaster occurrence alongside the distribution of internally displaced people, showing where disaster risk and displacement may overlap.",
     type: "cc",
     desc: "Compares disaster occurrence with the distribution of internally displaced people (IDPs), illustrating where displacement and disaster risk may overlap.",
     source: "UNDRR, GAR 2025",
@@ -78,7 +78,7 @@ export const GAR_LAYERS = [
     key: "sdg-drought",
     label: "SDG15.3.1 and Drought frequency",
     explainerUrl: "https://unstats.un.org/sdgs/dataportal",
-    note: "Maps drought frequency alongside the share of land that is degraded under SDG indicator 15.3.1, showing where the two pressures coincide. ",
+    note: "Maps drought frequency alongside the share of land that is degraded under SDG indicator 15.3.1, showing where the two pressures coincide.",
     downloads: [
       ["https://gar-data.unepgrid.ch/2026/SDG15_3_1.tif", 333771240],
       ["https://gar-data.unepgrid.ch/2026/droughtfreq30.tif", 44824306],
@@ -121,7 +121,7 @@ export const GAR_LAYERS = [
         label: "Wheat AAL (%) – Warming level +2°C",
         csvDownload: "yes",
         desc: "Average annual loss for crops.",
-        note: "Shows average annual drought-related wheat production losses under +2°C warming, as a percentage of current national average production. ",
+        note: "Shows average annual drought-related wheat production losses under +2°C warming, as a percentage of current national average production.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
       },
       {
@@ -129,7 +129,7 @@ export const GAR_LAYERS = [
         label: "Wheat AAL (%) – Warming level +3°C",
         csvDownload: "yes",
         desc: "Average annual loss for crops.",
-        note: "Shows average annual drought-related wheat production losses under +3°C warming, as a percentage of current national average production. ",
+        note: "Shows average annual drought-related wheat production losses under +3°C warming, as a percentage of current national average production.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
       },
       {
@@ -137,7 +137,7 @@ export const GAR_LAYERS = [
         label: "Maize AAL (%) – Current climate",
         csvDownload: "yes",
         desc: "Average annual loss for crops.",
-        note: "Shows average annual drought-related maize production losses under current climate, as a percentage of current national average production. ",
+        note: "Shows average annual drought-related maize production losses under current climate, as a percentage of current national average production.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
       },
       {
@@ -185,7 +185,7 @@ export const GAR_LAYERS = [
         label: "Soybean AAL (%) – Current climate",
         csvDownload: "yes",
         desc: "Average annual loss for crops.",
-        note: "Shows average annual drought-related soybean production losses under current climate, as a percentage of current national average production. ",
+        note: "Shows average annual drought-related soybean production losses under current climate, as a percentage of current national average production.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
       },
       {
@@ -227,7 +227,7 @@ export const GAR_LAYERS = [
         label: "Wheat PML 50 Years – Current climate",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
-        note: "Shows drought-related wheat production losses from a 1-in-50-year event under current climate, as a percentage of current national average production.  ",
+        note: "Shows drought-related wheat production losses from a 1-in-50-year event under current climate, as a percentage of current national average production.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
       },
       {
@@ -235,7 +235,7 @@ export const GAR_LAYERS = [
         label: "Wheat PML 50 Years – Warming level +2°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
-        note: "Shows drought-related wheat production losses from a 1-in-50-year event under +2°C warming, as a percentage of current national average production. ",
+        note: "Shows drought-related wheat production losses from a 1-in-50-year event under +2°C warming, as a percentage of current national average production.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
       },
       {
@@ -243,7 +243,7 @@ export const GAR_LAYERS = [
         label: "Wheat PML 50 Years – Warming level +3°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
-        note: "Shows drought-related wheat production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production. ",
+        note: "Shows drought-related wheat production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
       },
       {
@@ -267,7 +267,7 @@ export const GAR_LAYERS = [
         label: "Maize PML 50 Years – Warming level +3°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
-        note: "Shows drought-related maize production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.  ",
+        note: "Shows drought-related maize production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
       },
       {
@@ -275,7 +275,7 @@ export const GAR_LAYERS = [
         label: "Rice PML 50 Years – Current climate",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
-        note: "Shows drought-related rice production losses from a 1-in-50-year event under current climate, as a percentage of current national average production. ",
+        note: "Shows drought-related rice production losses from a 1-in-50-year event under current climate, as a percentage of current national average production.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
       },
       {
@@ -283,7 +283,7 @@ export const GAR_LAYERS = [
         label: "Rice PML 50 Years – Warming level +2°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
-        note: "Shows drought-related rice production losses from a 1-in-50-year event under +2°C warming, as a percentage of current national average production. ",
+        note: "Shows drought-related rice production losses from a 1-in-50-year event under +2°C warming, as a percentage of current national average production.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
       },
       {
@@ -291,7 +291,7 @@ export const GAR_LAYERS = [
         label: "Rice PML 50 Years – Warming level +3°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
-        note: "Shows drought-related rice production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.  ",
+        note: "Shows drought-related rice production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
       },
       {
@@ -299,7 +299,7 @@ export const GAR_LAYERS = [
         label: "Soybean PML 50 Years – Current climate",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
-        note: "Shows drought-related soybean production losses from a 1-in-50-year event under current climate, as a percentage of current national average production. ",
+        note: "Shows drought-related soybean production losses from a 1-in-50-year event under current climate, as a percentage of current national average production.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
       },
       {
@@ -315,7 +315,7 @@ export const GAR_LAYERS = [
         label: "Soybean PML 50 Years – Warming level +3°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
-        note: "Shows drought-related soybean production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.  ",
+        note: "Shows drought-related soybean production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
       },
     ],
@@ -349,7 +349,7 @@ export const GAR_LAYERS = [
         label: "Maize production (%) – Top 25 producers",
         csvDownload: "yes",
         desc: "Top 25 production",
-        note: "Shows the share of global maize production supplied by the 25 largest producers. ",
+        note: "Shows the share of global maize production supplied by the 25 largest producers.",
         explainerUrl: "https://www.cropmonitor.org/",
       },
       {
@@ -357,7 +357,7 @@ export const GAR_LAYERS = [
         label: "Rice production (%) – Top 25 producers",
         csvDownload: "yes",
         desc: "Top 25 production",
-        note: "Shows the share of global rice production supplied by the 25 largest producers.  ",
+        note: "Shows the share of global rice production supplied by the 25 largest producers.",
         explainerUrl: "https://www.cropmonitor.org/",
       },
       {
@@ -365,7 +365,7 @@ export const GAR_LAYERS = [
         label: "Soybean production (%) – Top 25 producers",
         csvDownload: "yes",
         desc: "Top 25 production",
-        note: "Shows the share of global soybean production supplied by the 25 largest producers. ",
+        note: "Shows the share of global soybean production supplied by the 25 largest producers.",
         explainerUrl: "https://www.cropmonitor.org/",
       },
     ],
@@ -391,7 +391,7 @@ export const GAR_LAYERS = [
         label: "Global AAL (Billion USD) – Current climate",
         csvDownload: "yes",
         desc: "Average annual loss for crops.",
-        note: "Shows average annual drought-related losses across maize, rice, soybean and wheat, in billion USD.  ",
+        note: "Shows average annual drought-related losses across maize, rice, soybean and wheat, in billion USD.",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
       },
       {
@@ -399,7 +399,7 @@ export const GAR_LAYERS = [
         label: "Global AAL (% GDP) – Current climate",
         csvDownload: "yes",
         desc: "Average annual loss for crops.",
-        note: "Shows average annual drought-related losses across maize, rice, soybean and wheat, as a percentage of gross domestic product (GDP). ",
+        note: "Shows average annual drought-related losses across maize, rice, soybean and wheat, as a percentage of gross domestic product (GDP).",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
       },
     ],
@@ -425,7 +425,7 @@ export const GAR_LAYERS = [
         id: "MX-A7BJB-G8RSO-RGA89",
         label: "Food Import Dependence Ratio (%) of Wheat",
         desc: "Food import dependence indicator for wheat, expressed as a percentage.",
-        note: "Shows the food import dependence ratio for wheat, expressed as a percentage.  ",
+        note: "Shows the food import dependence ratio for wheat, expressed as a percentage.",
         csvDownload: "yes",
       
         explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
@@ -434,7 +434,7 @@ export const GAR_LAYERS = [
         id: "MX-M28TX-840DM-HCYBJ",
         label: "Food Import Dependence Ratio - Soybeans (%)",
         desc: "Food import dependence indicator for soybeans, expressed as a percentage.",
-        note: "Shows the food import dependence ratio for soybeans, expressed as a percentage.  ",
+        note: "Shows the food import dependence ratio for soybeans, expressed as a percentage.",
         csvDownload: "yes",
       
         explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
@@ -443,7 +443,7 @@ export const GAR_LAYERS = [
         id: "MX-Q2EY7-8JK8B-ZEUD6",
         label: "Food Import Dependence Ratio - Rice (%)",
         desc: "Food import dependence indicator for rice, expressed as a percentage.",
-        note: "Shows the food import dependence ratio for rice, expressed as a percentage.  ",
+        note: "Shows the food import dependence ratio for rice, expressed as a percentage.",
         csvDownload: "yes",
       
         explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
@@ -452,7 +452,7 @@ export const GAR_LAYERS = [
         id: "MX-1ULN4-XVM8W-2SBP4",
         label: "Food Import Dependence Ratio - Maize (%)",
         desc: "Food import dependence indicator for maize, expressed as a percentage.",
-        note: "Shows the food import dependence ratio for maize, expressed as a percentage. ",
+        note: "Shows the food import dependence ratio for maize, expressed as a percentage.",
         csvDownload: "yes",
       
         explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
@@ -470,7 +470,7 @@ export const GAR_LAYERS = [
     source: "CIMA/JRC/UNDRR",
     citation: "Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.",
     license: "TBD",
-    note: "Shows major-crop area exposed to a 1-in-100-year event, measured in hectares.  ",
+    note: "Shows major-crop area exposed to a 1-in-100-year event, measured in hectares.",
     csvDownload: "yes",
     project: UNDRR,
     initiative: "GAR",
@@ -498,7 +498,7 @@ export const GAR_LAYERS = [
         id: "MX-XYMU4-A5OI3-RXJHI",
         label: "Combined four-crop production-value share on declining land in 2019",
         desc: "Share of four crops production value associated with declining land, expressed as a percentage.",
-        note: "Shows the combined share of maize, rice, soybean and wheat production value on declining land in 2019.  ",
+        note: "Shows the combined share of maize, rice, soybean and wheat production value on declining land in 2019.",
         csvDownload: "yes",
         explainerUrl: "https://www.fao.org/faostat/en/#data/QV"
 },
@@ -506,7 +506,7 @@ export const GAR_LAYERS = [
         id: "MX-L9U5Z-ZV63P-CZ0NK",
         label: "Maize value-share on declining land",
         desc: "Share of maize production value associated with declining land, expressed as a percentage.",
-        note: "Shows the share of maize production value located on declining land.  ",
+        note: "Shows the share of maize production value located on declining land.",
         csvDownload: "yes",
         explainerUrl: "https://www.fao.org/faostat/en/#data/QV"
 },
@@ -514,7 +514,7 @@ export const GAR_LAYERS = [
         id: "MX-915OK-6C5YW-Q0X73",
         label: "Rice value-share on declining land",
         desc: "Share of rice production value associated with declining land, expressed as a percentage.",
-        note: "Shows the share of rice production value located on declining land.  ",
+        note: "Shows the share of rice production value located on declining land.",
         csvDownload: "yes",
         explainerUrl: "https://www.fao.org/faostat/en/#data/QV"
 },
@@ -522,7 +522,7 @@ export const GAR_LAYERS = [
         id: "MX-3NFO9-O92WR-USVFE",
         label: "Soybean value-share on declining land",
         desc: "Share of soybean production value associated with declining land, expressed as a percentage.",
-        note: "Shows the share of soybean production value located on declining land.  ",
+        note: "Shows the share of soybean production value located on declining land.",
         csvDownload: "yes",
         explainerUrl: "https://www.fao.org/faostat/en/#data/QV"
 },
@@ -530,7 +530,7 @@ export const GAR_LAYERS = [
         id: "MX-XLH00-EEAPZ-SAUZE",
         label: "Wheat value-share on declining land",
         desc: "Share of wheat production value associated with declining land, expressed as a percentage.",
-        note: "Shows the share of wheat production value located on declining land.  ",
+        note: "Shows the share of wheat production value located on declining land.",
         csvDownload: "yes",
         explainerUrl: "https://www.fao.org/faostat/en/#data/QV"
 },
@@ -547,7 +547,7 @@ export const GAR_LAYERS = [
     source: "CIMA/JRC/UNDRR",
     citation: "Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.",
     license: "TBD",
-    note: "Shows the association between agricultural drought and food-price anomalies during 2010–2024, after removing global shocks. ",
+    note: "Shows the association between agricultural drought and food-price anomalies during 2010–2024, after removing global shocks.",
     csvDownload: "yes",
     project: UNDRR,
     initiative: "GAR",
@@ -565,7 +565,7 @@ export const GAR_LAYERS = [
     source: "CIMA/JRC/UNDRR",
     citation: "Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.",
     license: "TBD",
-    note: "Shows the difference in recovery time between the poorest and richest households after a modelled 1-in-100-year flood.  ",
+    note: "Shows the difference in recovery time between the poorest and richest households after a modelled 1-in-100-year flood.",
     csvDownload: "yes",
     project: UNDRR,
     initiative: "GAR",
@@ -583,7 +583,7 @@ export const GAR_LAYERS = [
     source: "CIMA/JRC/UNDRR",
     citation: "Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.",
     license: "TBD",
-    note: "Shows the difference in food insecurity between women and men in 2023, expressed in percentage points.  ",
+    note: "Shows the difference in food insecurity between women and men in 2023, expressed in percentage points.",
     csvDownload: "yes",
     project: UNDRR,
     initiative: "GAR",
@@ -619,7 +619,7 @@ export const GAR_LAYERS = [
     source: "CIMA/JRC/UNDRR",
     citation: "Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.",
     license: "TBD",
-    note: "This map divides the time the poorest 20% of households take to recover half of their own asset losses by the equivalent time for the richest 20%, after a 1-in-100-year flood. A ratio of 1 means both groups take the same time; a ratio of 2 means the poorest households take twice as long. Values below 1 mean the poorest households recover faster.  ",
+    note: "This map divides the time the poorest 20% of households take to recover half of their own asset losses by the equivalent time for the richest 20%, after a 1-in-100-year flood. A ratio of 1 means both groups take the same time; a ratio of 2 means the poorest households take twice as long. Values below 1 mean the poorest households recover faster.",
     csvDownload: "yes",
     project: UNDRR,
     initiative: "GAR",
@@ -637,7 +637,7 @@ export const GAR_LAYERS = [
     source: "CIMA/JRC/UNDRR",
     citation: "Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.",
     license: "TBD",
-    note: "Shows the difference, in percentage points, between the shares of asset losses recovered by the richest 20% and the poorest 20% of households within one year following a 1-in-100-year flood. Higher values indicate greater inequality in recovery. ",
+    note: "Shows the difference, in percentage points, between the shares of asset losses recovered by the richest 20% and the poorest 20% of households within one year following a 1-in-100-year flood. Higher values indicate greater inequality in recovery.",
     csvDownload: "yes",
     project: UNDRR,
     initiative: "GAR",
@@ -673,7 +673,7 @@ export const GAR_LAYERS = [
     source: "CIMA/JRC/UNDRR",
     citation: "Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.",
     license: "TBD",
-    note: "Shows the percentage of enrolled students exposed to severe agricultural drought (at least 30% of an area's cropland affected).  ",
+    note: "Shows the percentage of enrolled students exposed to severe agricultural drought (at least 30% of an area's cropland affected).",
     csvDownload: "yes",
     project: UNDRR,
     initiative: "GAR",
@@ -718,7 +718,7 @@ export const GAR_LAYERS = [
         id: "MX-UAFAN-7CNGH-TO196",
         label: "Adults Over 65 in Severe-drought Cells Where Health System Is Least Able To Protect Them",
         desc: "Adults Over 65 in Severe-drought Cells Where Health System Is Least Able To Protect Them.",
-        note: "Shows the number of adults aged 65 and older exposed to severe drought in areas with limited health-system protection. For older adults, severe drought is linked to a higher risk of death from all causes. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.  ",
+        note: "Shows the number of adults aged 65 and older exposed to severe drought in areas with limited health-system protection. For older adults, severe drought is linked to a higher risk of death from all causes. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.",
         csvDownload: "yes",
         explainerUrl: "https://washdata.org/data/healthcare#!/"
 },
@@ -726,7 +726,7 @@ export const GAR_LAYERS = [
         id: "MX-Q1HXU-D17Q7-7TUI0",
         label: "Children Under-5 in Severe-drought Cells Where Health System Is Least Able to Protect Them",
         desc: "Children Under-5 in Severe-drought Cells Where Health System Is Least Able to Protect Them.",
-        note: "Shows the number of children under 5 exposed to severe drought in areas with limited health-system protection. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both. ",
+        note: "Shows the number of children under 5 exposed to severe drought in areas with limited health-system protection. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.",
         csvDownload: "yes",
         explainerUrl: "https://washdata.org/data/healthcare#!/"
 },
@@ -734,7 +734,7 @@ export const GAR_LAYERS = [
         id: "MX-HYC8P-8P7R4-I7RS2",
         label: "Share of Rural Population Exposed to Drought With Limited Health-system Protection (%)",
         desc: "Share of Rural Population Exposed to Drought With Limited Health-system Protection (%).",
-        note: "Of all the people exposed to severe drought in areas with limited health-system protection, shows the percentage who live in rural areas. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.  ",
+        note: "Of all the people exposed to severe drought in areas with limited health-system protection, shows the percentage who live in rural areas. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.",
         csvDownload: "yes",
         explainerUrl: "https://washdata.org/data/healthcare#!/"
 },
@@ -742,7 +742,7 @@ export const GAR_LAYERS = [
         id: "MX-AQSFS-4HOLJ-WQ7G0",
         label: "Rural Population Exposed to Severe Agricultural Drought With Limited Health-system Protection",
         desc: "Rural Population Exposed to Severe Agricultural Drought With Limited Health-system Protection.",
-        note: "Shows the number of rural residents exposed to severe drought in areas with limited health-system protection. Rural areas usually have the longest journeys to care and the weakest health facilities. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both. ",
+        note: "Shows the number of rural residents exposed to severe drought in areas with limited health-system protection. Rural areas usually have the longest journeys to care and the weakest health facilities. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.",
         csvDownload: "yes",
         explainerUrl: "https://washdata.org/data/healthcare#!/"
 },
@@ -750,7 +750,7 @@ export const GAR_LAYERS = [
         id: "MX-4TTNP-M6NL4-OW4XC",
         label: "People in Severe-drought Cells Where Health System Is Least Able to Protect Them",
         desc: "People in Severe-drought Cells Where Health System Is Least Able to Protect Them.",
-        note: "Shows the number of people exposed to severe drought in areas with limited health-system protection. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.  ",
+        note: "Shows the number of people exposed to severe drought in areas with limited health-system protection. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.",
         csvDownload: "yes",
         explainerUrl: "https://washdata.org/data/healthcare#!/"
 },
@@ -758,7 +758,7 @@ export const GAR_LAYERS = [
         id: "MX-FBFCK-NRXK9-6TFKN",
         label: "Share of Population Exposed to Drought With Limited Health-system Protection (%)",
         desc: "Share of Population Exposed to Drought With Limited Health-system Protection (%).",
-        note: "Shows the share of each country's population exposed to severe drought in areas with limited health-system protection. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.  ",
+        note: "Shows the share of each country's population exposed to severe drought in areas with limited health-system protection. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.",
         csvDownload: "yes",
         explainerUrl: "https://washdata.org/data/healthcare#!/"
 },
@@ -784,7 +784,7 @@ export const GAR_LAYERS = [
         id: "MX-RGZZ8-T3H90-XL5W3",
         label: "Food Import Vulnerability Index – Wheat (%)",
         desc: "Food import vulnerability indicator for wheat, expressed as a percentage.",
-        note: "Shows the food import vulnerability index for wheat, expressed as a percentage. ",
+        note: "Shows the food import vulnerability index for wheat, expressed as a percentage.",
         csvDownload: "yes",
         explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
 },
@@ -792,7 +792,7 @@ export const GAR_LAYERS = [
         id: "MX-WF5BE-4SIHX-Z32EI",
         label: "Food Import Vulnerability Index – Soybeans (%)",
         desc: "Food import vulnerability indicator for soybeans, expressed as a percentage.",
-        note: "Shows the food import vulnerability index for soybeans, expressed as a percentage. ",
+        note: "Shows the food import vulnerability index for soybeans, expressed as a percentage.",
         csvDownload: "yes",
         explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
 },
@@ -800,7 +800,7 @@ export const GAR_LAYERS = [
         id: "MX-3A51N-TXIRR-3GJO2",
         label: "Food Import Vulnerability Index – Rice (%)",
         desc: "Food import vulnerability indicator for rice, expressed as a percentage.",
-        note: "Shows the food import vulnerability index for rice, expressed as a percentage.  ",
+        note: "Shows the food import vulnerability index for rice, expressed as a percentage.",
         csvDownload: "yes",
         explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
 },
@@ -808,7 +808,7 @@ export const GAR_LAYERS = [
         id: "MX-3TCG2-7S4LK-THW7O",
         label: "Food Import Vulnerability Index – Maize (%)",
         desc: "Food import vulnerability indicator for maize, expressed as a percentage.",
-        note: "Shows the food import vulnerability index for maize, expressed as a percentage. ",
+        note: "Shows the food import vulnerability index for maize, expressed as a percentage.",
         csvDownload: "yes",
         explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
 },

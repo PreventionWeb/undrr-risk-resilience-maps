@@ -29,7 +29,7 @@ export const RESILIENCE_LAYERS = [
         id: "MX-WOHMT-WYKWK-X25K9",
         label: "With support",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-of-fiscal-gap-through-drr-and-resilience-measures",
-        note: "Shows the modelled change in the disaster financing shortfall under a resilience scenario that includes financial support. ",
+        note: "Shows the modelled change in the disaster financing shortfall under a resilience scenario that includes financial support.",
         csvDownload: "yes",
         desc: "Change in fiscal gap with financial support.",
       },
@@ -37,7 +37,7 @@ export const RESILIENCE_LAYERS = [
         id: "MX-5GL7W-40NYZ-T1IX1",
         label: "Without support",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-of-fiscal-gap-through-drr-and-resilience-measures",
-        note: "Shows the modelled change in the disaster financing shortfall under a resilience scenario that excludes financial support. ",
+        note: "Shows the modelled change in the disaster financing shortfall under a resilience scenario that excludes financial support.",
         csvDownload: "yes",
         desc: "Change in fiscal gap without financial support.",
       },
@@ -61,7 +61,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Societies",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Comparison of post-disaster well-being, consumption recovery and asset ownership among the poorest households in scenarios with and without resilience investment.  ",
+    note: "Comparison of post-disaster well-being, consumption recovery and asset ownership among the poorest households in scenarios with and without resilience investment.",
   },
   {
     id: null,
@@ -80,7 +80,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Societies",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Planned map of infrastructure adaptation and resilience measures. The viewer leaves the measure of avoided loss unspecified. ",
+    note: "Planned map of infrastructure adaptation and resilience measures. The viewer leaves the measure of avoided loss unspecified.",
   },
   // — Stubs from inventory (no MapX view yet) —
   {
@@ -99,7 +99,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Societies",
     rrStep: STEP_UNDERSTAND,
     status: AWAITING,
-    note: "Number of hazards covered by early warning systems and number of risk models at the second administrative level (Admin 2). ",
+    note: "Number of hazards covered by early warning systems and number of risk models at the second administrative level (Admin 2).",
   },
   {
     id: null,
@@ -117,7 +117,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Societies",
     rrStep: STEP_UNDERSTAND,
     status: AWAITING,
-    note: "Comparison of economic impacts from multiple shocks in scenarios with and without additional resilience investment. ",
+    note: "Comparison of economic impacts from multiple shocks in scenarios with and without additional resilience investment.",
   },
   {
     id: null,
@@ -135,7 +135,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Societies",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Proposed estimate of disaster-related years of life that adaptation could save. UNDRR and WHO are developing the methodology. ",
+    note: "Proposed estimate of disaster-related years of life that adaptation could save. UNDRR and WHO are developing the methodology.",
   },
   {
     id: null,
@@ -154,7 +154,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Economy",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Estimated time to restore utilities and public assets after a major shock. ",
+    note: "Estimated time to restore utilities and public assets after a major shock.",
   },
   {
     id: null,
@@ -173,7 +173,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Environment",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Comparison of agricultural losses with and without resilience measures under the RCP 2.6 and RCP 8.5 climate scenarios. ",
+    note: "Comparison of agricultural losses with and without resilience measures under the RCP 2.6 and RCP 8.5 climate scenarios.",
   },
   {
     id: null,
@@ -192,7 +192,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Environment",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Proposed estimate of how food prices respond to climate change and resilience measures.  ",
+    note: "Proposed estimate of how food prices respond to climate change and resilience measures.",
   },
   {
     id: null,
@@ -211,7 +211,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Societies",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Assessment of how more resilient housing affects access to insurance, house prices, and mortgage and insurance affordability. ",
+    note: "Assessment of how more resilient housing affects access to insurance, house prices, and mortgage and insurance affordability.",
   },
   {
     id: null,
@@ -229,7 +229,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Environment",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Potential losses avoided through ecosystem investment under the RCP 2.6 and RCP 8.5 climate scenarios.  ",
+    note: "Potential losses avoided through ecosystem investment under the RCP 2.6 and RCP 8.5 climate scenarios.",
   },
   {
     id: null,
@@ -247,7 +247,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Economy",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Assessment of the effects of adaptation on GDP growth and the number of people living in poverty in a scenario without a major shock.  ",
+    note: "Assessment of the effects of adaptation on GDP growth and the number of people living in poverty in a scenario without a major shock.",
   },
   {
     id: null,
@@ -265,7 +265,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Economy",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Comparison of GDP growth following a modelled 1-in-100-year event in scenarios with and without resilience investment.  ",
+    note: "Comparison of GDP growth following a modelled 1-in-100-year event in scenarios with and without resilience investment.",
   },
   {
     id: null,
@@ -283,7 +283,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Economy",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Proposed estimate of the disaster-related supply chain damage that adaptation investment could prevent.  ",
+    note: "Proposed estimate of the disaster-related supply chain damage that adaptation investment could prevent.",
   },
   {
     id: null,
@@ -301,7 +301,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Economy",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Comparison of bank solvency under a severe loss scenario with and without resilience measures.  ",
+    note: "Comparison of bank solvency under a severe loss scenario with and without resilience measures.",
   },
   {
     id: null,
@@ -319,7 +319,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Economy",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Stress test of government debt under a severe disaster scenario defined by probable maximum loss (PML).  ",
+    note: "Stress test of government debt under a severe disaster scenario defined by probable maximum loss (PML).",
   },
   {
     id: null,
@@ -355,6 +355,6 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Economy",
     rrStep: STEP_PRIORITIZE,
     status: AWAITING,
-    note: "Comparison of the share of emergency funding required after a severe event in scenarios with and without a financial reserve.  ",
+    note: "Comparison of the share of emergency funding required after a severe event in scenarios with and without a financial reserve.",
   },
 ];
