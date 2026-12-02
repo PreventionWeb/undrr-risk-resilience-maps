@@ -28,18 +28,16 @@ export const RESILIENCE_LAYERS = [
       {
         id: "MX-WOHMT-WYKWK-X25K9",
         label: "With support",
-        explainerUrl:
-          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-of-fiscal-gap-through-drr-and-resilience-measures",
-        note: "Shows the modelled change in the disaster financing shortfall under a resilience scenario that includes financial support.",
+        explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-of-fiscal-gap-through-drr-and-resilience-measures",
+        note: "Shows the modelled change in the disaster financing shortfall under a resilience scenario that includes financial support. ",
         csvDownload: "yes",
         desc: "Change in fiscal gap with financial support.",
       },
       {
         id: "MX-5GL7W-40NYZ-T1IX1",
         label: "Without support",
-        explainerUrl:
-          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-of-fiscal-gap-through-drr-and-resilience-measures",
-        note: "Shows the modelled change in the disaster financing shortfall under a resilience scenario that excludes financial support.",
+        explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-of-fiscal-gap-through-drr-and-resilience-measures",
+        note: "Shows the modelled change in the disaster financing shortfall under a resilience scenario that excludes financial support. ",
         csvDownload: "yes",
         desc: "Change in fiscal gap without financial support.",
       },
@@ -88,9 +86,8 @@ export const RESILIENCE_LAYERS = [
   {
     id: "MX-SL3SM-AR11B-4LQ8T",
     key: "early-warning-coverage",
-    label: "Early Warning Coverage",
-    explainerUrl:
-      "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-multi-hazard-early-warning-system-comprehensiveness-score",
+    label: "EWS Coverage",
+    explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-multi-hazard-early-warning-system-comprehensiveness-score",
     csvDownload: "yes",
     type: "vt",
     desc: "Number of hazards covered by an early warning system and number of Admin 2 risk models.",
@@ -102,7 +99,7 @@ export const RESILIENCE_LAYERS = [
     r2rCategory: "Societies",
     rrStep: STEP_UNDERSTAND,
     status: AWAITING,
-    note: "Number of hazards covered by early warning systems and number of risk models at the second administrative level (Admin 2).",
+    note: "Number of hazards covered by early warning systems and number of risk models at the second administrative level (Admin 2). ",
   },
   {
     id: null,
