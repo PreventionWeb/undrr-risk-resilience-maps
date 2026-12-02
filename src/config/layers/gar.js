@@ -558,7 +558,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-71EGS-MV6E4-30DWM",
     key: "flood-recovery-time-gap",
-    label: "Differnce in recovery-time gap after 1-in-100 flood",
+    label: "Difference in recovery time between the poorest and the richest households following a 1-in-100 year modelled flood event",
     type: "vt",
     geometry: "polygon",
     desc: "Difference in modelled recovery time between the poorest and richest households following a 1-in-100-year flood.",
