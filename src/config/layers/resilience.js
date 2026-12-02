@@ -86,7 +86,7 @@ export const RESILIENCE_LAYERS = [
   {
     id: "MX-SL3SM-AR11B-4LQ8T",
     key: "early-warning-coverage",
-    label: "EWS Coverage",
+    label: "Early Warning Coverage",
     explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-multi-hazard-early-warning-system-comprehensiveness-score",
     csvDownload: "yes",
     type: "vt",

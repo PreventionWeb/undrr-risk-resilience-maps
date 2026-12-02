@@ -463,7 +463,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-A4G08-31U75-XY661",
     key: "major-crop-area-exposed",
-    label: "Exposed major areas to Floods",
+    label: "Exposed major-area",
     type: "vt",
     geometry: "polygon",
     desc: "Major-crop area exposed to a 100-year flood event, measured in hectares.",
@@ -540,7 +540,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-D6YN2-LS2CM-90HEQ",
     key: "drought-food-price-correlation",
-    label: "Agricultural drought and food-price anomalies, 2010–2024",
+    label: "Agricultural drought and food-price anomalies. De-globalised rank correlation between agricultural drought (ASI) and food-price anomalies (IFPA), 2010–2024",
     type: "vt",
     geometry: "polygon",
     desc: "Rank correlation between agricultural drought and food-price anomalies after accounting for global shocks, 2010–2024.",
@@ -558,7 +558,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-71EGS-MV6E4-30DWM",
     key: "flood-recovery-time-gap",
-    label: "Differnce in recovery-time gap after 1-in-100 flood",
+    label: "Difference in recovery time between the poorest and the richest households following a 1-in-100 year modelled flood event",
     type: "vt",
     geometry: "polygon",
     desc: "Difference in modelled recovery time between the poorest and richest households following a 1-in-100-year flood.",
@@ -576,7 +576,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-7HMN9-XFA34-O8JR9",
     key: "food-insecurity-gender-gap",
-    label: "Food insecurity gender gap",
+    label: "Food insecurity gender gap (2023)",
     type: "vt",
     geometry: "polygon",
     desc: "Difference in food insecurity between women and men in 2023, expressed in percentage points.",
@@ -594,7 +594,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-JD4Y1-G54WP-1DQ6U",
     key: "recovery-half-loss-relative-index",
-    label: "Relative Flood Recovery Gap",
+    label: "Time to Recover Half of Losses: Relative Index",
     type: "vt",
     geometry: "polygon",
     desc: "Relative index of the time needed to recover half of losses.",
@@ -612,7 +612,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-0UWH6-8AUYI-FVHMU",
     key: "recovery-half-loss-ratio",
-    label:  "Flood Recovery time ratio",
+    label:  "Time to Recover Half of Losses: Ratio",
     type: "vt",
     geometry: "polygon",
     desc: "Ratio for the time needed to recover half of losses.",
@@ -630,7 +630,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-FPB61-NEGOY-X0I8D",
     key: "recovery-loss-share-one-year-gap",
-    label: "Absolute Flood Recovery Gap",
+    label: "Share of Losses Recovering 1-year Gap (Percentage Points)",
     type: "vt",
     geometry: "polygon",
     desc: "Gap in the share of losses recovered after one year, expressed in percentage points.",
@@ -648,7 +648,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-QUL59-5SZQB-LBJD4",
     key: "drought-enrolled-students",
-    label: "Students Exposed to Drought",
+    label: "Enrolled Students Exposed to Severe Agricultural Drought",
     type: "vt",
     geometry: "polygon",
     desc: "Number of enrolled students exposed to severe agricultural drought.",
@@ -666,7 +666,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-W0XX3-6ZSFH-AWQJC",
     key: "drought-enrolled-students-share",
-    label: "Student Drought Exposure (%)",
+    label: "Share of Enrolled Students Exposed to Severe Agricultural Drought (%)",
     type: "vt",
     geometry: "polygon",
     desc: "Share of enrolled students exposed to severe agricultural drought, expressed as a percentage.",
@@ -684,7 +684,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-KRULQ-9FTDV-49FTX",
     key: "drought-enrolled-girls-parity",
-    label: "Girls’ Enrolment Parity Gap (pp)",
+    label: "Girls’ Shortfall From Parity Among Enrolled Students Exposed to Severe Agricultural Drought (pp)",
     type: "vt",
     geometry: "polygon",
     desc: "Girls’ shortfall from parity among enrolled students exposed to severe agricultural drought, expressed in percentage points.",
