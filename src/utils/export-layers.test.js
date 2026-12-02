@@ -142,7 +142,7 @@ describe("generateLayerInventoryCSV", () => {
   });
 
   it("includes newly uploaded recovery-speed views", () => {
-    const riskLines = lines.filter((l) => l.includes("recovery-speed"));
+    const riskLines = lines.filter((l) => l.includes(",recovery-speed,"));
     expect(riskLines.length).toBeGreaterThan(0);
     expect(riskLines).toHaveLength(8);
     expect(riskLines[0]).toContain("Uploaded");
