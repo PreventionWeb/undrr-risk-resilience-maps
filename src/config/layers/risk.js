@@ -423,7 +423,7 @@ export const RISK_LAYERS = [
     rrStep: STEP_LINK,
     status: AWAITING,
     note: "Proposed measure of disaster-related ecosystem loss. The viewer leaves the loss indicator and unit unspecified. ",
-  ,
+  
         explainerUrl: ""
 },
   {
