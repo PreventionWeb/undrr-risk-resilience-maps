@@ -8,7 +8,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-9R5H9-I0WZ5-CHUV8",
     key: "water-scarcity-child-nutrition",
-    label: "",
+    label: "Water scarcity and child nutrition",
     explainerUrl: "https://data.unicef.org/resources/childrens-climate-risk-index-report/",
     note: "Maps the geographic overlap between water scarcity and poor child nutrition, showing where children may face both pressures. ",
     type: "cc",
@@ -24,7 +24,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-Z7JZA-I9BQC-KKVOT",
     key: "fatalities-gem",
-    label: "",
+    label: "Human Fatalities Global seismic risk",
     explainerUrl: "https://www.globalquakemodel.org/product/openquake-engine",
     note: "Maps estimated fatalities due to earthquakes worldwide, based on the Global Earthquake Model’s seismic risk assessment.  ",
     csvDownload: "no: Not region-level (rows are grid cells with no region code).",
@@ -42,7 +42,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-TQ2DK-9RHAJ-CRPAN",
     key: "ecolosses-gem",
-    label: "",
+    label: "Economic Losses Global seismic risk",
     explainerUrl: "https://www.globalquakemodel.org/product/openquake-engine",
     note: "Maps estimated direct economic losses from earthquakes worldwide, based on the Global Earthquake Model’s seismic risk assessment. ",
     csvDownload: "no: Not region-level (rows are grid cells with no region code).",
@@ -60,7 +60,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-DN3SY-ZR1E5-5PAB2",
     key: "disasters-idp",
-    label: "",
+    label: "Disasters and IDP",
     explainerUrl: "https://www.internal-displacement.org/database/displacement-data/",
     note: "Maps disaster occurrence alongside the distribution of internally displaced people, showing where disaster risk and displacement may overlap. ",
     type: "cc",
@@ -76,7 +76,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-5FSR9-Y7LUW-BUCCB",
     key: "sdg-drought",
-    label: "",
+    label: "SDG15.3.1 and Drought frequency",
     explainerUrl: "https://unstats.un.org/sdgs/dataportal",
     note: "Maps drought frequency alongside the share of land that is degraded under SDG indicator 15.3.1, showing where the two pressures coincide. ",
     downloads: [
@@ -463,10 +463,10 @@ export const GAR_LAYERS = [
   {
     id: "MX-A4G08-31U75-XY661",
     key: "major-crop-area-exposed",
-    label: "Exposed major areas to Floods",
+    label: "Exposed major-area",
     type: "vt",
     geometry: "polygon",
-    desc: "Major-crop area exposed to the stated 100-year return-period event, measured in hectares.",
+    desc: "Major-crop area exposed to a 100-year flood event, measured in hectares.",
     source: "CIMA/JRC/UNDRR",
     citation: "Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.",
     license: "TBD",
@@ -540,7 +540,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-D6YN2-LS2CM-90HEQ",
     key: "drought-food-price-correlation",
-    label: "Agricultural drought and food-price anomalies, 2010–2024",
+    label: "Agricultural drought and food-price anomalies. De-globalised rank correlation between agricultural drought (ASI) and food-price anomalies (IFPA), 2010–2024",
     type: "vt",
     geometry: "polygon",
     desc: "Rank correlation between agricultural drought and food-price anomalies after accounting for global shocks, 2010–2024.",
@@ -576,7 +576,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-7HMN9-XFA34-O8JR9",
     key: "food-insecurity-gender-gap",
-    label: "Food insecurity gender gap",
+    label: "Food insecurity gender gap (2023)",
     type: "vt",
     geometry: "polygon",
     desc: "Difference in food insecurity between women and men in 2023, expressed in percentage points.",
@@ -594,7 +594,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-JD4Y1-G54WP-1DQ6U",
     key: "recovery-half-loss-relative-index",
-    label: "Relative Flood Recovery Gap",
+    label: "Time to Recover Half of Losses: Relative Index",
     type: "vt",
     geometry: "polygon",
     desc: "Relative index of the time needed to recover half of losses.",
@@ -612,7 +612,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-0UWH6-8AUYI-FVHMU",
     key: "recovery-half-loss-ratio",
-    label: "Flood Recovery time ratio",
+    label:  "Time to Recover Half of Losses: Ratio",
     type: "vt",
     geometry: "polygon",
     desc: "Ratio for the time needed to recover half of losses.",
@@ -630,7 +630,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-FPB61-NEGOY-X0I8D",
     key: "recovery-loss-share-one-year-gap",
-    label: "Absolute Flood Recovery Gap",
+    label: "Share of Losses Recovering 1-year Gap (Percentage Points)",
     type: "vt",
     geometry: "polygon",
     desc: "Gap in the share of losses recovered after one year, expressed in percentage points.",
@@ -648,7 +648,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-QUL59-5SZQB-LBJD4",
     key: "drought-enrolled-students",
-    label: "Students Exposed to Drought",
+    label: "Enrolled Students Exposed to Severe Agricultural Drought",
     type: "vt",
     geometry: "polygon",
     desc: "Number of enrolled students exposed to severe agricultural drought.",
@@ -666,7 +666,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-W0XX3-6ZSFH-AWQJC",
     key: "drought-enrolled-students-share",
-    label: "Student Drought Exposure (%)",
+    label: "Share of Enrolled Students Exposed to Severe Agricultural Drought (%)",
     type: "vt",
     geometry: "polygon",
     desc: "Share of enrolled students exposed to severe agricultural drought, expressed as a percentage.",
@@ -684,7 +684,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-KRULQ-9FTDV-49FTX",
     key: "drought-enrolled-girls-parity",
-    label: "Girls’ Enrolment Parity Gap (pp)",
+    label: "Girls’ Shortfall From Parity Among Enrolled Students Exposed to Severe Agricultural Drought (pp)",
     type: "vt",
     geometry: "polygon",
     desc: "Girls’ shortfall from parity among enrolled students exposed to severe agricultural drought, expressed in percentage points.",
