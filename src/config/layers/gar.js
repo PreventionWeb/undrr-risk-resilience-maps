@@ -655,7 +655,7 @@ export const GAR_LAYERS = [
     source: "CIMA/JRC/UNDRR",
     citation: "Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.",
     license: "TBD",
-    note: "Shows the number of enrolled students exposed to severe, recurrent agricultural drought. Severe agricultural drought: FAO GIEWS ASIS, at least 30% of a pixel's cropland affected in a growing season, taken as the maximum of the two seasons; recurrent means this happened in at least 20% of seasons - one season in five - over 1984-2025.   ",
+    note: "Shows the number of enrolled students exposed to severe, recurrent agricultural drought. Severe agricultural drought: FAO GIEWS ASIS, at least 30% of a pixel's cropland affected in a growing season, taken as the maximum of the two seasons; recurrent means this happened in at least 20% of seasons - one season in five - over 1984-2025.",
     csvDownload: "yes",
     project: UNDRR,
     initiative: "GAR",
