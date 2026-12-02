@@ -8,7 +8,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-9R5H9-I0WZ5-CHUV8",
     key: "water-scarcity-child-nutrition",
-    label: "",
+    label: "Water scarcity and child nutrition",
     explainerUrl: "https://data.unicef.org/resources/childrens-climate-risk-index-report/",
     note: "Maps the geographic overlap between water scarcity and poor child nutrition, showing where children may face both pressures. ",
     type: "cc",
@@ -24,7 +24,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-Z7JZA-I9BQC-KKVOT",
     key: "fatalities-gem",
-    label: "",
+    label: "Human Fatalities Global seismic risk",
     explainerUrl: "https://www.globalquakemodel.org/product/openquake-engine",
     note: "Maps estimated fatalities due to earthquakes worldwide, based on the Global Earthquake Model’s seismic risk assessment.  ",
     csvDownload: "no: Not region-level (rows are grid cells with no region code).",
@@ -42,7 +42,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-TQ2DK-9RHAJ-CRPAN",
     key: "ecolosses-gem",
-    label: "",
+    label: "Economic Losses Global seismic risk",
     explainerUrl: "https://www.globalquakemodel.org/product/openquake-engine",
     note: "Maps estimated direct economic losses from earthquakes worldwide, based on the Global Earthquake Model’s seismic risk assessment. ",
     csvDownload: "no: Not region-level (rows are grid cells with no region code).",
@@ -60,7 +60,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-DN3SY-ZR1E5-5PAB2",
     key: "disasters-idp",
-    label: "",
+    label: "Disasters and IDP",
     explainerUrl: "https://www.internal-displacement.org/database/displacement-data/",
     note: "Maps disaster occurrence alongside the distribution of internally displaced people, showing where disaster risk and displacement may overlap. ",
     type: "cc",
@@ -76,7 +76,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-5FSR9-Y7LUW-BUCCB",
     key: "sdg-drought",
-    label: "",
+    label: "SDG15.3.1 and Drought frequency",
     explainerUrl: "https://unstats.un.org/sdgs/dataportal",
     note: "Maps drought frequency alongside the share of land that is degraded under SDG indicator 15.3.1, showing where the two pressures coincide. ",
     downloads: [
@@ -427,36 +427,32 @@ export const GAR_LAYERS = [
         desc: "Food import dependence indicator for wheat, expressed as a percentage.",
         note: "Shows the food import dependence ratio for wheat, expressed as a percentage.  ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
-},
+        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS",
+      },
       {
         id: "MX-M28TX-840DM-HCYBJ",
         label: "Food Import Dependence Ratio - Soybeans (%)",
         desc: "Food import dependence indicator for soybeans, expressed as a percentage.",
         note: "Shows the food import dependence ratio for soybeans, expressed as a percentage.  ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
-},
+        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS",
+      },
       {
         id: "MX-Q2EY7-8JK8B-ZEUD6",
         label: "Food Import Dependence Ratio - Rice (%)",
         desc: "Food import dependence indicator for rice, expressed as a percentage.",
         note: "Shows the food import dependence ratio for rice, expressed as a percentage.  ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
-},
+        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS",
+      },
       {
         id: "MX-1ULN4-XVM8W-2SBP4",
         label: "Food Import Dependence Ratio - Maize (%)",
         desc: "Food import dependence indicator for maize, expressed as a percentage.",
         note: "Shows the food import dependence ratio for maize, expressed as a percentage. ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
-},
+        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS",
+      },
     ],
     widget: { type: "sub-tabs", label: "Crop" },
   },
@@ -476,9 +472,8 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
-  ,
-        explainerUrl: "https://giri.unepgrid.ch/map"
-},
+    explainerUrl: "https://giri.unepgrid.ch/map",
+  },
   {
     id: null,
     key: "crop-value-share-declining-land",
@@ -500,45 +495,40 @@ export const GAR_LAYERS = [
         desc: "Share of four crops production value associated with declining land, expressed as a percentage.",
         note: "Shows the combined share of maize, rice, soybean and wheat production value on declining land in 2019.  ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/QV"
-},
+        explainerUrl: "https://www.fao.org/faostat/en/#data/QV",
+      },
       {
         id: "MX-L9U5Z-ZV63P-CZ0NK",
         label: "Maize value-share on declining land",
         desc: "Share of maize production value associated with declining land, expressed as a percentage.",
         note: "Shows the share of maize production value located on declining land.  ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/QV"
-},
+        explainerUrl: "https://www.fao.org/faostat/en/#data/QV",
+      },
       {
         id: "MX-915OK-6C5YW-Q0X73",
         label: "Rice value-share on declining land",
         desc: "Share of rice production value associated with declining land, expressed as a percentage.",
         note: "Shows the share of rice production value located on declining land.  ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/QV"
-},
+        explainerUrl: "https://www.fao.org/faostat/en/#data/QV",
+      },
       {
         id: "MX-3NFO9-O92WR-USVFE",
         label: "Soybean value-share on declining land",
         desc: "Share of soybean production value associated with declining land, expressed as a percentage.",
         note: "Shows the share of soybean production value located on declining land.  ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/QV"
-},
+        explainerUrl: "https://www.fao.org/faostat/en/#data/QV",
+      },
       {
         id: "MX-XLH00-EEAPZ-SAUZE",
         label: "Wheat value-share on declining land",
         desc: "Share of wheat production value associated with declining land, expressed as a percentage.",
         note: "Shows the share of wheat production value located on declining land.  ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/QV"
-},
+        explainerUrl: "https://www.fao.org/faostat/en/#data/QV",
+      },
     ],
     widget: { type: "sub-tabs", label: "Crop" },
   },
@@ -558,9 +548,8 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
-  ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/SDGB"
-},
+    explainerUrl: "https://www.fao.org/faostat/en/#data/SDGB",
+  },
   {
     id: "MX-71EGS-MV6E4-30DWM",
     key: "flood-recovery-time-gap",
@@ -577,9 +566,8 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
-  ,
-        explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event"
-},
+    explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
+  },
   {
     id: "MX-7HMN9-XFA34-O8JR9",
     key: "food-insecurity-gender-gap",
@@ -596,9 +584,8 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
-  ,
-        explainerUrl: "https://www.ifs.du.edu/ifs/"
-},
+    explainerUrl: "https://www.ifs.du.edu/ifs/",
+  },
   {
     id: "MX-JD4Y1-G54WP-1DQ6U",
     key: "recovery-half-loss-relative-index",
@@ -615,9 +602,8 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
-  ,
-        explainerUrl: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099542505212567521"
-},
+    explainerUrl: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099542505212567521",
+  },
   {
     id: "MX-0UWH6-8AUYI-FVHMU",
     key: "recovery-half-loss-ratio",
@@ -634,9 +620,8 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
-  ,
-        explainerUrl: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099542505212567521"
-},
+    explainerUrl: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099542505212567521",
+  },
   {
     id: "MX-FPB61-NEGOY-X0I8D",
     key: "recovery-loss-share-one-year-gap",
@@ -653,9 +638,8 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
-  ,
-        explainerUrl: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099542505212567521"
-},
+    explainerUrl: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099542505212567521",
+  },
   {
     id: "MX-QUL59-5SZQB-LBJD4",
     key: "drought-enrolled-students",
@@ -672,9 +656,8 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
-  ,
-        explainerUrl: "https://databrowser.uis.unesco.org/"
-},
+    explainerUrl: "https://databrowser.uis.unesco.org/",
+  },
   {
     id: "MX-W0XX3-6ZSFH-AWQJC",
     key: "drought-enrolled-students-share",
@@ -691,9 +674,8 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
-  ,
-        explainerUrl: "https://databrowser.uis.unesco.org/"
-},
+    explainerUrl: "https://databrowser.uis.unesco.org/",
+  },
   {
     id: "MX-KRULQ-9FTDV-49FTX",
     key: "drought-enrolled-girls-parity",
@@ -710,9 +692,8 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
-  ,
-        explainerUrl: "https://databrowser.uis.unesco.org/"
-},
+    explainerUrl: "https://databrowser.uis.unesco.org/",
+  },
   {
     id: null,
     key: "drought-limited-health-protection",
@@ -734,54 +715,48 @@ export const GAR_LAYERS = [
         desc: "Adults Over 65 in Severe-drought Cells Where Health System Is Least Able To Protect Them.",
         note: "Shows the number of adults aged 65 and older exposed to severe drought in areas with limited health-system protection. For older adults, severe drought is linked to a higher risk of death from all causes. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.  ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://washdata.org/data/healthcare#!/"
-},
+        explainerUrl: "https://washdata.org/data/healthcare#!/",
+      },
       {
         id: "MX-Q1HXU-D17Q7-7TUI0",
         label: "Children Under-5 in Severe-drought Cells Where Health System Is Least Able to Protect Them",
         desc: "Children Under-5 in Severe-drought Cells Where Health System Is Least Able to Protect Them.",
         note: "Shows the number of children under 5 exposed to severe drought in areas with limited health-system protection. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both. ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://washdata.org/data/healthcare#!/"
-},
+        explainerUrl: "https://washdata.org/data/healthcare#!/",
+      },
       {
         id: "MX-HYC8P-8P7R4-I7RS2",
         label: "Share of Rural Population Exposed to Drought With Limited Health-system Protection (%)",
         desc: "Share of Rural Population Exposed to Drought With Limited Health-system Protection (%).",
         note: "Of all the people exposed to severe drought in areas with limited health-system protection, shows the percentage who live in rural areas. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.  ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://washdata.org/data/healthcare#!/"
-},
+        explainerUrl: "https://washdata.org/data/healthcare#!/",
+      },
       {
         id: "MX-AQSFS-4HOLJ-WQ7G0",
         label: "Rural Population Exposed to Severe Agricultural Drought With Limited Health-system Protection",
         desc: "Rural Population Exposed to Severe Agricultural Drought With Limited Health-system Protection.",
         note: "Shows the number of rural residents exposed to severe drought in areas with limited health-system protection. Rural areas usually have the longest journeys to care and the weakest health facilities. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both. ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://washdata.org/data/healthcare#!/"
-},
+        explainerUrl: "https://washdata.org/data/healthcare#!/",
+      },
       {
         id: "MX-4TTNP-M6NL4-OW4XC",
         label: "People in Severe-drought Cells Where Health System Is Least Able to Protect Them",
         desc: "People in Severe-drought Cells Where Health System Is Least Able to Protect Them.",
         note: "Shows the number of people exposed to severe drought in areas with limited health-system protection. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.  ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://washdata.org/data/healthcare#!/"
-},
+        explainerUrl: "https://washdata.org/data/healthcare#!/",
+      },
       {
         id: "MX-FBFCK-NRXK9-6TFKN",
         label: "Share of Population Exposed to Drought With Limited Health-system Protection (%)",
         desc: "Share of Population Exposed to Drought With Limited Health-system Protection (%).",
         note: "Shows the share of each country's population exposed to severe drought in areas with limited health-system protection. Severe drought means the long, deep soil drought expected about once every 25 years. Limited health-system protection means health care is far to reach, many health facilities have no water, or both.  ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://washdata.org/data/healthcare#!/"
-},
+        explainerUrl: "https://washdata.org/data/healthcare#!/",
+      },
     ],
     widget: { type: "sub-tabs", label: "Population and measure" },
   },
@@ -806,36 +781,32 @@ export const GAR_LAYERS = [
         desc: "Food import vulnerability indicator for wheat, expressed as a percentage.",
         note: "Shows the food import vulnerability index for wheat, expressed as a percentage. ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
-},
+        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS",
+      },
       {
         id: "MX-WF5BE-4SIHX-Z32EI",
         label: "Food Import Vulnerability Index – Soybeans (%)",
         desc: "Food import vulnerability indicator for soybeans, expressed as a percentage.",
         note: "Shows the food import vulnerability index for soybeans, expressed as a percentage. ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
-},
+        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS",
+      },
       {
         id: "MX-3A51N-TXIRR-3GJO2",
         label: "Food Import Vulnerability Index – Rice (%)",
         desc: "Food import vulnerability indicator for rice, expressed as a percentage.",
         note: "Shows the food import vulnerability index for rice, expressed as a percentage.  ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
-},
+        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS",
+      },
       {
         id: "MX-3TCG2-7S4LK-THW7O",
         label: "Food Import Vulnerability Index – Maize (%)",
         desc: "Food import vulnerability indicator for maize, expressed as a percentage.",
         note: "Shows the food import vulnerability index for maize, expressed as a percentage. ",
         csvDownload: "yes",
-      ,
-        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS"
-},
+        explainerUrl: "https://www.fao.org/faostat/en/#data/FBS",
+      },
     ],
     widget: { type: "sub-tabs", label: "Crop" },
   },
