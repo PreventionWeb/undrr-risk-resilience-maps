@@ -43,7 +43,7 @@ export const EXPOSURE_LAYERS = [
     r2rCategory: "Environment",
     rrStep: STEP_OTHER,
     status: "disabled-awaiting-data",
-    note: "Planned map of land-cover classes from the 2021 ESA WorldCover dataset at 10 m resolution.",
+    note: "Planned map of land-cover classes from the 2021 European Space Agency (ESA) WorldCover dataset at 10 m resolution.  ",
   },
   {
     id: "MX-8F9EB-10D0B-93564",
@@ -100,7 +100,7 @@ export const EXPOSURE_LAYERS = [
     r2rCategory: "Societies",
     rrStep: STEP_OTHER,
     status: "disabled-awaiting-data",
-    note: "Planned map of road and rail networks recorded in OpenStreetMap.",
+    note: "Planned map of road and rail networks recorded in OpenStreetMap. ",
   },
   {
     id: null,
@@ -109,7 +109,7 @@ export const EXPOSURE_LAYERS = [
     explainerUrl: "https://datasets.wri.org/dataset/globalpowerplantdatabase",
     type: "vt",
     geometry: "point",
-    desc: "WRI Global Power Plants Database.",
+    desc: "World Resources Institute (WRI) Global Power Plants Database.",
     source: "WRI Global Power Plants Database.",
     sourceUrl: "https://datasets.wri.org/dataset/globalpowerplantdatabase",
     citation:
@@ -120,6 +120,6 @@ export const EXPOSURE_LAYERS = [
     r2rCategory: "Societies",
     rrStep: STEP_OTHER,
     status: "disabled-awaiting-data",
-    note: "Planned map of power plant locations from the World Resources Institute’s Global Power Plant Database.",
+    note: "Planned map of power plant locations from the World Resources Institute’s Global Power Plant Database.  ",
   },
 ];

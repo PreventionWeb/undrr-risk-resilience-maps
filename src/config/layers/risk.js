@@ -39,7 +39,7 @@ export const RISK_LAYERS = [
     r2rCategory: "Societies",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Proposed assessment of the combined effects of multiple hazards on people, assets, services or household well-being.",
+    note: "Proposed assessment of the combined effects of multiple hazards on people, assets, services or household well-being. ",
   },
   {
     id: null,
@@ -58,7 +58,7 @@ export const RISK_LAYERS = [
     r2rCategory: "Societies",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Proposed estimate of the remaining years of life lost to premature disaster-related deaths. UNDRR and WHO are developing the methodology.",
+    note: "Proposed estimate of the remaining years of life lost to premature disaster-related deaths. UNDRR and WHO are developing the methodology.  ",
   },
   {
     id: null,
@@ -409,7 +409,7 @@ export const RISK_LAYERS = [
   {
     id: "MX-FCU2W-1CCYO-NFZB9",
     key: "ecosystem-loss",
-    label: "Nature-related Value at Risk in Agriculture",
+    label: "Losses to ecosystem",
     csvDownload: "yes",
     type: "vt",
     geometry: "point",
@@ -504,7 +504,7 @@ export const RISK_LAYERS = [
         label: "Earthquake",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
-        note: "Shows modelled losses from earthquakes at a 1-in-100 year event, expressed as a share of GDP in the 2025 baseline.",
+        note: "Shows modelled losses from earthquakes at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline.",
         csvDownload: "yes",
         desc: "PML to GDP 2025 — earthquake.",
       },
@@ -513,7 +513,7 @@ export const RISK_LAYERS = [
         label: "Landslides",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
-        note: "Shows modelled losses from landslides at a 1-in-100 year event, expressed as a share of GDP in the 2025 baseline.",
+        note: "Shows modelled losses from landslides at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline. ",
         csvDownload: "yes",
         desc: "PML to GDP 2025 — landslides.",
       },
@@ -522,7 +522,7 @@ export const RISK_LAYERS = [
         label: "Tropical Cyclones",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
-        note: "Shows modelled losses from tropical cyclones at a 1-in-100 year event, expressed as a share of GDP in the 2025 baseline.",
+        note: "Shows modelled losses from tropical cyclones at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline. ",
         csvDownload: "yes",
         desc: "PML to GDP 2025 — tropical cyclones.",
       },
@@ -531,7 +531,7 @@ export const RISK_LAYERS = [
         label: "Floods",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
-        note: "Shows modelled losses from floods  at a 1-in-100 year event, expressed as a share of GDP in the 2025 baseline.",
+        note: "Shows modelled losses from floods  at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline.  ",
         csvDownload: "yes",
         desc: "PML to GDP 2025 — floods.",
       },
@@ -540,7 +540,7 @@ export const RISK_LAYERS = [
         label: "Tsunamis",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
-        note: "Shows modelled losses from tsunamis  at a 1-in-100 year event, expressed as a share of GDP in the 2025 baseline.",
+        note: "Shows modelled losses from tsunamis  at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline.  ",
         csvDownload: "yes",
         desc: "PML to GDP 2025 — tsunamis.",
       },
@@ -623,7 +623,7 @@ export const RISK_LAYERS = [
     r2rCategory: "Economy",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Proposed estimate of the economic cost of disaster-related supply chain disruption, including impacts beyond the directly affected area or sector.",
+    note: "Proposed estimate of the economic cost of disaster-related supply chain disruption, including impacts beyond the directly affected area or sector. ",
   },
   {
     id: null,
@@ -642,7 +642,7 @@ export const RISK_LAYERS = [
     r2rCategory: "Economy",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Assessment of banks’ ability to absorb losses and maintain adequate capital in a scenario at the average annual loss (AAL) level.",
+    note: "Assessment of banks’ ability to absorb losses and maintain adequate capital in a scenario at the average annual loss (AAL) level.  ",
   },
   {
     id: null,
@@ -661,9 +661,10 @@ export const RISK_LAYERS = [
     r2rCategory: "Economy",
     rrStep: STEP_LINK,
     status: AWAITING,
-    note: "Stress test of government debt under a disaster scenario at the average annual loss (AAL) level.",
+    note: "Stress test of government debt under a disaster scenario at the average annual loss (AAL) level.  ",
   },
   {
+    explainerUrl: "",
     id: null,
     key: "drr-financing-per-gdp",
     label: "DRR / Resilience Financing (% of GDP)",
@@ -678,7 +679,7 @@ export const RISK_LAYERS = [
     r2rCategory: "Economy",
     rrStep: STEP_PRIORITIZE,
     status: AWAITING,
-    note: "Spending on disaster risk reduction and resilience as a share of GDP.",
+    note: "Spending on disaster risk reduction and resilience as a share of GDP.  ",
   },
   {
     id: null,

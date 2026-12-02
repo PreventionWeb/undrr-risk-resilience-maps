@@ -21,7 +21,7 @@ export const HAZARD_LAYERS = [
     r2rCategory: "Societies",
     rrStep: HAZARD_STEP,
     status: AWAITING,
-    note: "Planned map of drought hazard under current conditions. The viewer leaves the drought measure and reference period unspecified.",
+    note: "Planned map of drought hazard under current conditions. The viewer leaves the drought measure and reference period unspecified.  ",
   },
   {
     id: null,
@@ -30,7 +30,7 @@ export const HAZARD_LAYERS = [
     explainerUrl: "https://drought.emergency.copernicus.eu/tumbo/edra/explore",
     type: "vt",
     geometry: "polygon",
-    desc: "Experimental external source. Average annual crop yield reduction due to drought at NUTS-2 level. Compare barley, maize, and wheat across historical, current, and global-warming scenarios.",
+    desc: "Experimental external source. Average annual crop yield reduction due to drought at NUTS-2 (Nomenclature of Territorial Units for Statistics) level. Compare barley, maize, and wheat across historical, current, and global-warming scenarios.",
     source: "Copernicus Emergency Management Service — European Drought Risk Atlas",
     sourceUrl: "https://drought.emergency.copernicus.eu/tumbo/edra/explore",
     citation:
@@ -44,9 +44,10 @@ export const HAZARD_LAYERS = [
       provider: "edra-agriculture",
       defaults: { crop: "WHEAT", scenario: "20" },
     },
-    note: "Shows the European Drought Risk Atlas estimate of average annual yield reduction due to drought, expressed as a percentage of expected yield. Select barley, maize or wheat and a climate scenario for European NUTS 2 regions.",
+    note: "Shows the European Drought Risk Atlas estimate of average annual yield reduction due to drought, expressed as a percentage of expected yield. Select barley, maize or wheat and a climate scenario for European NUTS 2 (Nomenclature of Territorial Units for Statistics) regions. ",
   },
   {
+    explainerUrl: "",
     id: null,
     key: "extreme-heat",
     label: "Extreme Heat",
@@ -60,7 +61,7 @@ export const HAZARD_LAYERS = [
     r2rCategory: "Societies",
     rrStep: HAZARD_STEP,
     status: AWAITING,
-    note: "Planned map of extreme heat hazard. The viewer leaves the heat measure and scenario unspecified.",
+    note: "Planned map of extreme heat hazard. The viewer leaves the heat measure and scenario unspecified.  ",
   },
   {
     id: null,
@@ -87,7 +88,7 @@ export const HAZARD_LAYERS = [
         note: "Maps modelled river flood depth for a 25-year return period, equivalent to a 4% annual chance of exceedance. “Absent” means no data.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/global_pc_h25glob.tif", 3601777774]],
         legendNote: "Source legend unit: cm. “Absent” means that no data is reported for that location.",
-        desc: "Flood depth in mm, 25yr return period.",
+        desc: "Flood depth in millimetres (mm), 25yr return period. ",
       },
       {
         id: "MX-21A2A-BED99-D8D78",
@@ -131,7 +132,7 @@ export const HAZARD_LAYERS = [
         explainerUrl: "https://www.globalquakemodel.org/gem",
         note: "Maps peak ground acceleration, a measure of earthquake shaking, at the 250-year return period. Estimates come from the Global Earthquake Model (GEM) Global Seismic Hazard Map.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/PGA_250y.tif", 1124632065]],
-        desc: "Peak Ground Acceleration from the GEM Global Seismic Hazard Map.",
+        desc: "Peak Ground Acceleration from the Global Earthquake Model (GEM) Global Seismic Hazard Map.",
       },
       {
         id: "MX-4XSGY-9URYF-WMICZ",
@@ -139,7 +140,7 @@ export const HAZARD_LAYERS = [
         explainerUrl: "https://www.globalquakemodel.org/gem",
         note: "Maps peak ground acceleration, a measure of earthquake shaking, at the 475-year return period. Estimates come from the Global Earthquake Model (GEM) Global Seismic Hazard Map.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/PGA_475y.tif", 1392370312]],
-        desc: "Peak Ground Acceleration from the GEM Global Seismic Hazard Map.",
+        desc: "Peak Ground Acceleration from the Global Earthquake Model (GEM) Global Seismic Hazard Map.",
       },
       {
         id: "MX-KE2UX-GL8CM-IZSIA",
@@ -147,7 +148,7 @@ export const HAZARD_LAYERS = [
         explainerUrl: "https://www.globalquakemodel.org/gem",
         note: "Maps peak ground acceleration, a measure of earthquake shaking, at the 975-year return period. Estimates come from the Global Earthquake Model (GEM) Global Seismic Hazard Map. ",
         downloads: [["https://gar-data.unepgrid.ch/2026/PGA_975y.tif", 1694849809]],
-        desc: "Peak Ground Acceleration from the GEM Global Seismic Hazard Map.",
+        desc: "Peak Ground Acceleration from the Global Earthquake Model (GEM) Global Seismic Hazard Map.",
       },
       {
         id: "MX-SFF5U-3O2XL-SAIL9",
@@ -155,7 +156,7 @@ export const HAZARD_LAYERS = [
         explainerUrl: "https://www.globalquakemodel.org/gem",
         note: "Maps peak ground acceleration, a measure of earthquake shaking, at the 1,500-year return period. Estimates come from the Global Earthquake Model (GEM) Global Seismic Hazard Map.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/PGA_1500y.tif", 1868360052]],
-        desc: "Peak Ground Acceleration from the GEM Global Seismic Hazard Map.",
+        desc: "Peak Ground Acceleration from the Global Earthquake Model (GEM) Global Seismic Hazard Map.",
       },
       {
         id: "MX-MWJ8Z-JYVYX-N9T0T",
@@ -163,7 +164,7 @@ export const HAZARD_LAYERS = [
         explainerUrl: "https://www.globalquakemodel.org/gem",
         note: "Maps peak ground acceleration, a measure of earthquake shaking, at the 2,475-year return period. Estimates come from the Global Earthquake Model (GEM) Global Seismic Hazard Map.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/PGA_2475y.tif", 2048377198]],
-        desc: "Peak Ground Acceleration from the GEM Global Seismic Hazard Map.",
+        desc: "Peak Ground Acceleration from the Global Earthquake Model (GEM) Global Seismic Hazard Map.",
       },
     ],
     widget: { type: "stepped-slider", label: "Return period" },
@@ -176,7 +177,7 @@ export const HAZARD_LAYERS = [
     note: "Plots earthquakes of magnitude 5.5 and above recorded in the United States Geological Survey (USGS) catalogue over the previous 30 days. The viewer lists a 15-minute refresh interval.  ",
     type: "cc",
     geometry: "point",
-    desc: "USGS Mag >= 5.5, past 30 days. Updated every 15 min.",
+    desc: "United States Geological Survey (USGS) Mag >= 5.5, past 30 days. Updated every 15 min.",
     source: "USGS Earthquake Hazards Program.",
     sourceUrl: "https://earthquake.usgs.gov/earthquakes/feed/",
     citation:
@@ -314,6 +315,7 @@ export const HAZARD_LAYERS = [
     widget: { type: "sub-tabs", label: "Metric" },
   },
   {
+    explainerUrl: "",
     id: null,
     key: "wildfire",
     label: "Wildfire",
@@ -327,7 +329,7 @@ export const HAZARD_LAYERS = [
     r2rCategory: "Societies",
     rrStep: HAZARD_STEP,
     status: AWAITING,
-    note: "Planned map of wildfire hazard. The viewer leaves the hazard measure and reference period unspecified.",
+    note: "Planned map of wildfire hazard. The viewer leaves the hazard measure and reference period unspecified.  ",
   },
   {
     id: null,
