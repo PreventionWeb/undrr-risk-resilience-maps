@@ -77,7 +77,7 @@ export const RISK_LAYERS = [
     sources: [
       {
         id: "MX-VCP83-3E2TG-PJWFJ",
-        label: "Poorest: Earthquake",
+        label: "Recovery Speed",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year earthquake for households in the lowest income quintile within each country. ",
         csvDownload: "yes",
@@ -85,7 +85,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-YBWIB-YLHIV-WKG2H",
-        label: "Poorest: Flood",
+        label: "Recovery Speed",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year flood for households in the lowest income quintile within each country. ",
         csvDownload: "yes",
@@ -93,7 +93,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-RTJQZ-WHX2B-SI4HB",
-        label: "Poorest: Storm",
+        label: "Recovery Speed",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year storm for households in the lowest income quintile within each country. ",
         csvDownload: "yes",
@@ -101,7 +101,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-DMKUU-PAPIT-W4EMP",
-        label: "Poorest: Tsunami",
+        label: "Recovery Speed",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year tsunami for households in the lowest income quintile within each country.  ",
         csvDownload: "yes",
@@ -109,7 +109,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-HHA9G-4VUF9-CREXQ",
-        label: "Richest: Earthquake",
+        label: "Recovery Speed",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year earthquake for households in the highest income quintile within each country. ",
         csvDownload: "yes",
@@ -117,7 +117,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-MDFMH-34XOD-EU9HN",
-        label: "Richest: Flood",
+        label: "Recovery Speed",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year flood for households in the highest income quintile within each country.  ",
         csvDownload: "yes",
@@ -125,7 +125,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-PZYN0-UQZTF-J6I8N",
-        label: "Richest: Storm",
+        label: "Recovery Speed",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year storm for households in the highest income quintile within each country. ",
         csvDownload: "yes",
@@ -133,7 +133,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-O4I9O-FHOJD-EHNNA",
-        label: "Richest: Tsunami",
+        label: "Recovery Speed",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year tsunami for households in the highest income quintile within each country. ",
         csvDownload: "yes",
@@ -159,7 +159,7 @@ export const RISK_LAYERS = [
     sources: [
       {
         id: "MX-443WM-S89FY-2ANCD",
-        label: "Current",
+        label: "AAL to Public Assets",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-losses-to-public-infrastructure",
         note: "Shows the expected direct disaster loss per year to public assets covered by the model under current climate conditions.  ",
         csvDownload: "yes",
@@ -167,7 +167,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-6HW4M-X4PAM-WH46T",
-        label: "RCP 2.6",
+        label: "AAL to Public Assets",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-losses-to-public-infrastructure",
         note: "Shows the expected direct disaster loss per year to public assets covered by the model under the RCP 2.6 climate scenario.  ",
         csvDownload: "yes",
@@ -175,7 +175,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-QLZI0-AXK6X-8OAN7",
-        label: "RCP 8.5",
+        label: "AAL to Public Assets",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-losses-to-public-infrastructure",
         note: "Shows the expected direct disaster loss per year to public assets covered by the model under the RCP 8.5 climate scenario. ",
         csvDownload: "yes",
@@ -203,7 +203,7 @@ export const RISK_LAYERS = [
     sources: [
       {
         id: "MX-2V1JX-EV4WL-AQKZV",
-        label: "Earthquake",
+        label: "PML to Public Assets",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-losses-to-public-infrastructure",
         note: "Modelled direct earthquake losses to public infrastructure at a 1-in-100 year event.  ",
         csvDownload: "yes",
@@ -211,7 +211,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-241F9-QO6FA-T9BU6",
-        label: "Flood",
+        label: "PML to Public Assets",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-losses-to-public-infrastructure",
         note: "Modelled direct flood losses to public infrastructure at a 1-in-100 year event. ",
         csvDownload: "yes",
@@ -219,7 +219,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-T29Z1-M34D1-JUOCG",
-        label: "Storm",
+        label: "PML to Public Assets",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-losses-to-public-infrastructure",
         note: "Modelled direct storm losses to public infrastructure at a 1-in-100 year event.  ",
         csvDownload: "yes",
@@ -227,7 +227,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-IW2XA-WEITA-ROOG4",
-        label: "Tsunami",
+        label: "PML to Public Assets",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-losses-to-public-infrastructure",
         note: "Modelled direct tsunami losses to public infrastructure at a 1-in-100 year event.  ",
         csvDownload: "yes",
@@ -357,7 +357,7 @@ export const RISK_LAYERS = [
     sources: [
       {
         id: "MX-YP5S0-VBMJK-R7IMX",
-        label: "AAL Current",
+        label: "Losses to housing",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-in-housing-losses-aal-pml",
         note: "Shows the expected direct disaster loss per year to modelled housing stock under current climate conditions.  ",
         csvDownload: "yes",
@@ -365,7 +365,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-MKE3F-AONM0-27UM0",
-        label: "AAL RCP 2.6",
+        label: "Losses to housing",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-in-housing-losses-aal-pml",
         note: "Shows the expected direct disaster loss per year to modelled housing stock under the RCP 2.6 climate scenario.  ",
         csvDownload: "yes",
@@ -373,7 +373,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-O1L8F-IKWHZ-VZTO7",
-        label: "AAL RCP 8.5",
+        label: "Losses to housing",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-in-housing-losses-aal-pml",
         note: "Shows the expected direct disaster loss per year to modelled housing stock under the RCP 8.5 climate scenario.  ",
         csvDownload: "yes",
@@ -381,7 +381,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-ZA12C-TU5AH-L9K7P",
-        label: "PML Current",
+        label: "Losses to housing",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-in-housing-losses-aal-pml",
         note: "Shows the modelled level of direct disaster loss to housing at a 1-in-100 year event under current climate conditions, associated with a selected annual exceedance probability.  ",
         csvDownload: "yes",
@@ -389,7 +389,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-XY8R2-9T29I-7235T",
-        label: "PML RCP 2.6",
+        label: "Losses to housing",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-in-housing-losses-aal-pml",
         note: "Shows the modelled level of direct disaster loss to housing at a 1-in-100 year event under the RCP 2.6 climate scenario, associated with a selected annual exceedance probability. ",
         csvDownload: "yes",
@@ -397,7 +397,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-VWYGB-7A6CV-QC1UG",
-        label: "PML RCP 8.5",
+        label: "Losses to housing",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-in-housing-losses-aal-pml",
         note: "Shows the modelled level of direct disaster loss to housing at a 1-in-100 year event under the RCP 8.5 climate scenario, associated with a selected annual exceedance probability. ",
         csvDownload: "yes",
@@ -442,7 +442,7 @@ export const RISK_LAYERS = [
     sources: [
       {
         id: "MX-9NADN-CB8JT-WC1OD",
-        label: "Earthquake",
+        label: "AAL to GDP (2025)",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-average-annual-losses-of-real-gdp-now-and-2050",
         note: "Shows modelled average annual losses from earthquakes as a share of gross domestic product (GDP) in the 2025 baseline. ",
         csvDownload: "yes",
@@ -450,7 +450,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-Y0QE0-24K69-FKLY4",
-        label: "Landslides",
+        label: "AAL to GDP (2025)",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-average-annual-losses-of-real-gdp-now-and-2050",
         note: "Shows modelled average annual losses from landslides as a share of gross domestic product (GDP) in the 2025 baseline.  ",
         csvDownload: "yes",
@@ -458,7 +458,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-1IW5U-0WB6E-23TWY",
-        label: "Tropical Cyclones",
+        label: "AAL to GDP (2025)",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-average-annual-losses-of-real-gdp-now-and-2050",
         note: "Shows modelled average annual losses from tropical cyclones as a share of gross domestic product (GDP) in the 2025 baseline.  ",
         csvDownload: "yes",
@@ -466,7 +466,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-YYCOH-BJR17-AI5DC",
-        label: "Floods",
+        label: "AAL to GDP (2025)",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-average-annual-losses-of-real-gdp-now-and-2050",
         note: "Shows modelled average annual losses from floods as a share of gross domestic product (GDP) in the 2025 baseline.  ",
         csvDownload: "yes",
@@ -474,7 +474,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-GWI29-SUI19-JI9NK",
-        label: "Tsunamis",
+        label: "AAL to GDP (2025)",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-average-annual-losses-of-real-gdp-now-and-2050",
         note: "Shows modelled average annual losses from tsunamis as a share of gross domestic product (GDP) in the 2025 baseline. ",
         csvDownload: "yes",
@@ -500,7 +500,7 @@ export const RISK_LAYERS = [
     sources: [
       {
         id: "MX-D7PMU-PL88W-UYF2D",
-        label: "Earthquake",
+        label: "PML to GDP (2025)",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
         note: "Shows modelled losses from earthquakes at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline.",
         csvDownload: "yes",
@@ -508,7 +508,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-AXEIH-GM2KV-TGOII",
-        label: "Landslides",
+        label: "PML to GDP (2025)",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
         note: "Shows modelled losses from landslides at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline. ",
         csvDownload: "yes",
@@ -516,7 +516,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-V0I12-3KA70-ZVMX9",
-        label: "Tropical Cyclones",
+        label: "PML to GDP (2025)",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
         note: "Shows modelled losses from tropical cyclones at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline. ",
         csvDownload: "yes",
@@ -524,7 +524,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-2C1U4-W0QF9-OQ7EO",
-        label: "Floods",
+        label: "PML to GDP (2025)",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
         note: "Shows modelled losses from floods  at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline.  ",
         csvDownload: "yes",
@@ -532,7 +532,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-C7MNL-TEXT7-TN001",
-        label: "Tsunamis",
+        label: "PML to GDP (2025)",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
         note: "Shows modelled losses from tsunamis  at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline.  ",
         csvDownload: "yes",
@@ -559,7 +559,7 @@ export const RISK_LAYERS = [
     sources: [
       {
         id: "MX-X144T-FVH4D-CNILH",
-        label: "Floods",
+        label: "Fiscal Gap",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-chance-of-a-disaster-exceeding-public-financing-capacity-fiscal-gap",
         note: "Shows how often losses from floods could exceed available public financing. A shorter return period indicates a more frequent potential shortfall.  ",
         csvDownload: "yes",
@@ -567,7 +567,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-6R1HD-1QCSB-CDRCP",
-        label: "Landslides",
+        label: "Fiscal Gap",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-chance-of-a-disaster-exceeding-public-financing-capacity-fiscal-gap",
         note: "Shows how often losses from landslides could exceed available public financing. A shorter return period indicates a more frequent potential shortfall.  ",
         csvDownload: "yes",
@@ -575,7 +575,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-VPWOT-F3J3E-N5CPW",
-        label: "Tropical Cyclones",
+        label: "Fiscal Gap",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-chance-of-a-disaster-exceeding-public-financing-capacity-fiscal-gap",
         note: "Shows how often losses from tropical cyclones could exceed available public financing. A shorter return period indicates a more frequent potential shortfall. ",
         csvDownload: "yes",
@@ -583,7 +583,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-HH3SN-J2JQY-ZKSZV",
-        label: "Earthquake",
+        label: "Fiscal Gap",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-chance-of-a-disaster-exceeding-public-financing-capacity-fiscal-gap",
         note: "Shows how often losses from earthquakes could exceed available public financing. A shorter return period indicates a more frequent potential shortfall.  ",
         csvDownload: "yes",
@@ -591,7 +591,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-I91L8-9WESU-ZXA05",
-        label: "Tsunamis",
+        label: "Fiscal Gap",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-chance-of-a-disaster-exceeding-public-financing-capacity-fiscal-gap",
         note: "Shows how often losses from tsunamis could exceed available public financing. A shorter return period indicates a more frequent potential shortfall.  ",
         csvDownload: "yes",

@@ -82,7 +82,7 @@ export const HAZARD_LAYERS = [
     sources: [
       {
         id: "MX-V07LO-829XA-4BIZ8",
-        label: "Depth",
+        label: "River Flooding",
         explainerUrl: "https://unepgrid.ch/en/activity/1BDE1705",
         note: "Maps modelled river flood depth for a 25-year return period, equivalent to a 4% annual chance of exceedance. “Absent” means no data.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/global_pc_h25glob.tif", 3601777774]],
@@ -91,7 +91,7 @@ export const HAZARD_LAYERS = [
       },
       {
         id: "MX-21A2A-BED99-D8D78",
-        label: "Frequency",
+        label: "River Flooding",
         explainerUrl: "https://unepgrid.ch/en/activity/1BDE1705",
         note: "Maps modelled river flood frequency over return periods ranging from 25 to 1,000 years. “Absent” means no data.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/fl_freq.tif", 33528855]],
@@ -99,7 +99,7 @@ export const HAZARD_LAYERS = [
       },
       {
         id: "MX-4918F-8A0E5-AF76B",
-        label: "Exposure",
+        label: "River Flooding",
         explainerUrl: "https://unepgrid.ch/en/activity/1BDE1705",
         note: "Maps the source dataset’s annual estimate of physical exposure to river flooding. “Absent” means no data.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/fl_phex.tif", 92881938]],
@@ -127,7 +127,7 @@ export const HAZARD_LAYERS = [
     sources: [
       {
         id: "MX-J3YTW-RUQN3-40P87",
-        label: "250 yr",
+        label: "Earthquake PGA",
         explainerUrl: "https://www.globalquakemodel.org/gem",
         note: "Maps peak ground acceleration, a measure of earthquake shaking, at the 250-year return period. Estimates come from the Global Earthquake Model (GEM) Global Seismic Hazard Map.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/PGA_250y.tif", 1124632065]],
@@ -135,7 +135,7 @@ export const HAZARD_LAYERS = [
       },
       {
         id: "MX-4XSGY-9URYF-WMICZ",
-        label: "475 yr",
+        label: "Earthquake PGA",
         explainerUrl: "https://www.globalquakemodel.org/gem",
         note: "Maps peak ground acceleration, a measure of earthquake shaking, at the 475-year return period. Estimates come from the Global Earthquake Model (GEM) Global Seismic Hazard Map.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/PGA_475y.tif", 1392370312]],
@@ -143,7 +143,7 @@ export const HAZARD_LAYERS = [
       },
       {
         id: "MX-KE2UX-GL8CM-IZSIA",
-        label: "975 yr",
+        label: "Earthquake PGA",
         explainerUrl: "https://www.globalquakemodel.org/gem",
         note: "Maps peak ground acceleration, a measure of earthquake shaking, at the 975-year return period. Estimates come from the Global Earthquake Model (GEM) Global Seismic Hazard Map. ",
         downloads: [["https://gar-data.unepgrid.ch/2026/PGA_975y.tif", 1694849809]],
@@ -151,7 +151,7 @@ export const HAZARD_LAYERS = [
       },
       {
         id: "MX-SFF5U-3O2XL-SAIL9",
-        label: "1500 yr",
+        label: "Earthquake PGA",
         explainerUrl: "https://www.globalquakemodel.org/gem",
         note: "Maps peak ground acceleration, a measure of earthquake shaking, at the 1,500-year return period. Estimates come from the Global Earthquake Model (GEM) Global Seismic Hazard Map.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/PGA_1500y.tif", 1868360052]],
@@ -159,7 +159,7 @@ export const HAZARD_LAYERS = [
       },
       {
         id: "MX-MWJ8Z-JYVYX-N9T0T",
-        label: "2475 yr",
+        label: "Earthquake PGA",
         explainerUrl: "https://www.globalquakemodel.org/gem",
         note: "Maps peak ground acceleration, a measure of earthquake shaking, at the 2,475-year return period. Estimates come from the Global Earthquake Model (GEM) Global Seismic Hazard Map.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/PGA_2475y.tif", 2048377198]],
@@ -226,7 +226,7 @@ export const HAZARD_LAYERS = [
     sources: [
       {
         id: "MX-E180C-5B012-AFC77",
-        label: "Wind frequency",
+        label: "Storm: Tropical Cyclone Wind",
         explainerUrl: "https://www.nature.com/articles/s41597-020-0381-2",
         note: "Maps the modelled probability of tropical cyclone wind speeds. The layer describes the wind hazard.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/cy_freqa.tif", 1910781798]],
@@ -234,7 +234,7 @@ export const HAZARD_LAYERS = [
       },
       {
         id: "MX-10AE5-746D1-76777",
-        label: "Wind exposure",
+        label: "Storm: Tropical Cyclone Wind",
         explainerUrl: "https://www.nature.com/articles/s41597-020-0381-2",
         note: "Maps the source dataset’s annual estimate of physical exposure to tropical cyclone winds.  ",
         downloads: [["https://gar-data.unepgrid.ch/2026/cy_phex.tif", 112031411]],
@@ -261,7 +261,7 @@ export const HAZARD_LAYERS = [
     sources: [
       {
         id: "MX-04E66-2E550-81068",
-        label: "Exposure",
+        label: "Landslides",
         explainerUrl: "https://unepgrid.ch/en/activity/1BDE1705",
         note: "Maps the source dataset’s annual estimate of physical exposure to landslides. ",
         downloads: [["https://gar-data.unepgrid.ch/2026/ls_phex.tif", 75723332]],
@@ -269,7 +269,7 @@ export const HAZARD_LAYERS = [
       },
       {
         id: "MX-05247-89997-66A64",
-        label: "Frequency",
+        label: "Landslides",
         explainerUrl: "https://unepgrid.ch/en/activity/1BDE1705",
         note: "Maps how often landslides are modelled to occur on an annual basis.",
         downloads: [["https://gar-data.unepgrid.ch/2026/ls_freq2af.tif", 72848400]],
@@ -296,7 +296,7 @@ export const HAZARD_LAYERS = [
     sources: [
       {
         id: "MX-F0DEE-12D97-6447B",
-        label: "Exposure",
+        label: "Tsunamis",
         explainerUrl: "https://unepgrid.ch/en/activity/1BDE1705",
         note: "Maps the source dataset’s annual estimate of physical exposure to tsunamis.",
         downloads: [["https://gar-data.unepgrid.ch/2026/ts_phex.tif", 11090402]],
@@ -304,7 +304,7 @@ export const HAZARD_LAYERS = [
       },
       {
         id: "MX-D7314-A5044-83377",
-        label: "Frequency",
+        label: "Tsunamis",
         explainerUrl: "https://unepgrid.ch/en/activity/1BDE1705",
         note: "Maps how often tsunamis are modelled to occur on an annual basis.",
         downloads: [["https://gar-data.unepgrid.ch/2026/ts_freqaf.tif", 13032786]],

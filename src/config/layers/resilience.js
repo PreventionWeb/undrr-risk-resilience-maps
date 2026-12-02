@@ -27,7 +27,7 @@ export const RESILIENCE_LAYERS = [
     sources: [
       {
         id: "MX-WOHMT-WYKWK-X25K9",
-        label: "With support",
+        label: "Change in Fiscal Gap",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-of-fiscal-gap-through-drr-and-resilience-measures",
         note: "Shows the modelled change in the disaster financing shortfall under a resilience scenario that includes financial support. ",
         csvDownload: "yes",
@@ -35,7 +35,7 @@ export const RESILIENCE_LAYERS = [
       },
       {
         id: "MX-5GL7W-40NYZ-T1IX1",
-        label: "Without support",
+        label: "Change in Fiscal Gap",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-of-fiscal-gap-through-drr-and-resilience-measures",
         note: "Shows the modelled change in the disaster financing shortfall under a resilience scenario that excludes financial support. ",
         csvDownload: "yes",
@@ -86,7 +86,7 @@ export const RESILIENCE_LAYERS = [
   {
     id: "MX-SL3SM-AR11B-4LQ8T",
     key: "early-warning-coverage",
-    label: "EWS Coverage",
+    label: "Early Warning Coverage",
     explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-multi-hazard-early-warning-system-comprehensiveness-score",
     csvDownload: "yes",
     type: "vt",
