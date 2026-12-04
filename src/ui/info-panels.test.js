@@ -154,11 +154,15 @@ describe("buildSourcesPanel", () => {
     expect(
       panel.querySelector('#sources-hazard a[href="#hazard?layers=landslides"]')?.getAttribute("href"),
     ).toBe("#hazard?layers=landslides");
-    expect(links.find((link) => link.textContent === "Poorest: Earthquake").getAttribute("href")).toBe(
-      "#risk-resilience?layers=recovery-speed",
-    );
     expect(
-      links.find((link) => link.textContent === "Rice AAL (%) – Warming level +2°C").getAttribute("href"),
+      links.find((link) => link.textContent === "Recovery Speed - Poorest: Earthquake").getAttribute("href"),
+    ).toBe("#risk-resilience?layers=recovery-speed");
+    expect(
+      links
+        .find(
+          (link) => link.textContent === "Crop average annual loss (%) - Rice AAL (%) – Warming level +2°C",
+        )
+        .getAttribute("href"),
     ).toBe("#gar?layers=gar26-aal-crops:7");
     expect(panel.querySelector(".sources-planned .sources-map-link")).toBeNull();
   });

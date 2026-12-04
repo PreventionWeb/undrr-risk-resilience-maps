@@ -98,7 +98,7 @@ export const RESILIENCE_LAYERS = [
     initiative: "# hazards covered by an early warning system and # of Admin 2 risk models",
     r2rCategory: "Societies",
     rrStep: STEP_UNDERSTAND,
-    status: AWAITING,
+    //status: AWAITING,
     note: "Number of hazards covered by early warning systems and number of risk models at the second administrative level (Admin 2).",
   },
   {
