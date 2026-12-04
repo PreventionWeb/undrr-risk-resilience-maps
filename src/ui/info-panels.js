@@ -60,10 +60,15 @@ function buildSourcesTable(layers, tabId, downloads) {
       const statusBadge = isTrackedOnly ? statusLabel(status) : "";
       const ids = mapxIds(layer);
       const links = layerLinksHtml(layer, { downloadsEnabled: Boolean(downloads) });
+      // A switchable view's row reads "Layer - View"; any other row keeps the layer's label.
+      const label =
+        source && source.label && source.label !== downloadLayer.label
+          ? `${downloadLayer.label} - ${source.label}`
+          : layer.label;
       const name =
         !isTrackedOnly && available && layer.key
-          ? `<a class="sources-map-link" href="${escapeHtml(formatHash(tabId, [{ key: layer.key, sourceIdx }]))}">${escapeHtml(layer.label)}</a>`
-          : escapeHtml(layer.label);
+          ? `<a class="sources-map-link" href="${escapeHtml(formatHash(tabId, [{ key: layer.key, sourceIdx }]))}">${escapeHtml(label)}</a>`
+          : escapeHtml(label);
       // `mg-table__td--code` puts the cell in Mangrove's code face, so the ids
       // no longer need a `<code>` element each.
       const idCell = ids
