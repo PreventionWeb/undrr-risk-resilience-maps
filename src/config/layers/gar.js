@@ -607,6 +607,7 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
+    status: "disabled-pending-removal",
         explainerUrl: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099542505212567521"
 },
   {
@@ -625,6 +626,7 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
+    status: "disabled-pending-removal",
         explainerUrl: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099542505212567521"
 },
   {
@@ -661,6 +663,7 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
+    status: "disabled-pending-removal",
         explainerUrl: "https://databrowser.uis.unesco.org/"
 },
   {
@@ -679,6 +682,7 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
+    status: "disabled-pending-removal",
         explainerUrl: "https://databrowser.uis.unesco.org/"
 },
   {
@@ -697,6 +701,7 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
+    status: "disabled-pending-removal",
         explainerUrl: "https://databrowser.uis.unesco.org/"
 },
   {
@@ -713,6 +718,7 @@ export const GAR_LAYERS = [
     initiative: "GAR",
     r2rCategory: "GAR2026",
     rrStep: "GAR2026",
+    status: "disabled-pending-removal",
     sources: [
       {
         id: "MX-UAFAN-7CNGH-TO196",

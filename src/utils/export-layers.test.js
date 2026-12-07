@@ -53,8 +53,7 @@ describe("generateLayerInventoryCSV", () => {
     expect(columns[1]).toBe("Category");
   });
 
-  it("ends with the hosted download and CSV download columns, matching data/inventory.csv per view", () => {
-    expect(header.endsWith(",Download URL,Download size (bytes),CSV download")).toBe(true);
+  function byView(text, fields, category) {
     const parseLine = (line) => {
       const cells = [];
       let cur = "";
@@ -74,26 +73,26 @@ describe("generateLayerInventoryCSV", () => {
       cells.push(cur);
       return cells;
     };
-    const byView = (text) => {
-      const [head, ...rows] = text
-        .replace(/^\uFEFF/, "")
-        .split(/\r?\n/)
-        .filter(Boolean)
-        .map(parseLine);
-      const col = (name) => head.indexOf(name);
-      const out = new Map();
-      for (const row of rows) {
-        const id = row[col("MapX view ID")];
-        if (id)
-          out.set(
-            id,
-            ["Download URL", "Download size (bytes)", "CSV download"].map((name) => row[col(name)]),
-          );
-      }
-      return out;
-    };
-    const inventory = byView(readFileSync(join(import.meta.dirname, "../../data/inventory.csv"), "utf8"));
-    const exported = byView(csv);
+    const [head, ...rows] = text
+      .replace(/^\uFEFF/, "")
+      .split(/\r?\n/)
+      .filter(Boolean)
+      .map(parseLine);
+    const col = (name) => head.indexOf(name);
+    const out = new Map();
+    for (const row of rows) {
+      if (category && row[col("Category")] !== category) continue;
+      const id = row[col("MapX view ID")];
+      if (id) out.set(id, fields.map((name) => row[col(name)]));
+    }
+    return out;
+  }
+
+  it("ends with the hosted download and CSV download columns, matching data/inventory.csv per view", () => {
+    expect(header.endsWith(",Download URL,Download size (bytes),CSV download")).toBe(true);
+    const fields = ["Download URL", "Download size (bytes)", "CSV download"];
+    const inventory = byView(readFileSync(join(import.meta.dirname, "../../data/inventory.csv"), "utf8"), fields);
+    const exported = byView(csv, fields);
     expect(inventory.size).toBeGreaterThan(0);
     for (const [id, cells] of inventory) expect(exported.get(id), id).toEqual(cells);
   });
@@ -163,7 +162,7 @@ describe("generateLayerInventoryCSV", () => {
     expect(edraLines[0]).not.toContain("Runtime external view");
   });
 
-  it("exports GAR category layers with their MapX IDs and Uploaded status", () => {
+  it("exports GAR category layers with their inventory MapX IDs and publication statuses", () => {
     const garLines = lines.filter((l) => l.includes(",GAR,"));
     expect(garLines).toHaveLength(64);
     expect(garLines.filter((line) => line.includes("GAR2026"))).toHaveLength(59);
@@ -172,10 +171,12 @@ describe("generateLayerInventoryCSV", () => {
     expect(csv).toContain("ecolosses-gem");
     expect(csv).toContain("disasters-idp");
     expect(csv).toContain("sdg-drought");
-    for (const line of garLines) {
-      expect(line).toMatch(/GAR202[56]/);
-      expect(line).toContain("Uploaded");
-    }
+    for (const line of garLines) expect(line).toMatch(/GAR202[56]/);
+    const fields = ["Inventory status"];
+    const inventory = readFileSync(join(import.meta.dirname, "../../data/inventory.csv"), "utf8");
+    const exported = byView(csv, fields, "GAR");
+    expect(exported.size).toBe(garLines.length);
+    expect(exported).toEqual(byView(inventory, fields, "GAR"));
   });
 
   // --- CSV correctness ---
