@@ -437,7 +437,7 @@ describe("import-inventory --apply", () => {
   it("imports a CSV download decision per compound source and round-trips it", () => {
     const fixture = makeFixture();
     const csvPath = join(fixture, "data/inventory.csv");
-    const lines = readFileSync(csvPath, "utf8").split("\n");
+    const lines = readFileSync(csvPath, "utf8").split(/\r?\n/);
     const index = lines.findIndex((line) => line.includes("MX-YBWIB-YLHIV-WKG2H"));
     lines[index] = lines[index].replace(/,yes$/, ",no: Reviewed and refused for this test.");
     writeFileSync(csvPath, lines.join("\n"));
@@ -475,7 +475,7 @@ describe("import-inventory --apply", () => {
     const fixture = makeFixture();
     const source = join(fixture, "data/inventory.csv");
     const malformed = join(fixture, "malformed.csv");
-    writeFileSync(malformed, readFileSync(source, "utf8").replace(/,yes\n/, ",maybe\n"));
+    writeFileSync(malformed, readFileSync(source, "utf8").replace(/,yes(?=\r?\n)/, ",maybe"));
     const result = spawnSync(
       process.execPath,
       [join(fixture, "scripts/import-inventory.mjs"), "--input", malformed],
@@ -544,7 +544,7 @@ describe("import-inventory --apply", () => {
   it("applies field changes to a compound source whose view id changes in the same import", () => {
     const fixture = makeFixture();
     const csvPath = join(fixture, "data/inventory.csv");
-    const lines = readFileSync(csvPath, "utf8").split("\n");
+    const lines = readFileSync(csvPath, "utf8").split(/\r?\n/);
     const index = lines.findIndex((line) => line.includes("MX-YP5S0-VBMJK-R7IMX"));
     lines[index] = lines[index]
       .replace("MX-YP5S0-VBMJK-R7IMX", "MX-ZZZZZ-NEWID-00001")
@@ -577,7 +577,7 @@ describe("import-inventory --apply", () => {
   it("applies a note change to a source whose view id changes in the same import", () => {
     const fixture = makeFixture();
     const csvPath = join(fixture, "data/inventory.csv");
-    const lines = readFileSync(csvPath, "utf8").split("\n");
+    const lines = readFileSync(csvPath, "utf8").split(/\r?\n/);
     const index = lines.findIndex((line) => line.includes("MX-KU5ID-GHTH8-C2WG3"));
     lines[index] = lines[index]
       .replace("MX-KU5ID-GHTH8-C2WG3", "MX-ZZZZZ-NEWID-00002")
@@ -633,7 +633,7 @@ describe("import-inventory --apply", () => {
     const fixture = makeFixture();
     const source = join(fixture, "data/inventory.csv");
     const malformed = join(fixture, "malformed.csv");
-    const lines = readFileSync(source, "utf8").split("\n");
+    const lines = readFileSync(source, "utf8").split(/\r?\n/);
     const index = lines.findIndex((line) => line.includes("MX-V07LO-829XA-4BIZ8")); // river flooding depth, raster
     lines[index] = lines[index].replace(/,$/, ",yes");
     writeFileSync(malformed, lines.join("\n"));

@@ -11,11 +11,11 @@ describe("buildSourcesPanel", () => {
       row.querySelector('a[href^="mailto:"]'),
     );
     expect(rows).toHaveLength(59);
-    const rice = rows.find((row) => row.textContent.includes("Rice AAL (%) – Warming level +2°C"));
+    const rice = rows.find((row) => row.textContent.includes("Rice AAL (%) - Warming level +2°C"));
     expect(rice.textContent).toContain("MX-KU5ID-GHTH8-C2WG3");
     expect(rice.textContent).toContain("under +2°C warming");
     const request = new URL(rice.querySelector('a[href^="mailto:"]').href);
-    expect(request.searchParams.get("body")).toContain("Map title: Rice AAL (%) – Warming level +2°C");
+    expect(request.searchParams.get("body")).toContain("Map title: Rice AAL (%) - Warming level +2°C");
     expect(request.searchParams.get("body")).toContain("#gar?layers=gar26-aal-crops:7");
   });
   it("hides metrics under development by default, shows them via the toggle", () => {
@@ -132,7 +132,7 @@ describe("buildSourcesPanel", () => {
     const panel = buildSourcesPanel({ downloads: { handleClick } });
     const button = panel.querySelector('[data-view-id="MX-KU5ID-GHTH8-C2WG3"]');
     const row = button.closest("tr");
-    expect(row.textContent).toContain("Rice AAL (%) – Warming level +2°C");
+    expect(row.textContent).toContain("Rice AAL (%) - Warming level +2°C");
     expect(row.textContent).toContain("under +2°C warming");
     expect(row.querySelector('a[href*="methodology#"]')).not.toBeNull();
     expect(row.querySelector('a[href^="mailto:"]')).toBeNull();
@@ -160,7 +160,8 @@ describe("buildSourcesPanel", () => {
     expect(
       links
         .find(
-          (link) => link.textContent === "Crop average annual loss (%) - Rice AAL (%) – Warming level +2°C",
+          //(link) => link.textContent === "Crop average annual loss (%) - Rice AAL (%) – Warming level +2°C",
+          (link) => link.textContent === "Average annual crop losses (%) from drought - Rice AAL (%) - Warming level +2°C",
         )
         .getAttribute("href"),
     ).toBe("#gar?layers=gar26-aal-crops:7");

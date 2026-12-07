@@ -48,7 +48,7 @@ for (const downloads of [false, true]) {
     const sources = page.locator('[data-tab-panel="sources"]');
     expect((await sources.locator(".layer-downloads").count()) > 0).toBe(downloads);
     //const name = "Rice AAL (%) – Warming level +2°C";
-    const name = "Crop average annual loss (%) - Rice AAL (%) – Warming level +2°C";
+    const name = "Average annual crop losses (%) from drought - Rice AAL (%) - Warming level +2°C";
     await sources.getByRole("link", { name, exact: true }).click();
     await expect(page).toHaveURL(/#gar\?layers=gar26-aal-crops:7$/);
     await expect

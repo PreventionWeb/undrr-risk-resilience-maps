@@ -655,9 +655,20 @@ if (revets.length) {
   );
 }
 
+// A forced exit can truncate the inventory report when CI captures it through a pipe.
+async function exitAfterReport(code) {
+  await Promise.all(
+    [process.stdout, process.stderr].map(
+      (stream) =>
+        new Promise((resolve, reject) => stream.write("", (err) => (err ? reject(err) : resolve()))),
+    ),
+  );
+  process.exit(code);
+}
+
 if (!APPLY) {
   console.log("\nDry-run complete. Pass --apply to sync supported inventory fields to JS files.\n");
-  process.exit(0);
+  await exitAfterReport(0);
 }
 
 // ── Apply ─────────────────────────────────────────────────────────────────────
@@ -675,21 +686,21 @@ if (
   applyableStatusChanges.length === 0
 ) {
   console.log("\n--apply: nothing to change.\n");
-  process.exit(0);
+  await exitAfterReport(0);
 }
 
 if (removals.length && !ALLOW_REMOVALS) {
   console.error(
     `\n--apply refused: ${removals.length} removal(s) listed above. Re-run with --allow-removals if they are intended.\n`,
   );
-  process.exit(1);
+  await exitAfterReport(1);
 }
 
 if (revets.length && !CSV_VETTED) {
   console.error(
     `\n--apply refused: ${revets.length} CSV view(s) changed MapX view id (listed above). Vet them, then re-run with --csv-vetted.\n`,
   );
-  process.exit(1);
+  await exitAfterReport(1);
 }
 
 console.log("\n--apply: writing changes...");
@@ -906,7 +917,7 @@ if (unapplied.length) {
       unapplied.map((line) => `  ${line}`).join("\n") +
       "\n",
   );
-  process.exit(1);
+  await exitAfterReport(1);
 }
 for (const [relPath, src] of outputs) {
   writeFileSync(resolve(ROOT, relPath), src, "utf-8");

@@ -191,11 +191,12 @@ for (const clipboardFails of [false, true]) {
       });
     }, clipboardFails);
     await gotoApp(page, "#gar?layers=gar26-aal-crops:7");
-    const row = layerRow(page, "Crop average annual loss (%)");
+    //const row = layerRow(page, "Crop average annual loss (%)");
+    const row = layerRow(page, "Average annual crop losses (%) from drought");
     await settled(row);
     const trigger = row.getByRole("button", { name: "Citation, methodology and downloads", exact: true });
     await trigger.click();
-    const parent = page.getByRole("dialog", { name: /^Resources: Crop average annual loss/ });
+    const parent = page.getByRole("dialog", { name: /^Resources: Average annual crop losses/ });
     const citation = parent.locator("[data-mg-cite-this]");
     const approved = "Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.";
     const text = `${approved}\n\nMap link: ${page.url()}`;
@@ -230,10 +231,12 @@ for (const clipboardFails of [false, true]) {
 test("a blocked citation enhancement leaves the supplied citation readable", async ({ page }) => {
   await page.route("**/vendor/mangrove/cite-this.js*", (route) => route.abort());
   await gotoApp(page, "#gar?layers=gar26-aal-crops:7");
-  const row = layerRow(page, "Crop average annual loss (%)");
+  //const row = layerRow(page, "Crop average annual loss (%)");
+  const row = layerRow(page, "Average annual crop losses (%) from drought");
   await settled(row);
   await row.getByRole("button", { name: "Citation, methodology and downloads", exact: true }).click();
-  const parent = page.getByRole("dialog", { name: /^Resources: Crop average annual loss/ });
+  //const parent = page.getByRole("dialog", { name: /^Resources: Crop average annual loss/ });
+  const parent = page.getByRole("dialog", { name: /^Resources: Average annual crop losses/ });
   await expect(parent.locator("[data-mg-cite-this-text]")).toHaveText(
     `Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.\n\nMap link: ${page.url()}`,
   );
@@ -259,8 +262,10 @@ for (const clipboardFails of [false, true]) {
       });
     }, clipboardFails);
     await gotoApp(page, "#gar?layers=gar26-aal-crops:7,gar26-pml-crops:3");
-    await settled(layerRow(page, "Crop average annual loss (%)"));
-    await settled(layerRow(page, "Crop loss: 50-year drought (%)"));
+    //await settled(layerRow(page, "Crop average annual loss (%)"));
+    await settled(layerRow(page, "Average annual crop losses (%) from drought"));
+    //await settled(layerRow(page, "Crop loss: 50-year drought (%)"));
+    await settled(layerRow(page, "Probable maximum crop losses (%) from drought"));
     await page.getByRole("button", { name: "Share map", exact: true }).click();
     const modal = page.getByRole("dialog", { name: "Share this map", exact: true });
     const metrics = modal.locator(".metric-resources-dialog__map");
@@ -375,7 +380,8 @@ for (const placement of ["field", "dialog"]) {
         { placement, outcome },
       );
       await gotoApp(page, "#gar?layers=gar26-aal-crops:7");
-      await settled(layerRow(page, "Crop average annual loss (%)"));
+      //await settled(layerRow(page, "Crop average annual loss (%)"));
+      await settled(layerRow(page, "Average annual crop losses (%) from drought"));
       await page.getByRole("button", { name: "Share map", exact: true }).click();
       const parent = page.getByRole("dialog", { name: "Share this map", exact: true });
       await parent.getByRole("button", { name: /^Copy citation:/ }).click();

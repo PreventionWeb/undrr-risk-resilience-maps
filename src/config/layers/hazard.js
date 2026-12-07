@@ -44,7 +44,7 @@ export const HAZARD_LAYERS = [
       provider: "edra-agriculture",
       defaults: { crop: "WHEAT", scenario: "20" },
     },
-    note: "Shows the European Drought Risk Atlas estimate of average annual yield reduction due to drought, expressed as a percentage of expected yield. Select barley, maize or wheat and a climate scenario for European NUTS 2 (Nomenclature of Territorial Units for Statistics) regions.",
+    note: "Shows the European Drought Risk Atlas (EDRA) estimate of average annual yield reduction due to drought, expressed as a percentage of expected yield. Select barley, maize or wheat and a climate scenario for European NUTS 2 (Nomenclature of Territorial Units for Statistics) regions.",
   },
   {
     explainerUrl: "",
