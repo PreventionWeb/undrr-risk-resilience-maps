@@ -224,7 +224,7 @@ export const GAR_LAYERS = [
     sources: [
       {
         id: "MX-78U0U-BEVOJ-FLK1Z",
-        label: "Wheat PML 50 Years – Current climate",
+        label: "Wheat PML - 1 in 50 Years - Current climate",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
         note: "Shows drought-related wheat production losses from a 1-in-50-year event under current climate, as a percentage of current national average production.",
@@ -232,7 +232,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-JRK39-37KVL-IJJ94",
-        label: "Wheat PML 50 Years – Warming level +2°C",
+        label: "Wheat PML - 1 in 50 Years - Warming level +2°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
         note: "Shows drought-related wheat production losses from a 1-in-50-year event under +2°C warming, as a percentage of current national average production.",
@@ -240,7 +240,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-0IBHG-7TSG0-WZQDP",
-        label: "Wheat PML 50 Years – Warming level +3°C",
+        label: "Wheat PML - 1 in 50 Years - Warming level +3°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
         note: "Shows drought-related wheat production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.",
@@ -248,7 +248,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-FZYQQ-DENKB-BFA8X",
-        label: "Maize PML 50 Years – Current climate",
+        label: "Maize PML - 1 in 50 Years - Current climate",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
         note: "Shows drought-related maize production losses from a 1-in-50-year event under current climate, as a percentage of current national average production.",
@@ -256,7 +256,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-114YI-7PVSK-QYDA4",
-        label: "Maize PML 50 Years – Warming level +2°C",
+        label: "Maize PML - 1 in 50 Years - Warming level +2°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
         note: "Shows drought-related maize production losses from a 1-in-50-year event under +2°C warming, as a percentage of current national average production.",
@@ -264,7 +264,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-K3JC8-BS9WN-VF5QL",
-        label: "Maize PML 50 Years – Warming level +3°C",
+        label: "Maize PML - 1 in 50 Years - Warming level +3°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
         note: "Shows drought-related maize production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.",
@@ -272,7 +272,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-1U3CC-72NY1-1H41D",
-        label: "Rice PML 50 Years – Current climate",
+        label: "Rice PML - 1 in 50 Years - Current climate",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
         note: "Shows drought-related rice production losses from a 1-in-50-year event under current climate, as a percentage of current national average production.",
@@ -280,7 +280,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-58VRP-DC61S-U5NT7",
-        label: "Rice PML 50 Years – Warming level +2°C",
+        label: "Rice PML - 1 in 50 Years - Warming level +2°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
         note: "Shows drought-related rice production losses from a 1-in-50-year event under +2°C warming, as a percentage of current national average production.",
@@ -288,7 +288,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-D1BQT-8E7R1-X6QXH",
-        label: "Rice PML 50 Years – Warming level +3°C",
+        label: "Rice PML - 1 in 50 Years - Warming level +3°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
         note: "Shows drought-related rice production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.",
@@ -296,7 +296,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-Q0JWA-V69UI-YRDXZ",
-        label: "Soybean PML 50 Years – Current climate",
+        label: "Soybean PML - 1 in 50 Years - Current climate",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
         note: "Shows drought-related soybean production losses from a 1-in-50-year event under current climate, as a percentage of current national average production.",
@@ -304,7 +304,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-KV1RC-IJ1LI-5UDUZ",
-        label: "Soybean PML 50 Years – Warming level +2°C",
+        label: "Soybean PML - 1 in 50 Years - Warming level +2°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
         note: "Shows drought-related soybean production losses from a 1-in-50-year event under +2°C warming, as a percentage of current national average production.",
@@ -312,7 +312,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-3SDJP-VGY08-QND0V",
-        label: "Soybean PML 50 Years – Warming level +3°C",
+        label: "Soybean PML - 1 in  50 Years - Warming level +3°C",
         csvDownload: "yes",
         desc: "Probable maximum loss for crops.",
         note: "Shows drought-related soybean production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.",

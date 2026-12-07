@@ -159,7 +159,7 @@ export const RISK_LAYERS = [
     sources: [
       {
         id: "MX-443WM-S89FY-2ANCD",
-        label: "Current",
+        label: "Current climate",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-losses-to-public-infrastructure",
         note: "Shows the expected direct disaster loss per year to public assets covered by the model under current climate conditions.",
         csvDownload: "yes",
@@ -315,7 +315,7 @@ export const RISK_LAYERS = [
       },
       {
         id: null,
-        label: "Maize  - 1 in 100 year drought event",
+        label: "Maize - 1 in 100 year drought event",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
         note: "Shows modelled drought-related maize production losses at a specified return period.",
@@ -323,7 +323,7 @@ export const RISK_LAYERS = [
       },
       {
         id: null,
-        label: "Rice  - 1 in 100 year drought event",
+        label: "Rice - 1 in 100 year drought event",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
         note: "Shows modelled drought-related rice production losses at a specified return period.",
@@ -331,7 +331,7 @@ export const RISK_LAYERS = [
       },
       {
         id: null,
-        label: "Soybean  - 1 in 100 year drought event",
+        label: "Soybean - 1 in 100 year drought event",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
         note: "Shows modelled drought-related soybean production losses at a specified return period.",
