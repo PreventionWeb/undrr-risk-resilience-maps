@@ -77,7 +77,6 @@ test("a copied category link opens Sources at that section", async ({ page }) =>
 for (const [id, selection] of [
   ["MX-D6YN2-LS2CM-90HEQ", "drought-food-price-correlation"],
   ["MX-M28TX-840DM-HCYBJ", "food-import-dependence:1"],
-  ["MX-FBFCK-NRXK9-6TFKN", "drought-limited-health-protection:5"],
 ]) {
   test(`new GAR map ${selection} opens its exact view from Sources and survives reload`, async ({ page }) => {
     await gotoApp(page, "#sources");
@@ -93,3 +92,16 @@ for (const [id, selection] of [
     await expect.poll(() => page.evaluate(() => window.__mapxStub?.openViews)).toEqual([id]);
   });
 }
+
+test("Sources lists the pending-removal health protection view without map or download controls", async ({ page }) => {
+  await gotoApp(page, "#sources");
+  const planned = page.locator("#sources-gar .sources-planned");
+  const row = planned.locator("tbody tr").filter({ hasText: "MX-FBFCK-NRXK9-6TFKN" });
+  await expect(planned).toBeHidden();
+  await page.getByText("Show metrics under development", { exact: true }).click();
+  await planned.locator("summary").click();
+  await expect(row.getByText("Pending removal", { exact: true })).toBeVisible();
+  await expect(row.locator(".sources-map-link")).toHaveCount(0);
+  await expect(row.locator(".layer-downloads")).toHaveCount(0);
+  await expect(row.locator('a[href*="unicef.org"]')).toHaveCount(0);
+});
