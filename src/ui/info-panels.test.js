@@ -160,7 +160,8 @@ describe("buildSourcesPanel", () => {
     expect(
       links
         .find(
-          (link) => link.textContent === "Crop average annual loss (%) - Rice AAL (%) – Warming level +2°C",
+          //(link) => link.textContent === "Crop average annual loss (%) - Rice AAL (%) – Warming level +2°C",
+          (link) => link.textContent === "Average annual crop losses (%) from drought – Rice AAL (%) – Warming level +2°C",
         )
         .getAttribute("href"),
     ).toBe("#gar?layers=gar26-aal-crops:7");

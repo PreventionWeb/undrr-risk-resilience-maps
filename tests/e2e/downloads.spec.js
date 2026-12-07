@@ -240,13 +240,15 @@ test("metric resources preserve the scenario, support downloads and return focus
   page,
 }) => {
   await gotoApp(page, "#gar?layers=gar26-aal-crops:7");
-  const row = layerRow(page, "Crop average annual loss (%)");
+  //const row = layerRow(page, "Crop average annual loss (%)");
+  const row = layerRow(page, "Average annual crop losses (%) from drought");
   await settled(row);
   const trigger = row.getByRole("button", { name: "Citation, methodology and downloads", exact: true });
   const before = await openViews(page);
   await trigger.click();
   const resources = page.getByRole("dialog", {
-    name: "Resources: Crop average annual loss (%) – Rice AAL (%) – Warming level +2°C",
+    //name: "Resources: Crop average annual loss (%) – Rice AAL (%) – Warming level +2°C",
+    name: "Resources: Average annual crop losses (%) from drought – Rice AAL (%) - Warming level +2°C",
     exact: true,
   });
   await expect(resources).toBeVisible();
