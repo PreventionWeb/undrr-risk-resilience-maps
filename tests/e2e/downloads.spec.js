@@ -84,7 +84,7 @@ test("Sources downloads a values-only CSV without selecting the map", async ({ p
 test("closing the dialog mid-fetch keeps the displayed map intact", async ({ page }) => {
   await page.goto("/?downloads=1#risk-resilience?layers=recovery-speed");
   await page.waitForFunction(() => window.__mapxStub?.ready === true);
-  const row = layerRow(page, "Recovery Speed");
+  const row = layerRow(page, "Recovery Speed after an extreme disaster event (household level)");
   await settled(row);
   await page.evaluate(() => {
     window.__mapxStub.tableDelayMs = 600;
@@ -123,7 +123,7 @@ test("a slow CSV read shows honest progress and a cancellable wait hint without 
 }, testInfo) => {
   await page.emulateMedia({ reducedMotion: "reduce", forcedColors: "active" });
   await gotoApp(page, "#risk-resilience?layers=recovery-speed");
-  const row = layerRow(page, "Recovery Speed");
+  const row = layerRow(page, "Recovery Speed after an extreme disaster event (household level)");
   await settled(row);
   await page.clock.install();
   await page.evaluate(() => {

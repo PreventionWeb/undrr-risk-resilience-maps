@@ -34,8 +34,8 @@ test.describe("shared link", () => {
     await gotoApp(page, "#risk-resilience?layers=recovery-speed,pml-public:1");
 
     await expect(page).toHaveURL(/#risk-resilience\?layers=recovery-speed$/);
-    await expect(layerSwitch(layerRow(page, "Recovery Speed"))).toBeChecked();
-    await expect(layerSwitch(layerRow(page, "PML to Public Assets"))).toHaveCount(0);
+    await expect(layerSwitch(layerRow(page, "Recovery Speed after an extreme disaster event (household level)"))).toBeChecked();
+    await expect(layerSwitch(layerRow(page, "Probable Maximum Losses to Public Assets"))).toHaveCount(0);
     expect(await openViews(page)).toHaveLength(1);
   });
 

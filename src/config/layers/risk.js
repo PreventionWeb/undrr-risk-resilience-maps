@@ -63,7 +63,7 @@ export const RISK_LAYERS = [
   {
     id: null,
     key: "recovery-speed",
-    label: "Recovery Speed",
+    label: "Recovery Speed after an extreme disaster event (household level)",
     type: "vt",
     geometry: "point",
     desc: "Recovery speed of consumption levels after a 1:100 event, by income group and hazard type.",
@@ -77,15 +77,15 @@ export const RISK_LAYERS = [
     sources: [
       {
         id: "MX-VCP83-3E2TG-PJWFJ",
-        label: "Poorest: Earthquake",
+        label: "Lowest income: Earthquake",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
-        note: "Shows modelled consumption recovery after a 1-in-100-year earthquake for households in the lowest income quintile within each country.",
+        note: "Shows modelled consumption recovery after a 1-in-100-year earthquake for households in the lowest and highest income quintile within each country.",
         csvDownload: "yes",
         desc: "Poorest households - 1:100 earthquake event.",
       },
       {
         id: "MX-YBWIB-YLHIV-WKG2H",
-        label: "Poorest: Flood",
+        label: "Lowest income: Flood",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year flood for households in the lowest income quintile within each country.",
         csvDownload: "yes",
@@ -93,7 +93,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-RTJQZ-WHX2B-SI4HB",
-        label: "Poorest: Storm",
+        label: "Lowest income: Storm",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year storm for households in the lowest income quintile within each country.",
         csvDownload: "yes",
@@ -101,7 +101,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-DMKUU-PAPIT-W4EMP",
-        label: "Poorest: Tsunami",
+        label: "Lowest income: Tsunami",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year tsunami for households in the lowest income quintile within each country.",
         csvDownload: "yes",
@@ -109,7 +109,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-HHA9G-4VUF9-CREXQ",
-        label: "Richest: Earthquake",
+        label: "Highest income: Earthquake",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year earthquake for households in the highest income quintile within each country.",
         csvDownload: "yes",
@@ -117,7 +117,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-MDFMH-34XOD-EU9HN",
-        label: "Richest: Flood",
+        label: "Highest income: Flood",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year flood for households in the highest income quintile within each country.",
         csvDownload: "yes",
@@ -125,7 +125,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-PZYN0-UQZTF-J6I8N",
-        label: "Richest: Storm",
+        label: "Highest income: Storm",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year storm for households in the highest income quintile within each country.",
         csvDownload: "yes",
@@ -133,7 +133,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-O4I9O-FHOJD-EHNNA",
-        label: "Richest: Tsunami",
+        label: "Highest income: Tsunami",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
         note: "Shows modelled consumption recovery after a 1-in-100-year tsunami for households in the highest income quintile within each country.",
         csvDownload: "yes",
@@ -145,7 +145,7 @@ export const RISK_LAYERS = [
   {
     id: null,
     key: "aal-public",
-    label: "AAL to Public Assets",
+    label: "Average Annual Damage to Public Assets",
     type: "vt",
     geometry: "point",
     desc: "Average annual loss for public assets under current and future climate scenarios.",
@@ -161,7 +161,7 @@ export const RISK_LAYERS = [
         id: "MX-443WM-S89FY-2ANCD",
         label: "Current climate",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-losses-to-public-infrastructure",
-        note: "Shows the expected direct disaster loss per year to public assets covered by the model under current climate conditions.",
+        note: "Shows the expected annual direct disaster losses to public infrastructure covered by the model under current climate conditions, calculated as the sum of losses from five hazards: earthquakes, floods, landslides, tropical cyclones, and tsunamis.",
         csvDownload: "yes",
         desc: "AAL for public assets under current climate.",
       },
@@ -169,7 +169,7 @@ export const RISK_LAYERS = [
         id: "MX-6HW4M-X4PAM-WH46T",
         label: "RCP 2.6",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-losses-to-public-infrastructure",
-        note: "Shows the expected direct disaster loss per year to public assets covered by the model under the RCP 2.6 climate scenario.",
+        note: "Shows the expected direct disaster loss per year to public infrastructure covered by the model under the RCP 2.6 climate scenario.",
         csvDownload: "yes",
         desc: "AAL for public assets under RCP 2.6.",
       },
@@ -177,7 +177,7 @@ export const RISK_LAYERS = [
         id: "MX-QLZI0-AXK6X-8OAN7",
         label: "RCP 8.5",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-losses-to-public-infrastructure",
-        note: "Shows the expected direct disaster loss per year to public assets covered by the model under the RCP 8.5 climate scenario.",
+        note: "Shows the expected direct disaster loss per year to public infrastructure covered by the model under the RCP 8.5 climate scenario.",
         csvDownload: "yes",
         desc: "AAL for public assets under RCP 8.5.",
       },
@@ -187,7 +187,7 @@ export const RISK_LAYERS = [
   {
     id: null,
     key: "pml-public",
-    label: "PML to Public Assets",
+    label: "Probable Maximum Losses to Public Assets",
     type: "vt",
     geometry: "point",
     desc: "Direct probable maximum losses to public infrastructure, by hazard.",
@@ -239,7 +239,7 @@ export const RISK_LAYERS = [
   {
     id: null,
     key: "aal-crops",
-    label: "AAL to Crops",
+    label: "Average Annual Crop Losses from Droughts",
     type: "vt",
     geometry: "point",
     desc: "Average annual loss for crops.",
@@ -291,7 +291,7 @@ export const RISK_LAYERS = [
   {
     id: null,
     key: "pml-crops",
-    label: "PML to Crops",
+    label: "Probable Maximum Crop Losses from Droughts",
     type: "vt",
     geometry: "point",
     desc: "Probable maximum loss for crops.",
@@ -307,7 +307,7 @@ export const RISK_LAYERS = [
     sources: [
       {
         id: null,
-        label: "Wheat  - 1 in 100 year drought event",
+        label: "Wheat - 1 in 100 year drought event",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
         note: "Shows modelled drought-related wheat production losses at a specified return period.",
@@ -343,7 +343,7 @@ export const RISK_LAYERS = [
   {
     id: null,
     key: "aal-pml-housing",
-    label: "Losses to housing",
+    label: "Disaster Losses to housing",
     type: "vt",
     geometry: "point",
     desc: "Average annual loss and probable maximum loss for housing stock under current and future climate scenarios.",
@@ -429,7 +429,7 @@ export const RISK_LAYERS = [
   {
     id: null,
     key: "aal-to-gdp-2025",
-    label: "AAL to GDP (2025)",
+    label: "Average Annual Losses to GDP from Disasters (2025)",
     type: "vt",
     geometry: "point",
     desc: "Average annual loss as a share of GDP (2025 baseline), by hazard.",
@@ -487,7 +487,7 @@ export const RISK_LAYERS = [
   {
     id: null,
     key: "pml-to-gdp-2025",
-    label: "PML to GDP (2025)",
+    label: "Probable Maximum Losses to GDP from Disasters (2025)",
     type: "vt",
     geometry: "point",
     desc: "Probable maximum loss as a share of GDP (2025 baseline), by hazard.",
@@ -550,7 +550,7 @@ export const RISK_LAYERS = [
   {
     id: null,
     key: "current-fiscal-gap",
-    label: "Fiscal Gap",
+    label: "Fiscal Gap after a Disaster",
     type: "vt",
     geometry: "point",
     desc: "Current fiscal gap (cost of uninsured disaster losses) by hazard.",

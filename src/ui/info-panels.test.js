@@ -155,7 +155,7 @@ describe("buildSourcesPanel", () => {
       panel.querySelector('#sources-hazard a[href="#hazard?layers=landslides"]')?.getAttribute("href"),
     ).toBe("#hazard?layers=landslides");
     expect(
-      links.find((link) => link.textContent === "Recovery Speed - Poorest: Earthquake").getAttribute("href"),
+      links.find((link) => link.textContent === "Recovery Speed after an extreme disaster event (household level) - Lowest income: Earthquake").getAttribute("href"),
     ).toBe("#risk-resilience?layers=recovery-speed");
     expect(
       links
