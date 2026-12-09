@@ -338,7 +338,7 @@ export const GAR_LAYERS = [
     sources: [
       {
         id: "MX-8DHMQ-LRK3K-53041",
-        label: "Wheat production (%) – Top 25 producers",
+        label: "Wheat production (%) - Top 25 producers",
         csvDownload: "yes",
         desc: "Top 25 production",
         note: "Shows the share of global wheat production supplied by the 25 largest producers.",
@@ -346,7 +346,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-V9BNK-6JP5H-XCJ20",
-        label: "Maize production (%) – Top 25 producers",
+        label: "Maize production (%) - Top 25 producers",
         csvDownload: "yes",
         desc: "Top 25 production",
         note: "Shows the share of global maize production supplied by the 25 largest producers.",
@@ -354,7 +354,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-P7CDI-BQGF4-KAGN6",
-        label: "Rice production (%) – Top 25 producers",
+        label: "Rice production (%) - Top 25 producers",
         csvDownload: "yes",
         desc: "Top 25 production",
         note: "Shows the share of global rice production supplied by the 25 largest producers.",
@@ -362,7 +362,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-TYQLC-0R380-BNRPM",
-        label: "Soybean production (%) – Top 25 producers",
+        label: "Soybean production (%) - Top 25 producers",
         csvDownload: "yes",
         desc: "Top 25 production",
         note: "Shows the share of global soybean production supplied by the 25 largest producers.",
@@ -388,7 +388,7 @@ export const GAR_LAYERS = [
     sources: [
       {
         id: "MX-JCMXL-3WXSH-TK16M",
-        label: "Global AAL (Billion USD) – Current climate",
+        label: "Global AAL (Billion USD) - Current climate",
         csvDownload: "yes",
         desc: "Average annual loss for crops.",
         note: "Shows average annual drought-related economic losses across maize, rice, soybean and wheat, in $ billion.",
@@ -396,7 +396,7 @@ export const GAR_LAYERS = [
       },
       {
         id: "MX-H8H7M-X4L16-A01Q4",
-        label: "Global AAL (% GDP) – Current climate",
+        label: "Global AAL (% GDP) - Current climate",
         csvDownload: "yes",
         desc: "Average annual loss for crops.",
         note: "Shows average annual drought-related economic losses across maize, rice, soybean and wheat, as a percentage of gross domestic product (GDP).",
@@ -487,7 +487,7 @@ export const GAR_LAYERS = [
     geometry: "polygon",
     desc: "Share of four crops production value associated with declining land, expressed as a percentage.",
     source: "FAO/CROPGRIDS/JRC LPD",
-    citation: "Data:UNDRR calculations based on FAOSTAT Value of Agricultural Production; CROPGRIDS v1.08 (Tang et al., 2024); and European Commission Joint Research Centre (EC-JRC) Land Productivity Dynamics, 2000–2019. Cartography: UNEP GRID.",
+    citation: "Data:UNDRR calculations based on FAOSTAT Value of Agricultural Production; CROPGRIDS v1.08 (Tang et al., 2024); and European Commission Joint Research Centre (EC-JRC) Land Productivity Dynamics, 2000-2019. Cartography: UNEP GRID.",
     license: "CC BY 4.0",
     project: UNDRR,
     initiative: "GAR",
@@ -540,14 +540,14 @@ export const GAR_LAYERS = [
   {
     id: "MX-D6YN2-LS2CM-90HEQ",
     key: "drought-food-price-correlation",
-    label: "Agricultural drought and food-price anomalies, 2010–2024.",
+    label: "Agricultural drought and food-price anomalies, 2010-2024.",
     type: "vt",
     geometry: "polygon",
-    desc: "Rank correlation between agricultural drought and food-price anomalies after accounting for global shocks, 2010–2024.",
+    desc: "Rank correlation between agricultural drought and food-price anomalies after accounting for global shocks, 2010-2024.",
     source: "FAO / CROPGRIDS v1.08 (Tang et al., 2024)",
     citation: "Data: Food and Agriculture Organization of the United Nations (FAO), 2026. Tang et al., 2024. Cartography: UNEP GRID.",
     license: "CC BY 4.0",
-    note: "Shows the association between agricultural drought (ASI) and food-price anomalies (IFPA) after accounting for global shocks, 2010–2024.",
+    note: "Shows the association between agricultural drought (ASI) and food-price anomalies (IFPA) after accounting for global shocks, 2010-2024.",
     csvDownload: "yes",
     project: UNDRR,
     initiative: "GAR",
@@ -561,7 +561,7 @@ export const GAR_LAYERS = [
     label: "Difference in recovery time between the poorest and the richest households following a 1-in-100 year modelled flood event",
     type: "vt",
     geometry: "polygon",
-    desc: "Difference in modelled recovery time between the poorest and richest households following a 1-in-100-year flood.",
+    desc: "Difference in recovery time between the poorest and richest households following a 1-in-100-year flood.",
     source: "World Bank Unbreakable / Global Socio-Economic Resilience to Natural Disasters data. Indicator calculated and processed by UNDRR for the Risk to Resilience Metrics initiative.",
     citation: "Middelanis, R.; Jafino, B. A.; Hill, R.; Nguyen, M. C.; Hallegatte, S. 2025. Reproducibility package for Global Socio-Economic Resilience To Natural Disasters. World Bank Reproducible Research Repository.",
     license: "Modified BSD 3-Clause. Source data derived from the World Bank Reproducibility Package for Global Socio-Economic Resilience To Natural Disasters. Indicator calculated and processed by UNDRR.",
@@ -581,7 +581,7 @@ export const GAR_LAYERS = [
     geometry: "polygon",
     desc: "Difference in food insecurity between women and men in 2023, expressed in percentage points.",
     source: "UN Woman using International Futures (IFs)/FAO, 2023",
-    citation: "Data: UN Women using Pardee Institute for International Futures (IFs, food insecurity by sex, 2023; and FAO GIEWS Agricultural Stress Index System (ASIS), historic agricultural-drought frequency, 1984–2024. Cartography: UNEP GRID.",
+    citation: "Data: UN Women using Pardee Institute for International Futures (IFs, food insecurity by sex, 2023; and FAO GIEWS Agricultural Stress Index System (ASIS), historic agricultural-drought frequency, 1984-2024. Cartography: UNEP GRID.",
     license: "CC BY 4.0",
     note: "Shows the difference in food insecurity between women and men in 2023, expressed in percentage points.",
     csvDownload: "yes",
@@ -597,7 +597,7 @@ export const GAR_LAYERS = [
     label: "Time to recover half of asset losses after a modelled 1-in-100-year flood, compared between the poorest and richest of households in each country",
     type: "vt",
     geometry: "polygon",
-    desc: "Relative index of the time needed to recover half of losses.",
+    desc: "Relative index of the time (years) needed to recover half of losses",
     source: "World Bank Unbreakable / Global Socio-Economic Resilience to Natural Disasters data. Indicator calculated and processed by UNDRR for the Risk to Resilience Metrics initiative.",
     citation: "Middelanis, R.; Jafino, B. A.; Hill, R.; Nguyen, M. C.; Hallegatte, S. 2025. Reproducibility package for Global Socio-Economic Resilience To Natural Disasters. World Bank Reproducible Research Repository.",
     license: "Modified BSD 3-Clause. Source data derived from the World Bank Reproducibility Package for Global Socio-Economic Resilience To Natural Disasters. Indicator calculated and processed by UNDRR.",
@@ -616,7 +616,7 @@ export const GAR_LAYERS = [
     label:  "Time to recover half of household asset losses after a modelled 1-in-100-year flood, expressed as the recovery time of the poorest of households divided by that of the richest within each country",
     type: "vt",
     geometry: "polygon",
-    desc: "Ratio for the time needed to recover half of losses.",
+    desc: "Ratio for the time (years) needed to recover half of losses.",
     source: "World Bank Unbreakable / Global Socio-Economic Resilience to Natural Disasters data. Indicator calculated and processed by UNDRR for the Risk to Resilience Metrics initiative.",
     citation: "Middelanis, R.; Jafino, B. A.; Hill, R.; Nguyen, M. C.; Hallegatte, S. 2025. Reproducibility package for Global Socio-Economic Resilience To Natural Disasters. World Bank Reproducible Research Repository.",
     license: "Modified BSD 3-Clause. Source data derived from the World Bank Reproducibility Package for Global Socio-Economic Resilience To Natural Disasters. Indicator calculated and processed by UNDRR.",
@@ -650,7 +650,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-QUL59-5SZQB-LBJD4",
     key: "drought-enrolled-students",
-    label: "Enrolled Students Exposed to Severe Agricultural Drought",
+    label: "Number of enrolled students exposed to severe agricultural drought",
     type: "vt",
     geometry: "polygon",
     desc: "Number of enrolled students exposed to severe agricultural drought.",
@@ -688,7 +688,7 @@ export const GAR_LAYERS = [
   {
     id: "MX-KRULQ-9FTDV-49FTX",
     key: "drought-enrolled-girls-parity",
-    label: "Girls’ Shortfall From Parity Among Enrolled Students Exposed to Severe Agricultural Drought (pp)",
+    label: "Girls’ Enrolment Parity Gap (pp)",
     type: "vt",
     geometry: "polygon",
     desc: "Girls’ shortfall from parity among enrolled students exposed to severe agricultural drought, expressed in percentage points.",
@@ -788,7 +788,7 @@ export const GAR_LAYERS = [
     sources: [
       {
         id: "MX-RGZZ8-T3H90-XL5W3",
-        label: "Vulnerability Index – Wheat (%)",
+        label: "Vulnerability Index - Wheat (%)",
         desc: "Food import vulnerability indicator for wheat, expressed as a percentage.",
         note: "Shows the food import vulnerability index for wheat, expressed as a percentage.",
         csvDownload: "yes",
@@ -796,7 +796,7 @@ export const GAR_LAYERS = [
 },
       {
         id: "MX-WF5BE-4SIHX-Z32EI",
-        label: "Vulnerability Index – Soybeans (%)",
+        label: "Vulnerability Index - Soybeans (%)",
         desc: "Food import vulnerability indicator for soybeans, expressed as a percentage.",
         note: "Shows the food import vulnerability index for soybeans, expressed as a percentage.",
         csvDownload: "yes",
@@ -804,7 +804,7 @@ export const GAR_LAYERS = [
 },
       {
         id: "MX-3A51N-TXIRR-3GJO2",
-        label: "Vulnerability Index – Rice (%)",
+        label: "Vulnerability Index - Rice (%)",
         desc: "Food import vulnerability indicator for rice, expressed as a percentage.",
         note: "Shows the food import vulnerability index for rice, expressed as a percentage.",
         csvDownload: "yes",
@@ -812,7 +812,7 @@ export const GAR_LAYERS = [
 },
       {
         id: "MX-3TCG2-7S4LK-THW7O",
-        label: "Vulnerability Index – Maize (%)",
+        label: "Vulnerability Index - Maize (%)",
         desc: "Food import vulnerability indicator for maize, expressed as a percentage.",
         note: "Shows the food import vulnerability index for maize, expressed as a percentage.",
         csvDownload: "yes",
