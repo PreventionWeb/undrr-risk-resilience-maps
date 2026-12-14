@@ -281,16 +281,16 @@ export function buildAboutPanel() {
     <div class="info-page-hero info-page-hero--secondary">
       <div class="mg-container">
         <h1 class="info-page-hero__title">About</h1>
-        <p class="info-page-hero__intro">The GRAR Metrics Facility Map Viewer is an interactive geospatial platform developed by UNDRR to make global risk and resilience data explorable and actionable.</p>
+        <p class="info-page-hero__intro">Explore global disaster risk and resilience data with interactive maps from UNDRR.</p>
       </div>
     </div>
 
     <div class="info-page-section mg-content">
       <div class="mg-container">
         <h2 class="info-page-section__title">What is this tool?</h2>
-        <p>The <strong>GRAR Metrics Facility Map Viewer</strong> is part of UNDRR's <a href="https://www.undrr.org/building-risk-knowledge/risk-and-resilience" target="_blank" rel="noopener">Risk &amp; Resilience Metrics initiative</a> – an effort to close the resilience gap by translating disaster risk science into clear signals that decision-makers can act on.</p>
+        <p>The <strong>Risk and Resilience Metrics Facility</strong> is part of UNDRR's <a href="https://www.undrr.org/building-risk-knowledge/risk-and-resilience" target="_blank" rel="noopener">Risk &amp; Resilience Metrics initiative</a> – an effort to close the resilience gap by translating disaster risk science into clear signals that decision-makers can act on.</p>
         <p>It provides a single visualization platform for global risk and resilience data layers: hazard exposure, economic impacts, vulnerability indicators and resilience benchmarks. The viewer covers floods, storms, drought, extreme heat, earthquake, tsunami, landslide and wildfire.</p>
-        <p>The map viewer is one component of a broader GRAR Metrics Facility that also includes country risk profiles and supporting analytical resources. Learn more at <a href="https://www.undrr.org/building-risk-knowledge/risk-and-resilience" target="_blank" rel="noopener">undrr.org/building-risk-knowledge/risk-and-resilience</a>.</p>
+        <p>The facility also offers country risk profiles and supporting analytical resources. Learn more at <a href="https://www.undrr.org/building-risk-knowledge/risk-and-resilience" target="_blank" rel="noopener">undrr.org/building-risk-knowledge/risk-and-resilience</a>.</p>
       </div>
     </div>
 

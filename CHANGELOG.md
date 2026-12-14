@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Common Changelog](https://common-changelog.org/).
 
+## [Unreleased]
+
+### Changed
+
+- Name the Risk and Resilience Metrics Facility in the page title and home heading, and describe the maps available in the viewer.
+- Update the viewer and embeds to Mangrove 2.6.1.
+
 ## [0.0.20] - 2026-12-14
 
 ### Added

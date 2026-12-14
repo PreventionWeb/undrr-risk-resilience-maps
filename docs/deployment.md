@@ -69,12 +69,20 @@ new HTML before every new asset is in place, a visitor can cache an old file und
 and an immutable copy would stay wrong in their browser for the cache's lifetime, past any
 purge.
 
-On each deploy:
+### Clear the Cloudflare cache after deployment
+
+Cloudflare can serve old map assets for several hours after a production deployment.
+Include a targeted cache purge in each rollout.
 
 1. Copy the new `assets/` first and the HTML last, so new HTML never names a file that isn't
    there yet.
-2. Purge Cloudflare for the map, HTML query variants included. Cloudflare must keep the query
-   string in the cache key, which is its default.
+2. Once production has the new files, open [Cloudflare caching configuration](https://dash.cloudflare.com/?to=/:account/:zone/caching/configuration)
+   for `undrr.org`. [Purge by prefix](https://developers.cloudflare.com/cache/how-to/purge-cache/purge_by_prefix/)
+   using `www.undrr.org/m/risk-and-resilience-maps/` to cover the viewer,
+   embed, assets and HTML query variants. Keep the query string in the cache key.
+3. Check [the live tag and commit](https://www.undrr.org/m/risk-and-resilience-maps/maps-ref.txt)
+   against the release. Open the viewer and an embed in a fresh browser session to confirm
+   both load the new assets.
 
 ### First fixed-name release
 

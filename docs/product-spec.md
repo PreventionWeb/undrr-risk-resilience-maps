@@ -102,7 +102,7 @@ The following is implemented and tested as of July 2026:
 ### Technical
 
 - Vite build system with a comprehensive unit-test suite
-- UNDRR Mangrove design system v2.6.0
+- UNDRR Mangrove design system v2.6.1
 - MapX SDK (UNEP/GRID-Geneva) via iframe/postMessage
 - Public standalone and iframe entry points
 - Deployable as a static site (GitHub Pages / any static host)
@@ -154,7 +154,7 @@ The table records gaps and requirements from the launch planning process. See th
 | Item                         | Recorded state                                                                                                                                                         | Required state                                                                                                                                         |
 | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Access control**           | Public standalone and iframe entry points (November 2026)                                                                                                              | Confirm the longer-term access model for V1                                                                                                            |
-| **Tool name / branding**     | "GRAR Metrics Facility Map Viewer" used in `<title>`, `index.html`, About/Guide text                                                                                   | Final name agreed and applied throughout                                                                                                               |
+| **Tool name / branding**     | "Maps from the Risk and Resilience Metrics Facility" in the home heading and page title                                                                                | Final name agreed and applied throughout                                                                                                               |
 | **MapX SDK version**         | Loaded from `https://app.mapx.org/sdk/mxsdk.umd.js` (no version pin)                                                                                                   | Pinned to a stable version to prevent silent breaking changes                                                                                          |
 | **Hosting**                  | GitHub Pages (deploys on every push)                                                                                                                                   | `www.undrr.org/m/risk-and-resilience-maps/` via undrr/drupal-microsites from the latest release tag (undrr/web-backlog#3105); Pages stays as a preview |
 | **Country links**            | Not implemented — was in original PRD scope                                                                                                                            | Country profile URL pattern confirmed by programme team; links added to site inspection panel. _Known gap from original scope._                        |

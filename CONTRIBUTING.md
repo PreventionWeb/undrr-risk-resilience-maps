@@ -114,7 +114,9 @@ A release is a `vX.Y.Z` tag on `main`. Tags are what reach www.undrr.org: [undrr
 
    Creating a GitHub release for the tag is optional; the tag is what counts.
 
-3. The tag ships with the next drupal-microsites `main` pipeline, which runs on any push to that repo. To ship it straight away, run that pipeline by hand (CI/CD → Pipelines → Run pipeline, branch `main`). Dev updates when the pipeline finishes; staging and production within the hour. Check <https://www.undrr.org/m/risk-and-resilience-maps/maps-ref.txt> for the tag and commit that are live.
+3. The tag ships with the next drupal-microsites `main` pipeline, which runs on any push to that repo. To ship it straight away, run that pipeline by hand (CI/CD → Pipelines → Run pipeline, branch `main`). Dev updates when the pipeline finishes; staging and production within the hour.
+
+4. After production updates, [purge the viewer’s Cloudflare cache and verify the release](docs/deployment.md#clear-the-cloudflare-cache-after-deployment). Otherwise, visitors may see old assets for several hours.
 
 Only the highest plain `vX.Y.Z` tag is deployed. A pre-release tag like `v1.0.0-rc.1` is ignored, and so is a hotfix tag on an older line (`v0.0.7` after `v0.1.0`). A tag on a commit that isn't on `main` fails the drupal-microsites build, and that blocks every microsite deploy until it's fixed.
 
