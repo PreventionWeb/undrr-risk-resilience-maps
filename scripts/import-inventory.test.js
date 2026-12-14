@@ -63,7 +63,7 @@ describe("import-inventory --apply", () => {
     execFileSync(process.execPath, [join(fixture, "scripts/import-inventory.mjs"), "--apply"], {
       cwd: fixture,
     });
-    const config = readFileSync(join(fixture, "src/config/layers/gar.js"), "utf8");
+    const config = readFileSync(join(fixture, "src/config/layers/risk.js"), "utf8");
     expect(config).toContain('note: "First line, with a comma\\nSecond line: $&"');
     expect(config).toMatch(/explainerUrl:\s*"https:\/\/example\.org\/methodology#rice"/);
     expect(config.match(/https:\/\/example.org\/methodology#rice/g)).toHaveLength(1);
@@ -291,7 +291,7 @@ describe("import-inventory --apply", () => {
     const hazard = readFileSync(join(fixture, "src/config/layers/hazard.js"), "utf8");
     const droughtBlock = hazard.slice(
       hazard.indexOf('key: "drought"'),
-      hazard.indexOf('key: "edra-crop-yield-reduction"'),
+      hazard.indexOf('key: "extreme-heat"'),
     );
     expect(droughtBlock).toContain('status: "disabled-pending-removal"');
     expect(hazard.match(/status: "disabled-pending-removal"/g)).toHaveLength(1);
@@ -590,9 +590,9 @@ describe("import-inventory --apply", () => {
         cwd: fixture,
       },
     );
-    const gar = readFileSync(join(fixture, "src/config/layers/gar.js"), "utf8");
-    const at = gar.indexOf('id: "MX-ZZZZZ-NEWID-00002"');
-    const source = gar.slice(at, gar.indexOf("}", at));
+    const risk = readFileSync(join(fixture, "src/config/layers/risk.js"), "utf8");
+    const at = risk.indexOf('id: "MX-ZZZZZ-NEWID-00002"');
+    const source = risk.slice(at, risk.indexOf("}", at));
     expect(source).toContain('note: "A changed note"');
     expect(source).not.toContain('csvDownload: "yes"');
   });

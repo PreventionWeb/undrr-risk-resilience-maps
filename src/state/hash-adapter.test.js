@@ -137,7 +137,10 @@ describe("shared-link round trip through the layers store", () => {
       "vulnerability layers from different R2R groups",
       "#vulnerability?layers=intact-forests,water-stress,hdi",
     ],
-    ["GAR layers from different groups", "#gar?layers=water-scarcity-child-nutrition,gar26-aal-crops"],
+    [
+      "GAR layers from different groups",
+      "#gar?layers=water-scarcity-child-nutrition,gar26-top-25-production",
+    ],
   ])("keeps %s unchanged", (_name, link) => {
     history.replaceState(null, "", link);
     const adapter = createHashAdapter();

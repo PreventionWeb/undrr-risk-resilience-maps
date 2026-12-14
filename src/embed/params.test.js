@@ -107,6 +107,15 @@ describe("parseEmbedParams", () => {
     expect(parse("?allow=pml-public")).toMatchObject({ empty: true, layerKeys: [] });
   });
 
+  it("restores old GAR crop embeds within their allowed tabs", () => {
+    const query = "?tab=gar&layers=gar26-pml-crops:3";
+    expect(parse(query)).toMatchObject({
+      tab: "risk-resilience",
+      layers: [{ key: "gar26-pml-crops", sourceIdx: 3 }],
+    });
+    expect(parse(query + "&tabs=gar")).toMatchObject({ tab: "gar", layers: [] });
+  });
+
   it("cuts an over-long layer list to MAX_LAYERS", () => {
     const keys = getLayerRegistry().urlKeyOrder();
     expect(keys.length).toBeGreaterThan(MAX_LAYERS);

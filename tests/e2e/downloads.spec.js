@@ -239,7 +239,7 @@ test("a modal reports unavailable clipboard access and keeps its URL selectable"
 test("metric resources preserve the scenario, support downloads and return focus to the map", async ({
   page,
 }) => {
-  await gotoApp(page, "#gar?layers=gar26-aal-crops:7");
+  await gotoApp(page, "#risk-resilience?layers=gar26-aal-crops:7");
   const row = layerRow(page, "Average annual crop losses (%) from drought");
   await settled(row);
   const trigger = row.getByRole("button", { name: "Citation, methodology and downloads", exact: true });
@@ -276,7 +276,7 @@ test("metric resources preserve the scenario, support downloads and return focus
   await resources.getByRole("button", { name: "Back to map" }).click();
   await expect(resources).toBeHidden();
   await expect(trigger).toBeFocused();
-  await expect(page).toHaveURL(/#gar\?layers=gar26-aal-crops:7$/);
+  await expect(page).toHaveURL(/#risk-resilience\?layers=gar26-aal-crops:7$/);
   expect(await openViews(page)).toEqual(before);
   await expect(row.getByRole("combobox")).toHaveValue("7");
   await trigger.click();

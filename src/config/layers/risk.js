@@ -253,6 +253,285 @@ export const RISK_LAYERS = [
   },
   {
     id: null,
+    key: "edra-crop-yield-reduction",
+    label: "Drought impact on crop yields (EDRA)",
+    explainerUrl: "https://drought.emergency.copernicus.eu/tumbo/edra/explore",
+    type: "vt",
+    geometry: "polygon",
+    desc: "Experimental external source. Average annual crop yield reduction due to drought at NUTS-2 (Nomenclature of Territorial Units for Statistics) level. Compare barley, maize, and wheat across historical, current, and global-warming scenarios.",
+    source: "Copernicus Emergency Management Service — European Drought Risk Atlas",
+    sourceUrl: "https://drought.emergency.copernicus.eu/tumbo/edra/explore",
+    citation:
+      "Rossi, L. et al. (2023), European Drought Risk Atlas, Publications Office of the European Union, EUR 31682 EN, doi:10.2760/608737. Contains modified Copernicus Emergency Management Service information 2026.",
+    license: "Copernicus CEMS terms and conditions",
+    licenseUrl: "https://drought.emergency.copernicus.eu/terms%26conditions/",
+    initiative: "EDRA drought-related crop yield reduction",
+    r2rCategory: "Environment",
+    rrStep: STEP_LINK,
+    external: {
+      provider: "edra-agriculture",
+      defaults: { crop: "WHEAT", scenario: "20" },
+    },
+    note: "Shows the European Drought Risk Atlas (EDRA) estimate of average annual yield reduction due to drought, expressed as a percentage of expected yield. Select barley, maize or wheat and a climate scenario for European NUTS 2 (Nomenclature of Territorial Units for Statistics) regions.",
+  },
+  {
+    id: null,
+    key: "gar26-aal-crops",
+    label: "Average annual crop losses (%) from drought",
+    type: "vt",
+    geometry: "polygon",
+    desc: "Average annual loss for crops.",
+    source: "CIMA/JRC/UNDRR",
+    citation: "Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.",
+    license:
+      "CC BY 3.0 IGO. Source data derived from the Global Infrastructure Risk Model and Resilience Index (GIRI), commissioned by CDRI. Processed by UNDRR for the Risk to Resilience Metrics initiative.",
+    project: UNDRR,
+    initiative: "GAR",
+    r2rCategory: "Environment",
+    rrStep: STEP_LINK,
+    requestData: true,
+    sources: [
+      {
+        id: "MX-UN9Z8-4M5QH-PMDNX",
+        label: "Wheat AAL (%) - Current climate",
+        csvDownload: "yes",
+        desc: "Average annual loss for crops.",
+        note: "Shows average annual drought-related wheat production losses under current climate, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-CIIIB-BJ7B4-G1YG6",
+        label: "Wheat AAL (%) - Warming level +2°C",
+        csvDownload: "yes",
+        desc: "Average annual loss for crops.",
+        note: "Shows average annual drought-related wheat production losses under +2°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-U104U-QMDX2-5UL94",
+        label: "Wheat AAL (%) - Warming level +3°C",
+        csvDownload: "yes",
+        desc: "Average annual loss for crops.",
+        note: "Shows average annual drought-related wheat production losses under +3°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-JOTIK-6CSTJ-OA8DB",
+        label: "Maize AAL (%) - Current climate",
+        csvDownload: "yes",
+        desc: "Average annual loss for crops.",
+        note: "Shows average annual drought-related maize production losses under current climate, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-4MLSN-D6Y13-FAOJR",
+        label: "Maize AAL (%) - Warming level +2°C",
+        csvDownload: "yes",
+        desc: "Average annual loss for crops.",
+        note: "Shows average annual drought-related maize production losses under +2°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-48ERS-5K1ZS-GMICQ",
+        label: "Maize AAL (%) - Warming level +3°C",
+        csvDownload: "yes",
+        desc: "Average annual loss for crops.",
+        note: "Shows average annual drought-related maize production losses under +3°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-WYZ5O-SZGIE-T597Q",
+        label: "Rice AAL (%) - Current climate",
+        csvDownload: "yes",
+        desc: "Average annual loss for crops.",
+        note: "Shows average annual drought-related rice production losses under current climate, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-KU5ID-GHTH8-C2WG3",
+        label: "Rice AAL (%) - Warming level +2°C",
+        csvDownload: "yes",
+        desc: "Average annual loss for crops.",
+        note: "Shows average annual drought-related rice production losses under +2°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-FKKGD-7CMDG-ZV1PP",
+        label: "Rice AAL (%) - Warming level +3°C",
+        csvDownload: "yes",
+        desc: "Average annual loss for crops.",
+        note: "Shows average annual drought-related rice production losses under +3°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-JPPQA-C71PA-J3C58",
+        label: "Soybean AAL (%) - Current climate",
+        csvDownload: "yes",
+        desc: "Average annual loss for crops.",
+        note: "Shows average annual drought-related soybean production losses under current climate, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-WR2BR-2GJ3U-3G8GZ",
+        label: "Soybean AAL (%) - Warming level +2°C",
+        csvDownload: "yes",
+        desc: "Average annual loss for crops.",
+        note: "Shows average annual drought-related soybean production losses under +2°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-6LQTF-XFQ99-B07H1",
+        label: "Soybean AAL (%) - Warming level +3°C",
+        csvDownload: "yes",
+        desc: "Average annual loss for crops.",
+        note: "Shows average annual drought-related soybean production losses under +3°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-average-annual-crop-losses-from-drought-4-key-crops",
+      },
+    ],
+    widget: { type: "sub-tabs", label: "Crop and climate scenario" },
+  },
+  {
+    id: null,
+    key: "gar26-pml-crops",
+    label: "Probable maximum crop losses (%) from drought",
+    type: "vt",
+    geometry: "polygon",
+    desc: "Probable maximum loss for crops.",
+    source: "CIMA/JRC/UNDRR",
+    citation: "Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.",
+    license:
+      "CC BY 3.0 IGO. Source data derived from the Global Infrastructure Risk Model and Resilience Index (GIRI), commissioned by CDRI. Processed by UNDRR for the Risk to Resilience Metrics initiative.",
+    project: UNDRR,
+    initiative: "GAR",
+    r2rCategory: "Environment",
+    rrStep: STEP_LINK,
+    requestData: true,
+    sources: [
+      {
+        id: "MX-78U0U-BEVOJ-FLK1Z",
+        label: "Wheat PML - 1 in 50 Years - Current climate",
+        csvDownload: "yes",
+        desc: "Probable maximum loss for crops.",
+        note: "Shows drought-related wheat production losses from a 1-in-50-year event under current climate, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-JRK39-37KVL-IJJ94",
+        label: "Wheat PML - 1 in 50 Years - Warming level +2°C",
+        csvDownload: "yes",
+        desc: "Probable maximum loss for crops.",
+        note: "Shows drought-related wheat production losses from a 1-in-50-year event under +2°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-0IBHG-7TSG0-WZQDP",
+        label: "Wheat PML - 1 in 50 Years - Warming level +3°C",
+        csvDownload: "yes",
+        desc: "Probable maximum loss for crops.",
+        note: "Shows drought-related wheat production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-FZYQQ-DENKB-BFA8X",
+        label: "Maize PML - 1 in 50 Years - Current climate",
+        csvDownload: "yes",
+        desc: "Probable maximum loss for crops.",
+        note: "Shows drought-related maize production losses from a 1-in-50-year event under current climate, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-114YI-7PVSK-QYDA4",
+        label: "Maize PML - 1 in 50 Years - Warming level +2°C",
+        csvDownload: "yes",
+        desc: "Probable maximum loss for crops.",
+        note: "Shows drought-related maize production losses from a 1-in-50-year event under +2°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-K3JC8-BS9WN-VF5QL",
+        label: "Maize PML - 1 in 50 Years - Warming level +3°C",
+        csvDownload: "yes",
+        desc: "Probable maximum loss for crops.",
+        note: "Shows drought-related maize production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-1U3CC-72NY1-1H41D",
+        label: "Rice PML - 1 in 50 Years - Current climate",
+        csvDownload: "yes",
+        desc: "Probable maximum loss for crops.",
+        note: "Shows drought-related rice production losses from a 1-in-50-year event under current climate, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-58VRP-DC61S-U5NT7",
+        label: "Rice PML - 1 in 50 Years - Warming level +2°C",
+        csvDownload: "yes",
+        desc: "Probable maximum loss for crops.",
+        note: "Shows drought-related rice production losses from a 1-in-50-year event under +2°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-D1BQT-8E7R1-X6QXH",
+        label: "Rice PML - 1 in 50 Years - Warming level +3°C",
+        csvDownload: "yes",
+        desc: "Probable maximum loss for crops.",
+        note: "Shows drought-related rice production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-Q0JWA-V69UI-YRDXZ",
+        label: "Soybean PML - 1 in 50 Years - Current climate",
+        csvDownload: "yes",
+        desc: "Probable maximum loss for crops.",
+        note: "Shows drought-related soybean production losses from a 1-in-50-year event under current climate, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-KV1RC-IJ1LI-5UDUZ",
+        label: "Soybean PML - 1 in 50 Years - Warming level +2°C",
+        csvDownload: "yes",
+        desc: "Probable maximum loss for crops.",
+        note: "Shows drought-related soybean production losses from a 1-in-50-year event under +2°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
+      },
+      {
+        id: "MX-3SDJP-VGY08-QND0V",
+        label: "Soybean PML - 1 in 50 Years - Warming level +3°C",
+        csvDownload: "yes",
+        desc: "Probable maximum loss for crops.",
+        note: "Shows drought-related soybean production losses from a 1-in-50-year event under +3°C warming, as a percentage of current national average production.",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-direct-probable-maximum-crop-losses-from-drought-4-key-crops",
+      },
+    ],
+    widget: { type: "sub-tabs", label: "Crop and climate scenario" },
+  },
+  {
+    id: null,
     key: "aal-crops",
     label: "Average Annual Crop Losses from Droughts",
     type: "vt",

@@ -11,6 +11,21 @@ const MIN_TARGET = 24;
 /** `.mg-accordion > details > summary { min-height: 2.75rem }` at a 16px root. */
 const MANGROVE_SUMMARY = 44;
 
+test("the preview notice keeps feedback accessible below the menu on narrow screens", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await gotoApp(page, "#home");
+  const notice = page.locator("nav + .preview-notice");
+  await expect(notice).toContainText("Early access preview");
+  const link = notice.getByRole("link", { name: "Send feedback" });
+  await expect(link).toHaveAttribute("href", "https://www.undrr.org/contact-us");
+  await expect(link).toBeInViewport({ ratio: 1 });
+  await openTab(page, "hazard");
+  const banner = await notice.boundingBox();
+  const map = await page.locator(".app-map").boundingBox();
+  expect(banner.y + banner.height).toBeLessThanOrEqual(map.y);
+  expect((await link.boundingBox()).height).toBeGreaterThanOrEqual(MIN_TARGET);
+});
+
 test.describe("accordion hit targets", () => {
   test("both disclosure stacks take Mangrove's summary height", async ({ page }) => {
     await page.setViewportSize({ width: 1400, height: 900 });
@@ -136,7 +151,7 @@ test("the current category stays underlined under Mangrove's hover style", async
 // source-selector styles must leave that affordance and the control usable.
 test("source selects keep their native affordance and work in forced colours", async ({ page }) => {
   await page.emulateMedia({ forcedColors: "active" });
-  await gotoApp(page, "#gar?layers=gar26-aal-crops");
+  await gotoApp(page, "#risk-resilience?layers=gar26-aal-crops");
   const select = page.getByRole("combobox", { name: "Crop and climate scenario" });
   await expect(select).toBeVisible();
   await expect(select).toHaveCSS("appearance", "auto");
@@ -152,7 +167,7 @@ for (const width of [320, 390]) {
     await page.addInitScript(() => {
       navigator.share = async () => {};
     });
-    await gotoApp(page, "#gar?layers=gar26-aal-crops:7");
+    await gotoApp(page, "#risk-resilience?layers=gar26-aal-crops:7");
     await expect(page.getByRole("button", { name: "Share map", exact: true })).toBeEnabled();
     await page.getByRole("button", { name: "Share map", exact: true }).click();
     const modal = page.getByRole("dialog", { name: "Share this map", exact: true });

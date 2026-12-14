@@ -8,6 +8,12 @@ import { TABS } from "../config/layers.js";
 const cards = (el) => [...el.querySelectorAll(".info-category-card[data-tab]")];
 
 describe("buildHomePanel", () => {
+  it("names the facility and introduces the maps on the home page", () => {
+    const home = buildHomePanel({ tabs: TABS });
+    expect(home.querySelector("h1").textContent).toBe("Maps from the Risk and Resilience Metrics Facility");
+    expect(home.querySelector(".info-page-hero__intro").textContent).toContain("Explore global maps");
+  });
+
   it("renders a card per tab from the tab's own card field", () => {
     const tabs = [
       { id: "alpha", label: "Alpha", card: { icon: "01", color: "#004f91", desc: "About alpha." } },

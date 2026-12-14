@@ -45,7 +45,7 @@ describe("map metadata links", () => {
     );
     expect(body).toContain("Map title: Rice AAL (%) – Warming level +2°C");
     expect(body).toContain(
-      "Map link: https://www.undrr.org/m/risk-and-resilience-maps/#gar?layers=gar26-aal-crops:7",
+      "Map link: https://www.undrr.org/m/risk-and-resilience-maps/#risk-resilience?layers=gar26-aal-crops:7",
     );
     expect(body).toContain("Intended use: [briefly describe how you plan to use the data]");
     expect(body).toMatch(/Intended use: \[briefly describe how you plan to use the data\]\r\n$/);

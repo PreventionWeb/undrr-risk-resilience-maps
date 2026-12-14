@@ -64,6 +64,7 @@ test.describe("embed: URL parameters", () => {
     await gotoEmbed(page, "?tab=hazard");
 
     await expect(page.locator(".mg-page-header")).toHaveCount(0);
+    await expect(page.locator(".preview-notice")).toHaveCount(0);
     await expect(page.locator("#info-page")).toHaveCount(0);
     await expect(page.locator(".nav-info-link")).toHaveCount(0);
     await expect(page.locator(".embed-attribution")).toBeVisible();

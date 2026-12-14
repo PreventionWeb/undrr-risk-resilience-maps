@@ -3,8 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GRAR Metrics Facility Map Viewer</title>
-    <link rel="stylesheet" href="https://assets.undrr.org/mangrove/2.6.0/css/style.css" />
+    <title>Maps from the Risk and Resilience Metrics Facility | UNDRR</title>
+    <meta
+      name="description"
+      content="Explore global maps of disaster risk, hazards, exposure, vulnerability and resilience."
+    />
+    <link rel="stylesheet" href="https://assets.undrr.org/mangrove/2.6.1/css/style.css" />
     <!-- Mangrove's PageHeader preloads the logo: it is the first paint in the
          header and otherwise waits on the stylesheet above. -->
     <link rel="preload" as="image" href="https://assets.undrr.org/logos/undrr/undrr-logo-horizontal.svg" />
@@ -66,6 +70,14 @@
         </li>
       </ul>
     </nav>
+
+    <div class="preview-notice mg-notice mg-notice--compact" role="note">
+      <div class="mg-notice__description">
+        <span class="mg-icon mg-icon-info-circle mg-notice__icon" aria-hidden="true"></span>
+        <strong>Early access preview.</strong>
+        <a href="https://www.undrr.org/contact-us" target="_blank" rel="noopener">Send feedback</a>
+      </div>
+    </div>
 
     <!-- Info pages (home, sources, about) — full-page, map hidden -->
     <div id="info-page" data-ui="info-page"><!-- populated by JS --></div>
