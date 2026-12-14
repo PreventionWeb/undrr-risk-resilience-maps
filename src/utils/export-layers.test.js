@@ -82,12 +82,13 @@ describe("generateLayerInventoryCSV", () => {
     const out = new Map();
     for (const row of rows) {
       if (category && row[col("Category")] !== category) continue;
-      const id = row[col("MapX view ID")];
-      if (id)
-        out.set(
-          id,
-          fields.map((name) => row[col(name)]),
-        );
+      // For rows without a MapX ID, use the sub-source to distinguish crops sharing a key.
+      const id = row[col("MapX view ID")] || JSON.stringify([row[col("Layer key")], row[col("Sub-source")]]);
+      expect(out.has(id), id).toBe(false);
+      out.set(
+        id,
+        fields.map((name) => row[col(name)]),
+      );
     }
     return out;
   }
@@ -104,8 +105,8 @@ describe("generateLayerInventoryCSV", () => {
     for (const [id, cells] of inventory) expect(exported.get(id), id).toEqual(cells);
   });
 
-  it("matches the maintained attribution and R&R step for every MapX view", () => {
-    const fields = ["Source", "Citation", "License", "R&R Step"];
+  it("matches attribution, publication status and R&R step for every inventory row", () => {
+    const fields = ["Layer key", "Source", "Citation", "License", "R&R Step", "Inventory status"];
     const inventory = readFileSync(join(import.meta.dirname, "../../data/inventory.csv"), "utf8");
     expect(byView(csv, fields)).toEqual(byView(inventory, fields));
   });
@@ -189,6 +190,7 @@ describe("generateLayerInventoryCSV", () => {
     const inventory = readFileSync(join(import.meta.dirname, "../../data/inventory.csv"), "utf8");
     const exported = byView(csv, fields, "GAR");
     expect(exported.size).toBe(garLines.length);
+    for (const id of exported.keys()) expect(id).toMatch(/^MX-/);
     expect(exported).toEqual(byView(inventory, fields, "GAR"));
   });
 

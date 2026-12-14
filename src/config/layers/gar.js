@@ -496,9 +496,9 @@ export const GAR_LAYERS = [
     type: "vt",
     geometry: "polygon",
     desc: "Major-crop area exposed to a 100-year flood event, measured in hectares.",
-    source: "Coalition for Disaster Resilient Infrastructure (CDRI)",
+    source: "GIRI (CDRI) and CROPGRIDS",
     citation:
-      "Data: Coalition for Disaster Resilient Infrastructure. (2026). Global Infrastructure Resilience: Capturing the resilience dividend. New Delhi: CDRI.",
+      "Data: GIRI and CROPGRIDS. Coalition for Disaster Resilient Infrastructure. (2026). Global Infrastructure Resilience: Capturing the resilience dividend. New Delhi: CDRI.",
     license:
       "CC BY 3.0 IGO. Source data derived from the Global Infrastructure Risk Model and Resilience Index (GIRI), commissioned by CDRI. Processed by UNDRR for the Risk to Resilience Metrics initiative.",
     note: "Shows major-crop area exposed to a 1-in-100-year flood event, measured in hectares.",
@@ -576,9 +576,9 @@ export const GAR_LAYERS = [
     type: "vt",
     geometry: "polygon",
     desc: "Rank correlation between agricultural drought and food-price anomalies after accounting for global shocks, 2010-2024.",
-    source: "FAO / CROPGRIDS v1.08 (Tang et al., 2024)",
+    source: "FAO IFPA and FAO GIEWS ASIS",
     citation:
-      "Data: Food and Agriculture Organization of the United Nations (FAO), 2026. Tang et al., 2024. Cartography: UNEP GRID.",
+      "Data: Food and Agriculture Organization of the United Nations (FAO), 2026. Indicator of Food Price Anomalies (IFPA) and GIEWS Agricultural Stress Index System (ASIS). Cartography: UNEP GRID.",
     license: "CC BY 4.0",
     note: "Shows the association between agricultural drought (ASI) and food-price anomalies (IFPA) after accounting for global shocks, 2010-2024.",
     csvDownload: "yes",

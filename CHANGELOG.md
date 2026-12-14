@@ -8,18 +8,23 @@ The format is based on [Common Changelog](https://common-changelog.org/).
 
 ### Added
 
-- Publish the country-level multi-hazard early warning system comprehensiveness score from the Sendai Framework Monitor.
+- Publish the country-level multi-hazard early warning system comprehensiveness score from the Sendai Framework Monitor. Scores range from 0 to 1, with higher scores indicating more comprehensive systems ([#103](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/103), [#104](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/104), [#109](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/109)).
 
 ### Changed
 
-- Show both the layer and selected view in Sources. Refresh map names, descriptions, methodology links and credits, including the 1-in-100-year loss estimates relative to GDP.
-- Hide six GAR 2026 indicators covering household recovery, student drought exposure and health protection. Their 11 views remain listed as pending removal in Sources and the inventory.
-- Update Mangrove to 2.6.0, and keep the current category underlined under its new desktop hover style in the navigation bar.
+- Clarify that the five 2025 probable maximum loss maps show losses from a 1-in-100-year earthquake, landslide, tropical cyclone, flood or tsunami as a share of GDP ([#98](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/98), [#99](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/99)).
+- Spell out loss measures for public assets, housing and crops. Distinguish income groups, climate scenarios and return periods in the map selectors. Expand the notes on hazards, exposure and vulnerability, including drought, earthquakes and subnational human development ([#100](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/100), [#102](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/102), [#108](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/108)).
+- Show both the layer name and the selected view in Sources so readers can distinguish similar entries and open the intended map ([#104](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/104)).
+- Revise GAR 2026 crop loss, production and food import labels and methodology links. Update credits and licences for agriculture, recovery, education and health indicators, including FAO attribution for food import dependence and vulnerability ([#103](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/103), [#105](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/105), [#106](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/106), [#108](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/108)).
+- Hide six GAR 2026 indicators covering household recovery, student drought exposure and health protection. Their 11 views remain listed as pending removal in Sources and the inventory ([#107](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/107)).
+- Update Mangrove to 2.6.0 and keep the current category underlined when hovering over the desktop navigation bar ([#97](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/97)).
 
 ### Fixed
 
-- Omit data requests for unavailable maps while keeping their methodology links accessible.
-- Correct the fiscal gap return periods, lowest-income earthquake recovery note and river flood depth description. Align source credits, licences and supporting layer classifications with the inventory.
+- Identify fiscal gap maps as return periods and distinguish scenarios that include or exclude Special Drawing Rights. Correct the lowest-income earthquake recovery note and remove a conflicting unit from the river flood depth description ([#109](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/109)).
+- Credit GIRI and CROPGRIDS for flood-exposed crop area and FAO’s price and drought datasets for the food-price correlation map. Align credits, licences and supporting layer classifications across the viewer and inventory ([#109](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/109)).
+- Retain methodology links for unavailable maps without offering data requests that lead to inactive views ([#109](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/109)).
+- Prevent truncated inventory reports when CI captures output. Update inventory tests for Windows and Unix line endings and browser tests for renamed maps, shared links, downloads and source switching ([#106](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/106), [#107](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/107), [#108](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/108)).
 
 ## [0.0.18] - 2026-11-27
 
