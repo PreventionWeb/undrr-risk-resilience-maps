@@ -136,7 +136,7 @@ test("the current category stays underlined under Mangrove's hover style", async
 // source-selector styles must leave that affordance and the control usable.
 test("source selects keep their native affordance and work in forced colours", async ({ page }) => {
   await page.emulateMedia({ forcedColors: "active" });
-  await gotoApp(page, "#gar?layers=gar26-aal-crops");
+  await gotoApp(page, "#risk-resilience?layers=gar26-aal-crops");
   const select = page.getByRole("combobox", { name: "Crop and climate scenario" });
   await expect(select).toBeVisible();
   await expect(select).toHaveCSS("appearance", "auto");
@@ -152,7 +152,7 @@ for (const width of [320, 390]) {
     await page.addInitScript(() => {
       navigator.share = async () => {};
     });
-    await gotoApp(page, "#gar?layers=gar26-aal-crops:7");
+    await gotoApp(page, "#risk-resilience?layers=gar26-aal-crops:7");
     await expect(page.getByRole("button", { name: "Share map", exact: true })).toBeEnabled();
     await page.getByRole("button", { name: "Share map", exact: true }).click();
     const modal = page.getByRole("dialog", { name: "Share this map", exact: true });

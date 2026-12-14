@@ -8,6 +8,7 @@ The format is based on [Common Changelog](https://common-changelog.org/).
 
 ### Changed
 
+- Move EDRA drought impacts on crop yields and the GAR average annual and probable maximum crop losses from drought to Risk → Environment.
 - Name the Risk and Resilience Metrics Facility in the page title and home heading, and describe the maps available in the viewer.
 - Update the viewer and embeds to Mangrove 2.6.1.
 

@@ -11,9 +11,22 @@ import {
   viewId,
 } from "./fixtures/app.js";
 
+for (const [key, id] of [
+  ["gar26-aal-crops", "MX-UN9Z8-4M5QH-PMDNX"],
+  ["gar26-pml-crops", "MX-78U0U-BEVOJ-FLK1Z"],
+]) {
+  test(`old GAR link opens ${key} on Risk`, async ({ page }) => {
+    await gotoApp(page, `#gar?layers=${key}`);
+    const risk = page.locator('[data-tab-panel="risk-resilience"]');
+    await expect(risk).toBeVisible();
+    await expect(risk.getByText("Drought impact on crop yields (EDRA)", { exact: true })).toBeVisible();
+    await expect.poll(() => openViews(page)).toContain(id);
+  });
+}
+
 test.describe("source switch", () => {
   test("GAR crop scenarios keep the map, explanation and shared link together", async ({ page }) => {
-    await page.goto("/?downloads=0#gar?layers=gar26-aal-crops");
+    await page.goto("/?downloads=0#risk-resilience?layers=gar26-aal-crops");
     await page.waitForFunction(() => window.__mapxStub?.ready === true);
     const crops = layerRow(page, "Average annual crop losses (%) from drought");
     await settled(crops);
@@ -29,8 +42,8 @@ test.describe("source switch", () => {
     await expect(
       crops.getByRole("button", { name: "Citation, methodology and downloads", exact: true }),
     ).toHaveAttribute("aria-haspopup", "dialog");
-    await expect(page).toHaveURL(/#gar\?layers=gar26-aal-crops:7$/);
-    await page.goto("/?downloads=0#gar?layers=gar26-aal-crops:7");
+    await expect(page).toHaveURL(/#risk-resilience\?layers=gar26-aal-crops:7$/);
+    await page.goto("/?downloads=0#risk-resilience?layers=gar26-aal-crops:7");
     await expect(select).toHaveValue("7");
     await expect(crops.locator(".layer-desc")).toContainText("rice production losses under +2°C warming");
   });

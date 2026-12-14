@@ -171,15 +171,19 @@ describe("generateLayerInventoryCSV", () => {
   it("distinguishes external runtime layers from MapX uploads", () => {
     const edraLines = lines.filter((l) => l.includes("edra-crop-yield-reduction"));
     expect(edraLines).toHaveLength(1);
+    expect(edraLines[0]).toContain(",Risk,Environment,");
     expect(edraLines[0]).toContain("Vector / external runtime");
     expect(edraLines[0]).toContain("External runtime");
     expect(edraLines[0]).not.toContain("Runtime external view");
   });
 
   it("exports GAR category layers with their inventory MapX IDs and publication statuses", () => {
+    const crops = lines.filter((line) => /,gar26-(aal|pml)-crops,/.test(line));
+    expect(crops).toHaveLength(24);
+    for (const line of crops) expect(line).toContain(",Risk,Environment,");
     const garLines = lines.filter((l) => l.includes(",GAR,"));
-    expect(garLines).toHaveLength(64);
-    expect(garLines.filter((line) => line.includes("GAR2026"))).toHaveLength(59);
+    expect(garLines).toHaveLength(40);
+    expect(garLines.filter((line) => line.includes("GAR2026"))).toHaveLength(35);
     expect(csv).toContain("water-scarcity-child-nutrition");
     expect(csv).toContain("fatalities-gem");
     expect(csv).toContain("ecolosses-gem");

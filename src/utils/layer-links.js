@@ -56,7 +56,7 @@ export function layerLinksHtml(layer, { downloadsEnabled = false } = {}) {
       `<a href="${escapeHtml(explainer)}" target="_blank" rel="noopener">Learn more about this metric</a>`,
     );
   if (
-    layer.r2rCategory === "GAR2026" &&
+    (layer.r2rCategory === "GAR2026" || layer.requestData) &&
     isLayerAvailable(layer) &&
     !(downloadsEnabled && layerHasDownloads(layer))
   ) {

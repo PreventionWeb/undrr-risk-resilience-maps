@@ -16,7 +16,7 @@ describe("buildSourcesPanel", () => {
     expect(rice.textContent).toContain("under +2°C warming");
     const request = new URL(rice.querySelector('a[href^="mailto:"]').href);
     expect(request.searchParams.get("body")).toContain("Map title: Rice AAL (%) - Warming level +2°C");
-    expect(request.searchParams.get("body")).toContain("#gar?layers=gar26-aal-crops:7");
+    expect(request.searchParams.get("body")).toContain("#risk-resilience?layers=gar26-aal-crops:7");
   });
   it("hides metrics under development by default, shows them via the toggle", () => {
     const panel = buildSourcesPanel();
@@ -173,7 +173,7 @@ describe("buildSourcesPanel", () => {
             "Average annual crop losses (%) from drought - Rice AAL (%) - Warming level +2°C",
         )
         .getAttribute("href"),
-    ).toBe("#gar?layers=gar26-aal-crops:7");
+    ).toBe("#risk-resilience?layers=gar26-aal-crops:7");
     expect(panel.querySelector(".sources-planned .sources-map-link")).toBeNull();
   });
 });

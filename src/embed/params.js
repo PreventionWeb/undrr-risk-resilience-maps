@@ -56,7 +56,7 @@ import { TABS } from "../config/layers.js";
 import { downloadsEnabledFromSearch, inspectionEnabledFromSearch } from "../config/features.js";
 import { createLayerRegistry, urlKeyOrder } from "../config/registry.js";
 import { clampSourceIdx } from "../services/layer-controller.js";
-import { parseLayerParams } from "../state/hash.js";
+import { parseLayerParams, resolveMovedLayerTab } from "../state/hash.js";
 import { selectTabs } from "../app/create-risk-map.js";
 import { parseAreaCode, parseBounds, parseCenter, parseZoom } from "../utils/camera.js";
 
@@ -254,11 +254,13 @@ export function parseEmbedParams(search, { allTabs = TABS, referrer = "" } = {})
 
   // Info tabs are deliberately not reachable in an embed (no information pages),
   // so only a data tab this embed shows is accepted.
-  const requestedTab = params.get("tab");
+  const rawLayers = parseLayerParams(params);
+  const originalTab = params.get("tab");
+  const movedTab = resolveMovedLayerTab(originalTab, rawLayers);
+  const requestedTab = tabIds.includes(movedTab) ? movedTab : originalTab;
   const targetTab = requestedTab && tabIds.includes(requestedTab) ? requestedTab : null;
   const targetCollection = targetTab && registry.collectionOfTab ? registry.collectionOfTab(targetTab) : null;
 
-  const rawLayers = parseLayerParams(params);
   const layers = clampLayers(rawLayers, {
     allowed: layerKeys,
     registry,

@@ -14,6 +14,15 @@ describe("parseHash", () => {
     expect(parseHash()).toEqual({ tab: null, layers: [] });
   });
 
+  it("opens legacy EDRA links on Risk and preserves mixed selections on their requested tab", () => {
+    expect(parseHash({ location: { hash: "#hazard?layers=edra-crop-yield-reduction" } }).tab).toBe(
+      "risk-resilience",
+    );
+    expect(
+      parseHash({ location: { hash: "#gar?layers=gar26-aal-crops,water-scarcity-child-nutrition" } }).tab,
+    ).toBe("gar");
+  });
+
   it("parses a tab-only hash", () => {
     window.location.hash = "#hazard";
     expect(parseHash()).toEqual({ tab: "hazard", layers: [] });

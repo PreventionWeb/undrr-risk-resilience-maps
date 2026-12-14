@@ -49,11 +49,11 @@ for (const downloads of [false, true]) {
     expect((await sources.locator(".layer-downloads").count()) > 0).toBe(downloads);
     const name = "Average annual crop losses (%) from drought - Rice AAL (%) - Warming level +2°C";
     await sources.getByRole("link", { name, exact: true }).click();
-    await expect(page).toHaveURL(/#gar\?layers=gar26-aal-crops:7$/);
+    await expect(page).toHaveURL(/#risk-resilience\?layers=gar26-aal-crops:7$/);
     await expect
       .poll(() => page.evaluate(() => window.__mapxStub.openViews))
       .toContain("MX-KU5ID-GHTH8-C2WG3");
-    await expect(page.locator('[data-tab-panel="gar"]')).toBeVisible();
+    await expect(page.locator('[data-tab-panel="risk-resilience"]')).toBeVisible();
     await page.goBack();
     await expect(sources).toBeVisible();
   });

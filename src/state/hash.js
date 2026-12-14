@@ -18,6 +18,17 @@
 
 import { getLayerRegistry } from "../config/registry.js";
 
+// Shared links and embed URLs issued before the crop layers moved to Risk.
+// Leave mixed selections on their requested tab for normal collection filtering.
+export function resolveMovedLayerTab(tab, layers) {
+  if (!layers.length) return tab;
+  if (tab === "gar" && layers.every(({ key }) => key === "gar26-aal-crops" || key === "gar26-pml-crops"))
+    return "risk-resilience";
+  if (tab === "hazard" && layers.every(({ key }) => key === "edra-crop-yield-reduction"))
+    return "risk-resilience";
+  return tab;
+}
+
 function isSourcesSection(tab) {
   const category = tab.startsWith("sources-") ? tab.slice("sources-".length) : null;
   return Boolean(category && getLayerRegistry().collectionOfTab?.(category));
@@ -101,7 +112,7 @@ export function parseHash({ location: loc = location } = {}) {
   // Sources category anchors are valid entry URLs too (copied links, a middle
   // click, or "open in new tab"). They belong to the Sources page, while the
   // fragment still identifies the section for the browser/page to scroll to.
-  return { tab: isSourcesSection(tab) ? "sources" : tab || null, layers };
+  return { tab: isSourcesSection(tab) ? "sources" : resolveMovedLayerTab(tab, layers) || null, layers };
 }
 
 /**

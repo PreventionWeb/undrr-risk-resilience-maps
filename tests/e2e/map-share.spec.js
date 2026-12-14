@@ -190,7 +190,7 @@ for (const clipboardFails of [false, true]) {
         },
       });
     }, clipboardFails);
-    await gotoApp(page, "#gar?layers=gar26-aal-crops:7");
+    await gotoApp(page, "#risk-resilience?layers=gar26-aal-crops:7");
     const row = layerRow(page, "Average annual crop losses (%) from drought");
     await settled(row);
     const trigger = row.getByRole("button", { name: "Citation, methodology and downloads", exact: true });
@@ -229,7 +229,7 @@ for (const clipboardFails of [false, true]) {
 
 test("a blocked citation enhancement leaves the supplied citation readable", async ({ page }) => {
   await page.route("**/vendor/mangrove/cite-this.js*", (route) => route.abort());
-  await gotoApp(page, "#gar?layers=gar26-aal-crops:7");
+  await gotoApp(page, "#risk-resilience?layers=gar26-aal-crops:7");
   const row = layerRow(page, "Average annual crop losses (%) from drought");
   await settled(row);
   await row.getByRole("button", { name: "Citation, methodology and downloads", exact: true }).click();
@@ -258,7 +258,7 @@ for (const clipboardFails of [false, true]) {
         },
       });
     }, clipboardFails);
-    await gotoApp(page, "#gar?layers=gar26-aal-crops:7,gar26-pml-crops:3");
+    await gotoApp(page, "#risk-resilience?layers=gar26-aal-crops:7,gar26-pml-crops:3");
     await settled(layerRow(page, "Average annual crop losses (%) from drought"));
     await settled(layerRow(page, "Probable maximum crop losses (%) from drought"));
     await page.getByRole("button", { name: "Share map", exact: true }).click();
@@ -268,7 +268,7 @@ for (const clipboardFails of [false, true]) {
     const field = metric.getByRole("button", { name: /^Copy citation:/ });
     await expect(field).toBeVisible();
     const expectedUrl = new URL("/", page.url());
-    expectedUrl.hash = "#gar?layers=gar26-aal-crops:7";
+    expectedUrl.hash = "#risk-resilience?layers=gar26-aal-crops:7";
     const expected = `Data: CIMA/JRC/UNDRR. Cartography: UNEP GRID.\n\nMap link: ${expectedUrl.href}`;
     const linkedIn = new URL(
       await modal.getByRole("link", { name: "Share on LinkedIn" }).getAttribute("href"),
@@ -374,7 +374,7 @@ for (const placement of ["field", "dialog"]) {
         },
         { placement, outcome },
       );
-      await gotoApp(page, "#gar?layers=gar26-aal-crops:7");
+      await gotoApp(page, "#risk-resilience?layers=gar26-aal-crops:7");
       await settled(layerRow(page, "Average annual crop losses (%) from drought"));
       await page.getByRole("button", { name: "Share map", exact: true }).click();
       const parent = page.getByRole("dialog", { name: "Share this map", exact: true });
