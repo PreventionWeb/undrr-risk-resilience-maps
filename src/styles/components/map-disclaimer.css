@@ -15,7 +15,9 @@
   overflow: auto;
   overscroll-behavior: contain;
   color: var(--color-text);
-  background: rgb(var(--mg-color-neutral-0));
+  /* A fully opaque scroll box can leave a mirrored blank rectangle on the
+     MapX WebGL canvas in Chromium. Keep the map painting behind this card. */
+  background: rgb(var(--mg-color-neutral-0) / 0.98);
   border: 1px solid var(--color-border);
   border-radius: 4px;
   box-shadow: 0 2px 8px rgb(var(--mg-color-neutral-900) / 0.15);
@@ -31,7 +33,7 @@
   position: sticky;
   top: 0;
   padding: 0.5rem 0.75rem;
-  background: inherit;
+  background: rgb(var(--mg-color-neutral-0));
   color: var(--color-primary);
   font-weight: 600;
   cursor: pointer;
