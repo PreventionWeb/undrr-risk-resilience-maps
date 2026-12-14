@@ -5,8 +5,8 @@
   background: rgb(var(--mg-color-neutral-0));
   color: var(--color-text);
   border-top: 1px solid var(--color-border);
-  font-size: 0.75rem;
-  line-height: 1.4;
+  font-size: 0.6875rem;
+  line-height: 1.3;
 }
 
 .map-disclaimer > p {
@@ -17,6 +17,10 @@
 /* Fit the map and notes on desktop. On phones keep the map tall and let the
    reader scroll down to the notes. Embeds already have their own flex layout. */
 @media (min-width: 48rem) {
+  .map-disclaimer {
+    font-size: 0.625rem;
+  }
+
   body:has(> .map-disclaimer:not([hidden])) {
     display: flex;
     flex-direction: column;
