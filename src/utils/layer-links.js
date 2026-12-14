@@ -2,6 +2,7 @@ import { DATA_REQUESTS } from "../config/data-requests.js";
 import { escapeHtml } from "./html.js";
 import { getLayerRegistry } from "../config/registry.js";
 import { formatHash } from "../state/hash.js";
+import { isLayerAvailable } from "../config/layers/status.js";
 import { layerHasDownloads } from "../config/downloads.js";
 
 export function explainerUrl(layer) {
@@ -54,7 +55,11 @@ export function layerLinksHtml(layer, { downloadsEnabled = false } = {}) {
     links.push(
       `<a href="${escapeHtml(explainer)}" target="_blank" rel="noopener">Learn more about this metric</a>`,
     );
-  if (layer.r2rCategory === "GAR2026" && !(downloadsEnabled && layerHasDownloads(layer))) {
+  if (
+    layer.r2rCategory === "GAR2026" &&
+    isLayerAvailable(layer) &&
+    !(downloadsEnabled && layerHasDownloads(layer))
+  ) {
     const request = dataRequestUrl(layer);
     if (request) links.push(`<a href="${escapeHtml(request)}">Request data</a>`);
   }

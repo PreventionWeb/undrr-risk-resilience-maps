@@ -6,9 +6,20 @@ The format is based on [Common Changelog](https://common-changelog.org/).
 
 ## [Unreleased]
 
+### Added
+
+- Publish the country-level multi-hazard early warning system comprehensiveness score from the Sendai Framework Monitor.
+
 ### Changed
 
+- Show both the layer and selected view in Sources. Refresh map names, descriptions, methodology links and credits, including the 1-in-100-year loss estimates relative to GDP.
+- Hide six GAR 2026 indicators covering household recovery, student drought exposure and health protection. Their 11 views remain listed as pending removal in Sources and the inventory.
 - Update Mangrove to 2.6.0, and keep the current category underlined under its new desktop hover style in the navigation bar.
+
+### Fixed
+
+- Omit data requests for unavailable maps while keeping their methodology links accessible.
+- Correct the fiscal gap return periods, lowest-income earthquake recovery note and river flood depth description. Align source credits, licences and supporting layer classifications with the inventory.
 
 ## [0.0.18] - 2026-11-27
 

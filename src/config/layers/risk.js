@@ -1,4 +1,4 @@
-import { ECO_DRR } from "./projects.js";
+import { ECO_DRR, UNDRR } from "./projects.js";
 
 const AWAITING = "disabled-awaiting-data";
 const SOURCE_TBC = "Source to be confirmed.";
@@ -79,7 +79,7 @@ export const RISK_LAYERS = [
         id: "MX-VCP83-3E2TG-PJWFJ",
         label: "Lowest income: Earthquake",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-recovery-speed-of-top-bottom-income-groups-from-a-1-in-100-year-event",
-        note: "Shows modelled consumption recovery after a 1-in-100-year earthquake for households in the lowest and highest income quintile within each country.",
+        note: "Shows modelled consumption recovery after a 1-in-100-year earthquake for households in the lowest income quintile within each country.",
         csvDownload: "yes",
         desc: "Poorest households - 1:100 earthquake event.",
       },
@@ -381,7 +381,7 @@ export const RISK_LAYERS = [
       },
       {
         id: "MX-ZA12C-TU5AH-L9K7P",
-        label: "PML  - 1 in 100 year event - Current climate",
+        label: "PML - 1 in 100 year event - Current climate",
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-in-housing-losses-aal-pml",
         note: "Shows the modelled level of direct disaster loss to housing at a 1-in-100 year event under current climate conditions, associated with a selected annual exceedance probability.",
         csvDownload: "yes",
@@ -531,7 +531,7 @@ export const RISK_LAYERS = [
         label: "Floods - 1 in 100 year event",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
-        note: "Shows modelled losses from floods  at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline.",
+        note: "Shows modelled losses from floods at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline.",
         csvDownload: "yes",
         desc: "PML to GDP 2025 — floods.",
       },
@@ -540,7 +540,7 @@ export const RISK_LAYERS = [
         label: "Tsunamis - 1 in 100 year event",
         explainerUrl:
           "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-probable-maximum-losses-of-real-gdp-now-and-2050",
-        note: "Shows modelled losses from tsunamis  at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline.",
+        note: "Shows modelled losses from tsunamis at a 1-in-100 year event, expressed as a share of gross domestic product (GDP) in the 2025 baseline.",
         csvDownload: "yes",
         desc: "PML to GDP 2025 — tsunamis.",
       },
@@ -550,15 +550,14 @@ export const RISK_LAYERS = [
   {
     id: null,
     key: "current-fiscal-gap",
-    label: "Fiscal Gap after a Disaster",
+    label: "Fiscal Gap Return Period by Hazard",
     type: "vt",
-    geometry: "point",
-    desc: "Current fiscal gap (cost of uninsured disaster losses) by hazard.",
+    geometry: "polygon",
+    desc: "Return period at which disaster financing needs exceed public resources by hazard.",
     source: "IIASA",
-    citation:
-      'Hochrainer-Stigler, S., Mechler, R., Pflug, G., & Linnerooth-Bayer, J. (2014/2015). Funding practices and fiscal disaster risk management. Initial applications defining the "fiscal resource gap year event" metric as a measure of sovereign fiscal resilience',
-    license: "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-    project: ECO_DRR,
+    citation: "Mechler, R., Mochizuki, J., & Hochrainer-Stigler, S. (2016). Disaster risk management and fiscal policy: Narratives, tools, and evidence associated with assessing fiscal risk and building resilience (Policy Research Working Paper No. 7635). World Bank.",
+    license: "Creative Commons Attribution 3.0 IGO (CC BY 3.0 IGO)",
+    project: UNDRR,
     initiative: "Chance of a disaster exceeding public financing capacity (Fiscal gap)",
     r2rCategory: "Economy",
     rrStep: STEP_LINK,
@@ -569,7 +568,7 @@ export const RISK_LAYERS = [
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-chance-of-a-disaster-exceeding-public-financing-capacity-fiscal-gap",
         note: "Shows how often losses from floods could exceed available public financing. A shorter return period indicates a more frequent potential shortfall.",
         csvDownload: "yes",
-        desc: "Current fiscal gap — floods.",
+        desc: "Fiscal gap return period — floods.",
       },
       {
         id: "MX-6R1HD-1QCSB-CDRCP",
@@ -577,7 +576,7 @@ export const RISK_LAYERS = [
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-chance-of-a-disaster-exceeding-public-financing-capacity-fiscal-gap",
         note: "Shows how often losses from landslides could exceed available public financing. A shorter return period indicates a more frequent potential shortfall.",
         csvDownload: "yes",
-        desc: "Current fiscal gap — landslides.",
+        desc: "Fiscal gap return period — landslides.",
       },
       {
         id: "MX-VPWOT-F3J3E-N5CPW",
@@ -585,7 +584,7 @@ export const RISK_LAYERS = [
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-chance-of-a-disaster-exceeding-public-financing-capacity-fiscal-gap",
         note: "Shows how often losses from tropical cyclones could exceed available public financing. A shorter return period indicates a more frequent potential shortfall.",
         csvDownload: "yes",
-        desc: "Current fiscal gap — tropical cyclones.",
+        desc: "Fiscal gap return period — tropical cyclones.",
       },
       {
         id: "MX-HH3SN-J2JQY-ZKSZV",
@@ -593,7 +592,7 @@ export const RISK_LAYERS = [
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-chance-of-a-disaster-exceeding-public-financing-capacity-fiscal-gap",
         note: "Shows how often losses from earthquakes could exceed available public financing. A shorter return period indicates a more frequent potential shortfall.",
         csvDownload: "yes",
-        desc: "Current fiscal gap — earthquake.",
+        desc: "Fiscal gap return period — earthquake.",
       },
       {
         id: "MX-I91L8-9WESU-ZXA05",
@@ -601,7 +600,7 @@ export const RISK_LAYERS = [
         explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-chance-of-a-disaster-exceeding-public-financing-capacity-fiscal-gap",
         note: "Shows how often losses from tsunamis could exceed available public financing. A shorter return period indicates a more frequent potential shortfall.",
         csvDownload: "yes",
-        desc: "Current fiscal gap — tsunamis.",
+        desc: "Fiscal gap return period — tsunamis.",
       },
     ],
     widget: { type: "sub-tabs", label: "Hazard" },

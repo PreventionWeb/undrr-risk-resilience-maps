@@ -83,7 +83,11 @@ describe("generateLayerInventoryCSV", () => {
     for (const row of rows) {
       if (category && row[col("Category")] !== category) continue;
       const id = row[col("MapX view ID")];
-      if (id) out.set(id, fields.map((name) => row[col(name)]));
+      if (id)
+        out.set(
+          id,
+          fields.map((name) => row[col(name)]),
+        );
     }
     return out;
   }
@@ -91,10 +95,19 @@ describe("generateLayerInventoryCSV", () => {
   it("ends with the hosted download and CSV download columns, matching data/inventory.csv per view", () => {
     expect(header.endsWith(",Download URL,Download size (bytes),CSV download")).toBe(true);
     const fields = ["Download URL", "Download size (bytes)", "CSV download"];
-    const inventory = byView(readFileSync(join(import.meta.dirname, "../../data/inventory.csv"), "utf8"), fields);
+    const inventory = byView(
+      readFileSync(join(import.meta.dirname, "../../data/inventory.csv"), "utf8"),
+      fields,
+    );
     const exported = byView(csv, fields);
     expect(inventory.size).toBeGreaterThan(0);
     for (const [id, cells] of inventory) expect(exported.get(id), id).toEqual(cells);
+  });
+
+  it("matches the maintained attribution and R&R step for every MapX view", () => {
+    const fields = ["Source", "Citation", "License", "R&R Step"];
+    const inventory = readFileSync(join(import.meta.dirname, "../../data/inventory.csv"), "utf8");
+    expect(byView(csv, fields)).toEqual(byView(inventory, fields));
   });
 
   // --- content ---

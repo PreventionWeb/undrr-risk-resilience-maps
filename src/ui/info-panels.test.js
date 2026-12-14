@@ -5,12 +5,12 @@ vi.mock("../utils/export-layers.js", () => ({ downloadLayerInventory: vi.fn() })
 import { buildSourcesPanel } from "./info-panels.js";
 
 describe("buildSourcesPanel", () => {
-  it("gives each GAR2026 map its own note, ID and data-request context", () => {
+  it("gives each available GAR2026 map its own note, ID and data-request context", () => {
     const panel = buildSourcesPanel();
     const rows = [...panel.querySelectorAll("tbody tr")].filter((row) =>
       row.querySelector('a[href^="mailto:"]'),
     );
-    expect(rows).toHaveLength(59);
+    expect(rows).toHaveLength(48);
     const rice = rows.find((row) => row.textContent.includes("Rice AAL (%) - Warming level +2°C"));
     expect(rice.textContent).toContain("MX-KU5ID-GHTH8-C2WG3");
     expect(rice.textContent).toContain("under +2°C warming");
@@ -138,13 +138,15 @@ describe("buildSourcesPanel", () => {
     expect(row.querySelector('a[href^="mailto:"]')).toBeNull();
     button.click();
     expect(handleClick).toHaveBeenCalledOnce();
+    expect(panel.querySelector('a[href^="mailto:"]')).toBeNull();
     expect(panel.querySelector("a.layer-downloads__link")).not.toBeNull();
   });
 
   it("omits downloads when disabled and retains data requests", () => {
     const panel = buildSourcesPanel();
+    expect(panel.querySelector('.sources-planned a[href^="mailto:"]')).toBeNull();
     expect(panel.querySelector(".layer-downloads")).toBeNull();
-    expect(panel.querySelectorAll('a[href^="mailto:"]')).toHaveLength(59);
+    expect(panel.querySelectorAll('a[href^="mailto:"]')).toHaveLength(48);
   });
 
   it("links published dataset names to the correct viewer tab and source", () => {
@@ -155,13 +157,20 @@ describe("buildSourcesPanel", () => {
       panel.querySelector('#sources-hazard a[href="#hazard?layers=landslides"]')?.getAttribute("href"),
     ).toBe("#hazard?layers=landslides");
     expect(
-      links.find((link) => link.textContent === "Recovery Speed after an extreme disaster event (household level) - Lowest income: Earthquake").getAttribute("href"),
+      links
+        .find(
+          (link) =>
+            link.textContent ===
+            "Recovery Speed after an extreme disaster event (household level) - Lowest income: Earthquake",
+        )
+        .getAttribute("href"),
     ).toBe("#risk-resilience?layers=recovery-speed");
     expect(
       links
         .find(
-          //(link) => link.textContent === "Crop average annual loss (%) - Rice AAL (%) – Warming level +2°C",
-          (link) => link.textContent === "Average annual crop losses (%) from drought - Rice AAL (%) - Warming level +2°C",
+          (link) =>
+            link.textContent ===
+            "Average annual crop losses (%) from drought - Rice AAL (%) - Warming level +2°C",
         )
         .getAttribute("href"),
     ).toBe("#gar?layers=gar26-aal-crops:7");

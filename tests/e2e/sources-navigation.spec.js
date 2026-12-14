@@ -93,7 +93,9 @@ for (const [id, selection] of [
   });
 }
 
-test("Sources lists the pending-removal health protection view without map or download controls", async ({ page }) => {
+test("Sources lists the pending-removal health protection view without map or download controls", async ({
+  page,
+}) => {
   await gotoApp(page, "#sources");
   const planned = page.locator("#sources-gar .sources-planned");
   const row = planned.locator("tbody tr").filter({ hasText: "MX-FBFCK-NRXK9-6TFKN" });
@@ -103,5 +105,9 @@ test("Sources lists the pending-removal health protection view without map or do
   await expect(row.getByText("Pending removal", { exact: true })).toBeVisible();
   await expect(row.locator(".sources-map-link")).toHaveCount(0);
   await expect(row.locator(".layer-downloads")).toHaveCount(0);
-  await expect(row.locator('a[href*="unicef.org"]')).toHaveCount(0);
+  await expect(row.getByRole("link", { name: "Request data" })).toHaveCount(0);
+  await expect(row.getByRole("link", { name: "Learn more about this metric" })).toHaveAttribute(
+    "href",
+    "https://washdata.org/data/healthcare#!/",
+  );
 });

@@ -88,7 +88,7 @@ export const HAZARD_LAYERS = [
         note: "Maps modelled river flood depth for a 25-year return period, equivalent to a 4% annual chance of exceedance. “Absent” means no data.",
         downloads: [["https://gar-data.unepgrid.ch/2026/global_pc_h25glob.tif", 3601777774]],
         legendNote: "Source legend unit: cm. “Absent” means that no data is reported for that location.",
-        desc: "Flood depth in millimetres (mm), 25yr return period.",
+        desc: "Modelled river flood depth for a 25-year return period.",
       },
       {
         id: "MX-21A2A-BED99-D8D78",
@@ -178,7 +178,7 @@ export const HAZARD_LAYERS = [
     type: "cc",
     geometry: "point",
     desc: "United States Geological Survey (USGS) Mag >= 5.5, past 30 days. Updated every 15 min.",
-    source: "USGS Earthquake Hazards Program.",
+    source: "United States Geological Survey (USGS) Earthquake Hazards Program.",
     sourceUrl: "https://earthquake.usgs.gov/earthquakes/feed/",
     citation:
       "USGS Earthquake Hazards Program. Advanced National Seismic System Comprehensive Earthquake Catalog (ComCat). earthquake.usgs.gov/earthquakes/feed/",
