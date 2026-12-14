@@ -1,7 +1,7 @@
 import { ECO_DRR, HOME } from "./projects.js";
 
 const OTHER = "Other";
-const STEP_OTHER = "other";
+const STEP_SUPPORTING = "Supporting Layers";
 
 export const EXPOSURE_LAYERS = [
   {
@@ -22,7 +22,7 @@ export const EXPOSURE_LAYERS = [
     project: ECO_DRR,
     initiative: OTHER,
     r2rCategory: "Societies",
-    rrStep: STEP_OTHER,
+    rrStep: STEP_SUPPORTING,
   },
   {
     // TODO: move this view into the ECO_DRR project. Currently in HOME project
@@ -41,7 +41,7 @@ export const EXPOSURE_LAYERS = [
     project: HOME,
     initiative: OTHER,
     r2rCategory: "Environment",
-    rrStep: STEP_OTHER,
+    rrStep: STEP_SUPPORTING,
     status: "disabled-awaiting-data",
     note: "Planned map of land-cover classes from the 2021 European Space Agency (ESA) WorldCover dataset at 10 m resolution.",
   },
@@ -54,7 +54,8 @@ export const EXPOSURE_LAYERS = [
     downloads: [["https://gar-data.unepgrid.ch/2026/forestkm2a.tif", 135569157]],
     type: "rt",
     desc: "Global forest coverage (MODIS, 2020).",
-    source: "MODIS Global Vegetation Continuous Fields (NASA LP DAAC).",
+    source:
+      "Moderate Resolution Imaging Spectroradiometer (MODIS) Global Vegetation Continuous Fields (NASA LP DAAC).",
     sourceUrl: "https://lpdaac.usgs.gov/products/mod44bv006/",
     citation:
       "DiMiceli, C. et al. (2021): MOD44B.006 Terra Vegetation Continuous Fields Yearly Global 250m. NASA LP DAAC, Oak Ridge.",
@@ -62,7 +63,7 @@ export const EXPOSURE_LAYERS = [
     project: ECO_DRR,
     initiative: OTHER,
     r2rCategory: "Environment",
-    rrStep: STEP_OTHER,
+    rrStep: STEP_SUPPORTING,
   },
   {
     id: "MX-AB65A-A5AD3-06D68",
@@ -81,7 +82,7 @@ export const EXPOSURE_LAYERS = [
     project: ECO_DRR,
     initiative: OTHER,
     r2rCategory: "Environment",
-    rrStep: STEP_OTHER,
+    rrStep: STEP_SUPPORTING,
   },
   {
     id: null,
@@ -98,7 +99,7 @@ export const EXPOSURE_LAYERS = [
     project: ECO_DRR,
     initiative: OTHER,
     r2rCategory: "Societies",
-    rrStep: STEP_OTHER,
+    rrStep: STEP_SUPPORTING,
     status: "disabled-awaiting-data",
     note: "Planned map of road and rail networks recorded in OpenStreetMap.",
   },
@@ -110,7 +111,7 @@ export const EXPOSURE_LAYERS = [
     type: "vt",
     geometry: "point",
     desc: "World Resources Institute (WRI) Global Power Plants Database.",
-    source: "WRI Global Power Plants Database.",
+    source: "WRI Global Power Plant Database.",
     sourceUrl: "https://datasets.wri.org/dataset/globalpowerplantdatabase",
     citation:
       "Byers, L. et al. (2019): A Global Database of Power Plants. World Resources Institute, Washington D.C.",
@@ -118,7 +119,7 @@ export const EXPOSURE_LAYERS = [
     project: ECO_DRR,
     initiative: OTHER,
     r2rCategory: "Societies",
-    rrStep: STEP_OTHER,
+    rrStep: STEP_SUPPORTING,
     status: "disabled-awaiting-data",
     note: "Planned map of power plant locations from the World Resources Institute’s Global Power Plant Database.",
   },

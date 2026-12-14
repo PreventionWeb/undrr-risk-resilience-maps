@@ -15,7 +15,6 @@ test.describe("source switch", () => {
   test("GAR crop scenarios keep the map, explanation and shared link together", async ({ page }) => {
     await page.goto("/?downloads=0#gar?layers=gar26-aal-crops");
     await page.waitForFunction(() => window.__mapxStub?.ready === true);
-    //const crops = layerRow(page, "Crop average annual loss (%)");
     const crops = layerRow(page, "Average annual crop losses (%) from drought");
     await settled(crops);
     const select = crops.getByRole("combobox", { name: "Crop and climate scenario" });

@@ -1,4 +1,4 @@
-import { ECO_DRR } from "./projects.js";
+import { ECO_DRR, UNDRR } from "./projects.js";
 
 const AWAITING = "disabled-awaiting-data";
 const SOURCE_TBC = "Source to be confirmed.";
@@ -13,33 +13,36 @@ export const RESILIENCE_LAYERS = [
   {
     id: null,
     key: "change-fiscal-gap",
-    label: "Change in Fiscal Gap",
+    label: "Fiscal Gap Return Period with and without Special Drawing Rights",
     type: "vt",
-    geometry: "point",
-    desc: "Change in fiscal gap with and without financial support under resilience interventions.",
-    source: SOURCE_TBC,
-    citation: CITATION_TBC,
-    license: LICENSE_TBC,
-    project: ECO_DRR,
+    geometry: "polygon",
+    desc: "Fiscal gap return period across hazards with and without Special Drawing Rights.",
+    source: "IIASA",
+    citation:
+      "Mechler, R., Mochizuki, J., & Hochrainer-Stigler, S. (2016). Disaster risk management and fiscal policy: Narratives, tools, and evidence associated with assessing fiscal risk and building resilience (Policy Research Working Paper No. 7635). World Bank.",
+    license: "Creative Commons Attribution 3.0 IGO (CC BY 3.0 IGO)",
+    project: UNDRR,
     initiative: "Change in fiscal gap with and without resilience measures",
     r2rCategory: "Economy",
     rrStep: STEP_LINK,
     sources: [
       {
         id: "MX-WOHMT-WYKWK-X25K9",
-        label: "With support",
-        explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-of-fiscal-gap-through-drr-and-resilience-measures",
-        note: "Shows the modelled change in the disaster financing shortfall under a resilience scenario that includes financial support.",
+        label: "Including SDRs",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-of-fiscal-gap-through-drr-and-resilience-measures",
+        note: "Shows the return period at which disaster financing needs across hazards exceed public resources when Special Drawing Rights (SDRs) are included.",
         csvDownload: "yes",
-        desc: "Change in fiscal gap with financial support.",
+        desc: "Fiscal gap return period including Special Drawing Rights.",
       },
       {
         id: "MX-5GL7W-40NYZ-T1IX1",
-        label: "Without support",
-        explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-of-fiscal-gap-through-drr-and-resilience-measures",
-        note: "Shows the modelled change in the disaster financing shortfall under a resilience scenario that excludes financial support.",
+        label: "Excluding SDRs",
+        explainerUrl:
+          "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-reduction-of-fiscal-gap-through-drr-and-resilience-measures",
+        note: "Shows the return period at which disaster financing needs across hazards exceed public resources when Special Drawing Rights (SDRs) are excluded.",
         csvDownload: "yes",
-        desc: "Change in fiscal gap without financial support.",
+        desc: "Fiscal gap return period excluding Special Drawing Rights.",
       },
     ],
     widget: { type: "sub-tabs", label: "Scenario" },
@@ -82,23 +85,24 @@ export const RESILIENCE_LAYERS = [
     status: AWAITING,
     note: "Planned map of infrastructure adaptation and resilience measures. The viewer leaves the measure of avoided loss unspecified.",
   },
-  // — Stubs from inventory (no MapX view yet) —
   {
     id: "MX-SL3SM-AR11B-4LQ8T",
     key: "early-warning-coverage",
-    label: "Early Warning Coverage",
-    explainerUrl: "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-multi-hazard-early-warning-system-comprehensiveness-score",
+    label: "Multi-hazard Early Warning System Comprehensiveness Score",
+    explainerUrl:
+      "https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology#metric-multi-hazard-early-warning-system-comprehensiveness-score",
     csvDownload: "yes",
     type: "vt",
-    desc: "Number of hazards covered by an early warning system and number of Admin 2 risk models.",
+    geometry: "polygon",
+    desc: "Country-level score for multi-hazard early warning systems (Sendai Framework indicator G-1).",
     source: "UNDRR",
     citation: "Sendai Framework Monitor, UNDRR",
     license: "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-    project: ECO_DRR,
-    initiative: "# hazards covered by an early warning system and # of Admin 2 risk models",
+    project: UNDRR,
+    initiative: "Multi-hazard early warning system comprehensiveness score",
     r2rCategory: "Societies",
     rrStep: STEP_UNDERSTAND,
-    note: "Number of hazards covered by early warning systems and number of risk models at the second administrative level (Admin 2).",
+    note: "Shows how comprehensive each country’s multi-hazard early warning system is according to its reports to the Sendai Framework Monitor. Scores range from 0 to 1. Higher scores indicate more comprehensive systems.",
   },
   {
     id: null,
