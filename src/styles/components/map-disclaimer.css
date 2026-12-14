@@ -1,115 +1,30 @@
-/* Leave the bottom edge of MapX free for its own attribution. */
-.app-map {
-  --disclaimer-bottom: 2rem;
-  --notes-height: 10rem;
-}
-
+/* Keep the notice in normal page flow, clear of the map and its attribution. */
 .map-disclaimer {
-  position: absolute;
-  right: 0.75rem;
-  bottom: var(--disclaimer-bottom);
-  z-index: 3;
-  box-sizing: border-box;
-  /* Keep the strip to the right of the default 20rem layer panel. */
-  width: min(58rem, 100% - 22.25rem);
+  flex: none;
+  padding: 0.5rem 0.75rem;
+  background: rgb(var(--mg-color-neutral-0));
   color: var(--color-text);
-  /* Opaque scrolling surfaces can leave a blank patch on the MapX WebGL canvas. */
-  background: rgb(var(--mg-color-neutral-0) / 0.96);
-  border-radius: 4px;
-  box-shadow: 0 1px 5px rgb(var(--mg-color-neutral-900) / 0.16);
+  border-top: 1px solid var(--color-border);
   font-size: 0.75rem;
   line-height: 1.4;
 }
 
-.map-disclaimer > summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.875rem;
-  padding: 0.375rem 0.75rem;
-  list-style: none;
-  cursor: pointer;
-}
-
-.map-disclaimer > summary::-webkit-details-marker {
-  display: none;
-}
-
-.map-disclaimer__toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  color: var(--color-primary);
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.map-disclaimer__toggle::after {
-  content: "";
-  width: 0.4rem;
-  height: 0.4rem;
-  border-top: 1.5px solid;
-  border-right: 1.5px solid;
-  transform: translateY(0.1rem) rotate(-45deg);
-}
-
-.map-disclaimer[open] .map-disclaimer__toggle::after {
-  transform: translateY(-0.1rem) rotate(135deg);
-}
-
-.map-disclaimer > summary:hover .map-disclaimer__toggle {
-  text-decoration: underline;
-}
-
-.map-disclaimer > :focus-visible {
-  outline: var(--mg-focus-ring-width) solid rgb(var(--mg-color-focus-ring));
-  outline-offset: -3px;
-}
-
 .map-disclaimer > p {
-  box-sizing: border-box;
-  max-height: var(--notes-height);
-  overflow: auto;
-  overscroll-behavior: contain;
   margin: 0;
-  padding: 0.5rem 0.75rem;
-  border-top: 1px solid var(--color-border);
   font: inherit;
 }
 
-@media (max-width: 46rem) {
-  .app-map {
-    --disclaimer-height: 5.25rem;
-    --notes-height: clamp(4rem, 25vh, 12rem);
+/* Fit the map and notes on desktop. On phones keep the map tall and let the
+   reader scroll down to the notes. Embeds already have their own flex layout. */
+@media (min-width: 48rem) {
+  body:has(> .map-disclaimer:not([hidden])) {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
   }
 
-  .map-disclaimer {
-    width: calc(100% - 1.5rem);
-  }
-
-  .map-disclaimer > summary {
-    display: block;
-  }
-
-  .map-disclaimer__toggle {
-    margin-left: 0.35rem;
-  }
-
-  .app-map:has(.map-disclaimer[open]) {
-    --disclaimer-height: calc(5.25rem + var(--notes-height));
-  }
-
-  /* Let very short pages scroll rather than clipping the layer controls. */
-  .app-map:has(.map-disclaimer) {
-    min-height: calc(14.5rem + var(--disclaimer-height));
-  }
-
-  .app-map:has(.map-disclaimer) .layer-panel {
-    /* Keep a usable layer list even after a drag, resize or reopening the notice.
-       The resize grip writes an inline max-height as well as a preferred height. */
-    --panel-end: calc(100% - var(--disclaimer-bottom) - var(--disclaimer-height) - 0.75rem);
-    --panel-start: clamp(var(--panel-top), var(--drag-top, var(--panel-top)), var(--panel-end) - 8rem);
-    top: var(--panel-start);
-    max-height: calc(var(--panel-end) - var(--panel-start)) !important;
+  body > .app-map:has(+ .map-disclaimer:not([hidden])) {
+    flex: 1 0 19rem;
+    height: auto;
   }
 }

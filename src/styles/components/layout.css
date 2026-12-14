@@ -7,6 +7,7 @@ body {
 }
 
 .app-map {
+  min-height: 16rem;
   position: relative;
   height: calc(100vh - var(--header-height) - var(--nav-height) - var(--build-info-height));
 }

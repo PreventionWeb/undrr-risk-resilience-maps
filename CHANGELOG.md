@@ -8,7 +8,7 @@ The format is based on [Common Changelog](https://common-changelog.org/).
 
 ### Added
 
-- Show the United Nations boundary and naming disclaimer in the lower-right corner of every map in the viewer and embeds. The standard statement stays visible while readers can expand the territory-specific boundary notes.
+- Show the full United Nations boundary and naming disclaimer directly below each map in the viewer and embeds.
 
 ## [0.0.19] - 2026-12-14
 

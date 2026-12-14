@@ -159,14 +159,10 @@ describe("createRiskMap", () => {
 
   it("mounts the map disclaimer once per instance and removes it on destroy", async () => {
     await start();
-    const boxes = document.querySelectorAll(".app-map .map-disclaimer");
+    const boxes = document.querySelectorAll(".app-map + .map-disclaimer");
     expect(boxes).toHaveLength(1);
-    expect(boxes[0].open).toBe(false);
-    expect(boxes[0].querySelector("summary span").textContent).toBe(
-      "The boundaries and names shown and the designations used on this map do not imply official endorsement or acceptance by the United Nations.",
-    );
-    expect(boxes[0].querySelector("p").textContent).toBe(
-      "Dotted line represents approximately the Line of Control in Jammu and Kashmir agreed upon by India and Pakistan. The final status of Jammu and Kashmir has not yet been agreed upon by the parties. Final boundary between the Republic of Sudan and the Republic of South Sudan has not yet been determined. A dispute exists between the Governments of Argentina and the United Kingdom of Great Britain and Northern Ireland concerning sovereignty over the Falkland Islands (Malvinas)",
+    expect([...boxes[0].querySelectorAll("p")].map((p) => p.textContent).join(" ")).toBe(
+      "The boundaries and names shown and the designations used on this map do not imply official endorsement or acceptance by the United Nations. Dotted line represents approximately the Line of Control in Jammu and Kashmir agreed upon by India and Pakistan. The final status of Jammu and Kashmir has not yet been agreed upon by the parties. Final boundary between the Republic of Sudan and the Republic of South Sudan has not yet been determined. A dispute exists between the Governments of Argentina and the United Kingdom of Great Britain and Northern Ireland concerning sovereignty over the Falkland Islands (Malvinas)",
     );
     instance.destroy();
     expect(document.querySelector(".map-disclaimer")).toBeNull();

@@ -21,10 +21,9 @@ const MIN_H = 80;
  * form controls and their labels).
  * @param {HTMLElement} el
  * @param {HTMLElement} handle
- * @param {{ signal?: AbortSignal, topProperty?: string }} [options] - use a CSS variable for
- *   panels whose layout needs to constrain the dragged position
+ * @param {{ signal?: AbortSignal }} [options] - aborting removes the drag behaviour
  */
-export function makeDraggable(el, handle, { signal, topProperty = "top" } = {}) {
+export function makeDraggable(el, handle, { signal } = {}) {
   if (!el || !handle) return;
   if (signal?.aborted) return;
   if (handle.dataset.draggable) return;
@@ -61,7 +60,7 @@ export function makeDraggable(el, handle, { signal, topProperty = "top" } = {}) 
       // Lock in position as inline style so CSS rules are overridden during drag.
       el.style.transition = "none";
       el.style.left = curLeft + "px";
-      el.style.setProperty(topProperty, curTop + "px");
+      el.style.top = curTop + "px";
       document.body.style.cursor = "grabbing";
 
       function onMove(e) {
@@ -70,7 +69,7 @@ export function makeDraggable(el, handle, { signal, topProperty = "top" } = {}) 
         curLeft = Math.max(0, Math.min(maxLeft, e.clientX - startX));
         curTop = Math.max(0, Math.min(maxTop, e.clientY - startY));
         el.style.left = curLeft + "px";
-        el.style.setProperty(topProperty, curTop + "px");
+        el.style.top = curTop + "px";
       }
 
       // This drag's listeners, removed when it ends or when `signal` aborts.
