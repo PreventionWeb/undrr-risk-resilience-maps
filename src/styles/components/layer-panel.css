@@ -5,11 +5,11 @@
 .layer-panel {
   position: absolute;
   --panel-top: 0.75rem;
-  top: var(--panel-top);
+  top: var(--drag-top, var(--panel-top));
   left: 0.75rem;
   z-index: var(--z-panel);
   width: 20rem;
-  max-height: calc(100% - var(--panel-top) - 0.75rem - var(--panel-clearance, 0px));
+  max-height: calc(100% - var(--panel-top) - 0.75rem);
   background: rgb(var(--mg-color-neutral-0));
   border-radius: 6px;
   box-shadow: 0 2px 12px rgb(var(--mg-color-neutral-900) / 0.15);

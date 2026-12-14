@@ -51,16 +51,21 @@
 /* Stack the two cards when the map cannot fit them side by side. */
 @media (max-width: 46rem) {
   .app-map {
+    /* On short landscape screens let the page scroll instead of clipping the controls. */
+    min-height: 19rem;
     --disclaimer-height: clamp(5rem, 25%, 10rem);
   }
 
-  .app-map:has(.map-disclaimer[open]) .layer-panel {
-    --panel-clearance: calc(var(--disclaimer-height) + var(--disclaimer-bottom));
+  .app-map:has(.map-disclaimer) .layer-panel {
+    /* Keep a usable layer list even after a drag, resize or reopening the notice.
+       The resize grip writes an inline max-height as well as a preferred height. */
+    --panel-end: calc(100% - var(--disclaimer-bottom) - var(--disclaimer-height) - 0.75rem);
+    --panel-start: clamp(var(--panel-top), var(--drag-top, var(--panel-top)), var(--panel-end) - 8rem);
+    top: var(--panel-start);
+    max-height: calc(var(--panel-end) - var(--panel-start)) !important;
   }
-}
 
-@media (max-width: 480px) {
-  .app-map:has(.map-disclaimer:not([open])) .layer-panel {
-    --panel-clearance: calc(var(--disclaimer-bottom) + 2.5rem);
+  .app-map:has(.map-disclaimer:not([open])) {
+    --disclaimer-height: 2.5rem;
   }
 }

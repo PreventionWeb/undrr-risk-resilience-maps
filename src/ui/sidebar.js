@@ -678,7 +678,7 @@ export function createSidebar(
 
   // Make the layer panel draggable and resizable
   if (panel) {
-    makeDraggable(panel, panel.querySelector(".layer-panel-header"), { signal });
+    makeDraggable(panel, panel.querySelector(".layer-panel-header"), { signal, topProperty: "--drag-top" });
     makeResizable(panel, { signal });
   }
 

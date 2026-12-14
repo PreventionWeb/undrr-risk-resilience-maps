@@ -38,3 +38,39 @@ for (const [mode, width, height] of [
     await expect(text).toBeVisible();
   });
 }
+
+test("short screens keep a usable layer list above the notice", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 320 });
+  await gotoApp(page, "#hazard");
+  for (const width of [320, 640]) {
+    await page.setViewportSize({ width, height: 320 });
+    const body = await page.locator(".layer-panel-body").boundingBox();
+    expect(body.height).toBeGreaterThanOrEqual(64);
+    const notice = await page.locator(".map-disclaimer").boundingBox();
+    expect(body.y + body.height).toBeLessThanOrEqual(notice.y);
+    await page.locator(".map-disclaimer summary").click({ trial: true });
+  }
+});
+
+test("dragging and resizing narrow panels leaves the disclaimer usable", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 670 });
+  await gotoApp(page, "#hazard");
+  const panel = page.locator(".layer-panel");
+  const notice = page.locator(".map-disclaimer");
+  const summary = notice.locator("summary");
+  for (const handle of [".panel-resize-grip", ".layer-panel-title"]) {
+    const rect = await panel.locator(handle).boundingBox();
+    const x = rect.x + rect.width / 2;
+    const y = rect.y + rect.height / 2;
+    await page.mouse.move(x, y);
+    await page.mouse.down();
+    await page.mouse.move(x, y + 170, { steps: 5 });
+    await page.mouse.up();
+    const bounds = await panel.boundingBox();
+    expect(bounds.y + bounds.height).toBeLessThanOrEqual((await notice.boundingBox()).y);
+    await summary.click();
+    await expect(notice.locator("p")).toBeHidden();
+    await summary.click();
+    await expect(notice.locator("p")).toBeVisible();
+  }
+});
