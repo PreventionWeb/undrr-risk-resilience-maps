@@ -11,6 +11,21 @@ const MIN_TARGET = 24;
 /** `.mg-accordion > details > summary { min-height: 2.75rem }` at a 16px root. */
 const MANGROVE_SUMMARY = 44;
 
+test("the preview notice keeps feedback accessible below the menu on narrow screens", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await gotoApp(page, "#home");
+  const notice = page.locator("nav + .preview-notice");
+  await expect(notice).toContainText("Early access preview");
+  const link = notice.getByRole("link", { name: "Send feedback" });
+  await expect(link).toHaveAttribute("href", "https://www.undrr.org/contact-us");
+  await expect(link).toBeInViewport({ ratio: 1 });
+  await openTab(page, "hazard");
+  const banner = await notice.boundingBox();
+  const map = await page.locator(".app-map").boundingBox();
+  expect(banner.y + banner.height).toBeLessThanOrEqual(map.y);
+  expect((await link.boundingBox()).height).toBeGreaterThanOrEqual(MIN_TARGET);
+});
+
 test.describe("accordion hit targets", () => {
   test("both disclosure stacks take Mangrove's summary height", async ({ page }) => {
     await page.setViewportSize({ width: 1400, height: 900 });

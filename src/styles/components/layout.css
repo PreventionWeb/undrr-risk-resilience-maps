@@ -6,10 +6,39 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+.preview-notice.mg-notice {
+  flex: none;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+}
+
+.preview-notice .mg-notice__icon {
+  vertical-align: middle;
+  margin-inline-end: 0.25rem;
+}
+
+.preview-notice a {
+  padding-block: 0.3125rem;
+  margin-inline-start: 0.25rem;
+  color: var(--color-primary);
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+/* Reserve a line for the notice in the standalone viewer's mobile layout.
+   Desktop flex layout uses the rendered height, including wrapped text. */
+.preview-notice ~ .app-map,
+.preview-notice ~ #info-page {
+  --preview-height: 2.125rem;
+}
+
 .app-map {
   min-height: 16rem;
   position: relative;
-  height: calc(100vh - var(--header-height) - var(--nav-height) - var(--build-info-height));
+  height: calc(
+    100vh - var(--header-height) - var(--nav-height) - var(--build-info-height) - var(--preview-height, 0px)
+  );
 }
 
 /*
@@ -149,7 +178,9 @@ nav.mg-container {
 #info-page {
   display: none;
   width: 100%;
-  min-height: calc(100vh - var(--header-height) - var(--nav-height) - var(--build-info-height));
+  min-height: calc(
+    100vh - var(--header-height) - var(--nav-height) - var(--build-info-height) - var(--preview-height, 0px)
+  );
   background: rgb(var(--mg-color-neutral-0));
   box-sizing: border-box;
 }

@@ -6,6 +6,10 @@ The format is based on [Common Changelog](https://common-changelog.org/).
 
 ## [Unreleased]
 
+### Added
+
+- Show an early access notice below the main menu with a link to send feedback to UNDRR.
+
 ### Changed
 
 - Move EDRA drought impacts on crop yields and the GAR average annual and probable maximum crop losses from drought to Risk → Environment.
