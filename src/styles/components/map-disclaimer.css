@@ -1,0 +1,66 @@
+/* Leave the bottom edge of MapX free for its own attribution. */
+.app-map {
+  --disclaimer-bottom: 2rem;
+  --disclaimer-height: min(45%, 16rem);
+}
+
+.map-disclaimer {
+  position: absolute;
+  right: 0.75rem;
+  bottom: var(--disclaimer-bottom);
+  z-index: 3;
+  box-sizing: border-box;
+  max-width: calc(100% - 1.5rem);
+  max-height: var(--disclaimer-height);
+  overflow: auto;
+  overscroll-behavior: contain;
+  color: var(--color-text);
+  background: rgb(var(--mg-color-neutral-0));
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgb(var(--mg-color-neutral-900) / 0.15);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.map-disclaimer[open] {
+  width: 23rem;
+}
+
+.map-disclaimer > summary {
+  position: sticky;
+  top: 0;
+  padding: 0.5rem 0.75rem;
+  background: inherit;
+  color: var(--color-primary);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.map-disclaimer > summary:focus-visible {
+  outline: var(--mg-focus-ring-width) solid rgb(var(--mg-color-focus-ring));
+  outline-offset: -3px;
+}
+
+.map-disclaimer > p {
+  margin: 0;
+  padding: 0 0.75rem 0.75rem;
+  font: inherit;
+}
+
+/* Stack the two cards when the map cannot fit them side by side. */
+@media (max-width: 46rem) {
+  .app-map {
+    --disclaimer-height: clamp(5rem, 25%, 10rem);
+  }
+
+  .app-map:has(.map-disclaimer[open]) .layer-panel {
+    --panel-clearance: calc(var(--disclaimer-height) + var(--disclaimer-bottom));
+  }
+}
+
+@media (max-width: 480px) {
+  .app-map:has(.map-disclaimer:not([open])) .layer-panel {
+    --panel-clearance: calc(var(--disclaimer-bottom) + 2.5rem);
+  }
+}

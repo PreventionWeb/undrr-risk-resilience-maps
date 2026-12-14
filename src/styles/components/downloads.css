@@ -352,8 +352,7 @@
 /* Reserve a toolbar row: narrow layer panels otherwise sit under Share. */
 @media (max-width: 480px) {
   [data-ui="app-map"]:has(> .map-share-button:not([hidden])) .layer-panel {
-    top: 3.75rem;
-    max-height: calc(100% - 4.5rem);
+    --panel-top: 3.75rem;
   }
   [data-ui="app-map"]:has(> .map-share-button:not([hidden])) .inspect-toggle-btn {
     left: 0.75rem;

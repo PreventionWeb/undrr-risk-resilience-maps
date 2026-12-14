@@ -28,6 +28,7 @@ import { createHashAdapter } from "../state/hash-adapter.js";
 import { changesUrlState, toUrlLayers } from "../state/layers-store.js";
 import { createSidebar } from "../ui/sidebar.js";
 import { initBuildInfo } from "../ui/build-info.js";
+import { createMapDisclaimer } from "../ui/map-disclaimer.js";
 import { createMapLoading } from "../ui/map-loading.js";
 import { closeInfobox, showInfobox } from "../ui/infobox.js";
 import { buildSiteInspectorPanel, hideSiteInspector, showSiteInspector } from "../ui/site-inspector.js";
@@ -208,6 +209,11 @@ export function createRiskMap(root, options = {}) {
   let cancelReadyTimeout = () => {};
 
   const appMap = part("appMap");
+  if (appMap) {
+    const disclaimer = createMapDisclaimer(doc);
+    appMap.append(disclaimer);
+    disposers.push(() => disclaimer.remove());
+  }
   const mapLoading = createMapLoading(appMap, part("mapx"));
   const inspectToggle = part("inspectToggle");
   const allowInspection = inspectionEnabled === true;
