@@ -1,0 +1,51 @@
+/* Keep the notice in normal page flow, clear of the map and its attribution. */
+.map-disclaimer {
+  flex: none;
+  padding: 0.5rem 0.75rem;
+  background: rgb(var(--mg-color-neutral-0));
+  color: var(--color-text);
+  border-top: 1px solid var(--color-border);
+  font-size: 0.6875rem;
+  line-height: 1.3;
+}
+
+.map-disclaimer > p {
+  margin: 0;
+  font: inherit;
+}
+
+.viewer-footer:has(> .map-disclaimer:not([hidden])) {
+  display: flex;
+  flex: none;
+  border-top: 1px solid var(--color-border);
+}
+
+.viewer-footer > .map-disclaimer {
+  flex: 1;
+  border-top: 0;
+}
+
+@media (width < 48rem) {
+  .viewer-footer > .map-disclaimer:not([hidden]) + .build-info {
+    display: none;
+  }
+}
+
+/* Fit the map and notes on desktop. On phones keep the map tall and let the
+   reader scroll down to the notes. Embeds already have their own flex layout. */
+@media (min-width: 48rem) {
+  .map-disclaimer {
+    font-size: 0.625rem;
+  }
+
+  body:has(> .viewer-footer > .map-disclaimer:not([hidden])) {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+  }
+
+  body:has(> .viewer-footer > .map-disclaimer:not([hidden])) > .app-map {
+    flex: 1 0 19rem;
+    height: auto;
+  }
+}

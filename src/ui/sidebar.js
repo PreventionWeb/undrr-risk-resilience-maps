@@ -18,6 +18,7 @@ import { getLayerRegistry, urlKeyOrder } from "../config/registry.js";
 import * as store from "../state/store.js";
 import { viewAdd, viewRemove } from "../sdk/views.js";
 import { getSDK, isSDKReady, onSDKReadyChange } from "../sdk/client.js";
+import { createMapDisclaimer } from "./map-disclaimer.js";
 import { createMapWarming } from "./map-warming.js";
 import { buildHomePanel } from "./home.js";
 import { buildSourcesPanel, buildAboutPanel } from "./info-panels.js";
@@ -267,6 +268,13 @@ export function createSidebar(
   const infoPanels = new Map();
   let sourcesNavStarted = false;
   const createdElements = [];
+  const disclaimer = appMap && createMapDisclaimer(appMap.ownerDocument);
+  if (disclaimer) {
+    const footer = appMap.parentElement?.querySelector(":scope > .viewer-footer");
+    if (footer) footer.prepend(disclaimer);
+    else appMap.after(disclaimer);
+    createdElements.push(disclaimer);
+  }
   // One live region for the whole instance: a layer has a row in its own tab and
   // a compact row in every other tab, and each of them renders the same record,
   // so a region per row announced the same message several times. It is appended
@@ -504,6 +512,7 @@ export function createSidebar(
     // transparent and inert; where it is not, it is hidden as it used to be.
     // ui/map-warming.js owns that choice and the invariants that go with it.
     mapWarming?.set(isInfoTab);
+    if (disclaimer) disclaimer.hidden = isInfoTab;
     if (infoPage) infoPage.style.display = isInfoTab ? "block" : "none";
 
     // The UNDRR global footer belongs to the content pages; the map view is

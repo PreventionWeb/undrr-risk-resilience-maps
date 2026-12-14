@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Common Changelog](https://common-changelog.org/).
 
+## [Unreleased]
+
+### Added
+
+- Show the full United Nations boundary and naming disclaimer directly below each map in the viewer and embeds.
+
 ## [0.0.19] - 2026-12-14
 
 ### Added
