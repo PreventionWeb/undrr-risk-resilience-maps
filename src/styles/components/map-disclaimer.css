@@ -1,7 +1,7 @@
 /* Leave the bottom edge of MapX free for its own attribution. */
 .app-map {
   --disclaimer-bottom: 2rem;
-  --disclaimer-height: min(45%, 16rem);
+  --notes-height: 10rem;
 }
 
 .map-disclaimer {
@@ -10,52 +10,98 @@
   bottom: var(--disclaimer-bottom);
   z-index: 3;
   box-sizing: border-box;
-  max-width: calc(100% - 1.5rem);
-  max-height: var(--disclaimer-height);
-  overflow: auto;
-  overscroll-behavior: contain;
+  /* Keep the strip to the right of the default 20rem layer panel. */
+  width: min(58rem, 100% - 22.25rem);
   color: var(--color-text);
-  /* A fully opaque scroll box can leave a mirrored blank rectangle on the
-     MapX WebGL canvas in Chromium. Keep the map painting behind this card. */
-  background: rgb(var(--mg-color-neutral-0) / 0.98);
-  border: 1px solid var(--color-border);
+  /* Opaque scrolling surfaces can leave a blank patch on the MapX WebGL canvas. */
+  background: rgb(var(--mg-color-neutral-0) / 0.96);
   border-radius: 4px;
-  box-shadow: 0 2px 8px rgb(var(--mg-color-neutral-900) / 0.15);
+  box-shadow: 0 1px 5px rgb(var(--mg-color-neutral-900) / 0.16);
   font-size: 0.75rem;
   line-height: 1.4;
 }
 
-.map-disclaimer[open] {
-  width: 23rem;
-}
-
 .map-disclaimer > summary {
-  position: sticky;
-  top: 0;
-  padding: 0.5rem 0.75rem;
-  background: rgb(var(--mg-color-neutral-0));
-  color: var(--color-primary);
-  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.875rem;
+  padding: 0.375rem 0.75rem;
+  list-style: none;
   cursor: pointer;
 }
 
-.map-disclaimer > summary:focus-visible {
+.map-disclaimer > summary::-webkit-details-marker {
+  display: none;
+}
+
+.map-disclaimer__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--color-primary);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.map-disclaimer__toggle::after {
+  content: "";
+  width: 0.4rem;
+  height: 0.4rem;
+  border-top: 1.5px solid;
+  border-right: 1.5px solid;
+  transform: translateY(0.1rem) rotate(-45deg);
+}
+
+.map-disclaimer[open] .map-disclaimer__toggle::after {
+  transform: translateY(-0.1rem) rotate(135deg);
+}
+
+.map-disclaimer > summary:hover .map-disclaimer__toggle {
+  text-decoration: underline;
+}
+
+.map-disclaimer > :focus-visible {
   outline: var(--mg-focus-ring-width) solid rgb(var(--mg-color-focus-ring));
   outline-offset: -3px;
 }
 
 .map-disclaimer > p {
+  box-sizing: border-box;
+  max-height: var(--notes-height);
+  overflow: auto;
+  overscroll-behavior: contain;
   margin: 0;
-  padding: 0 0.75rem 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-top: 1px solid var(--color-border);
   font: inherit;
 }
 
-/* Stack the two cards when the map cannot fit them side by side. */
 @media (max-width: 46rem) {
   .app-map {
-    /* On short landscape screens let the page scroll instead of clipping the controls. */
-    min-height: 19rem;
-    --disclaimer-height: clamp(5rem, 25%, 10rem);
+    --disclaimer-height: 5.25rem;
+    --notes-height: clamp(4rem, 25vh, 12rem);
+  }
+
+  .map-disclaimer {
+    width: calc(100% - 1.5rem);
+  }
+
+  .map-disclaimer > summary {
+    display: block;
+  }
+
+  .map-disclaimer__toggle {
+    margin-left: 0.35rem;
+  }
+
+  .app-map:has(.map-disclaimer[open]) {
+    --disclaimer-height: calc(5.25rem + var(--notes-height));
+  }
+
+  /* Let very short pages scroll rather than clipping the layer controls. */
+  .app-map:has(.map-disclaimer) {
+    min-height: calc(14.5rem + var(--disclaimer-height));
   }
 
   .app-map:has(.map-disclaimer) .layer-panel {
@@ -65,9 +111,5 @@
     --panel-start: clamp(var(--panel-top), var(--drag-top, var(--panel-top)), var(--panel-end) - 8rem);
     top: var(--panel-start);
     max-height: calc(var(--panel-end) - var(--panel-start)) !important;
-  }
-
-  .app-map:has(.map-disclaimer:not([open])) {
-    --disclaimer-height: 2.5rem;
   }
 }
