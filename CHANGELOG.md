@@ -4,17 +4,17 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Common Changelog](https://common-changelog.org/).
 
-## [Unreleased]
+## [0.0.21] - 2026-12-14
 
 ### Added
 
-- Show an early access notice below the main menu with a link to send feedback to UNDRR.
+- Show a left-aligned early access notice below the main menu with a link to send feedback to UNDRR ([#113](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/113)).
 
 ### Changed
 
-- Move EDRA drought impacts on crop yields and the GAR average annual and probable maximum crop losses from drought to Risk → Environment.
-- Name the Risk and Resilience Metrics Facility in the page title and home heading, and describe the maps available in the viewer.
-- Update the viewer and embeds to Mangrove 2.6.1.
+- Move EDRA drought impacts on crop yields and the GAR average annual and probable maximum crop losses from drought to Risk → Environment. Embeds limited to GAR or Hazard must include `risk-resilience` to show these layers ([#113](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/113)).
+- Name the Risk and Resilience Metrics Facility in the page title and home heading, and describe the maps available in the viewer ([#113](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/113)).
+- Update the viewer and embeds to Mangrove 2.6.1 ([#113](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/113)).
 
 ## [0.0.20] - 2026-12-14
 
