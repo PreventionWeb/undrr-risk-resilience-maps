@@ -4,11 +4,15 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Common Changelog](https://common-changelog.org/).
 
-## [Unreleased]
+## [0.0.20] - 2026-12-14
 
 ### Added
 
-- Show the full United Nations boundary and naming disclaimer directly below each map in the viewer and embeds.
+- Show the full United Nations boundary and naming disclaimer directly below each map in the viewer and embeds ([#111](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/111)).
+
+### Changed
+
+- Place the GitHub update link alongside the disclaimer on desktop and hide it on mobile map views to save space ([#111](https://github.com/PreventionWeb/undrr-risk-resilience-maps/pull/111)).
 
 ## [0.0.19] - 2026-12-14
 
