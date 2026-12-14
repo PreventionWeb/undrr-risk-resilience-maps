@@ -270,7 +270,9 @@ export function createSidebar(
   const createdElements = [];
   const disclaimer = appMap && createMapDisclaimer(appMap.ownerDocument);
   if (disclaimer) {
-    appMap.after(disclaimer);
+    const footer = appMap.parentElement?.querySelector(":scope > .viewer-footer");
+    if (footer) footer.prepend(disclaimer);
+    else appMap.after(disclaimer);
     createdElements.push(disclaimer);
   }
   // One live region for the whole instance: a layer has a row in its own tab and

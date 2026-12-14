@@ -3,6 +3,7 @@ import { gotoEmbed } from "./fixtures/embed.js";
 
 for (const [mode, width, height] of [
   ["viewer", 1280, 800],
+  ["viewer", 768, 700],
   ["viewer", 375, 700],
   ["embed", 320, 420],
   ["embed", 960, 520],
@@ -18,10 +19,25 @@ for (const [mode, width, height] of [
     await expect(last).toContainText("Falkland Islands (Malvinas)");
     const map = await page.locator(".app-map").boundingBox();
     const card = await box.boundingBox();
-    const footer = await page.locator(mode === "embed" ? ".embed-attribution" : ".build-info").boundingBox();
-    expect(card.y).toBeCloseTo(map.y + map.height, 1);
-    expect(card.width).toBeCloseTo(map.width, 1);
-    expect(card.y + card.height).toBeLessThanOrEqual(footer.y);
+    expect(card.y - map.y - map.height).toBeGreaterThanOrEqual(0);
+    expect(card.y - map.y - map.height).toBeLessThanOrEqual(1);
+    if (mode === "embed") {
+      const attribution = await page.locator(".embed-attribution").boundingBox();
+      expect(card.y + card.height).toBeLessThanOrEqual(attribution.y);
+      expect(card.width).toBeCloseTo(map.width, 1);
+    } else {
+      const build = page.locator(".build-info");
+      if (width < 768) {
+        await expect(build).toBeHidden();
+        expect(card.width).toBeCloseTo(map.width, 1);
+      } else {
+        const version = await build.boundingBox();
+        expect(card.x + card.width).toBeLessThanOrEqual(version.x);
+        expect(version.y).toBeCloseTo(card.y, 1);
+        expect(version.y + version.height).toBeLessThanOrEqual(card.y + card.height);
+        expect(version.x + version.width).toBeLessThanOrEqual(map.x + map.width);
+      }
+    }
     expect(
       await box.evaluate((el) => el.scrollHeight <= el.clientHeight && el.scrollWidth <= el.clientWidth),
     ).toBe(true);
@@ -32,6 +48,7 @@ for (const [mode, width, height] of [
 }
 
 test("the disclaimer follows the map when switching tabs", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 700 });
   await gotoApp(page, "#hazard");
   const box = page.locator(".map-disclaimer");
   await expect(box).toBeVisible();
@@ -39,6 +56,7 @@ test("the disclaimer follows the map when switching tabs", async ({ page }) => {
     location.hash = "sources";
   });
   await expect(box).toBeHidden();
+  await expect(page.locator(".build-info")).toBeVisible();
   await page.evaluate(() => {
     location.hash = "gar";
   });
